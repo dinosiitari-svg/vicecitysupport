@@ -19,6 +19,11 @@ Set `"status": "confirmed"` only once you've seen it in-game yourself.
 
 ## Pending
 
+### 2026-11-29 00:15 · Mod shops · "Eight mod shops not yet on the map"
+- Source: https://www.powerpyx.com/gta-6-all-mod-shops-locations/ , https://gamesfuze.com/locations/how-to-customize-your-car-in-gta-6-all-locations/ (guides, 18–24 Nov; county only, no coordinates)
+- Capri Classic (muscle cars, Mariana County); Two Wheel Fury Motorsport (sports bikes, Vice-Dale); Vice Auto Customs (tuners, Vice-Dale); Lowballers Customs (lowriders, Vice-Dale); Stockyard Speedshop (hot rods, Vice-Dale); Whisler Motorsport (racing, Kelly County); Dirt Merchants (dirt bikes, Kelly County); Ledford Motorcycle Workshop (choppers, Lummox County). Already pinned: Coastal Auto Care, Euroform, Vice Vinyl, Rideout Customs, Wasteland Off-Road, One-Eyed Willie's. In-game: Map > Vehicles > Mod Shops lists discovered ones.
+- Suggested category: `garages`.
+
 ### 2026-11-28 12:15 · Golf · "Dino Golf Challenge (abandoned mini golf), Frogswater"
 - Source: https://www.ppe.pl/poradniki/432031/gta-6-golf-i-minigolf-jak-grac-i-wygrywac-zasady-mini-gry.html , https://www.powerpyx.com/gta-6-all-golf-course-locations/ (guides, 18–26 Nov; no coordinates given)
 - Abandoned mini golf course in Frogswater, Kelly County, free to play. One of the 3 mini golf courses on /collectibles/all-golf-course-locations/ (the only one without a pin). No Frogswater marker in map-markers.json to derive from.

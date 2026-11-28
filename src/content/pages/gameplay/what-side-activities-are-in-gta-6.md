@@ -5,7 +5,7 @@ answer: "GTA 6's side activities include street races, race challenges, drone tr
 description: "Every GTA 6 side activity and minigame: races, stunts, drone trials, shooting ranges, basketball, pool, mini golf, hunting and more, with 100% counts."
 status: verifying
 statusNote: "Counts come from a launch-week guide that read them off the in-game 100% checklist. We haven't checked every total ourselves yet."
-updated: 2026-11-28
+updated: 2026-11-29
 listType: locations
 listTitle: "Side activities and how many you need"
 items:
@@ -37,7 +37,7 @@ faq:
   - q: "Is there darts or bowling in GTA 6?"
     a: "No. Rockstar North's Rob Nelson said darts was one they didn't get to. There is a bowling alley, but you can't play a game of bowling."
   - q: "Is there a casino in GTA 6?"
-    a: "Players haven't found playable poker or blackjack. Rockstar hasn't commented, so treat it as not in the game for now."
+    a: "Not a playable one. Launch-day reports say Merlin's Palace Casino in South Balsero has a closed-for-refurbishment sign and you can't go inside, and nobody has found poker, blackjack or slots. The only betting reported so far is cash bets on pool games. Kotaku quotes Rockstar as saying gambling didn't fit the story, without ruling it out later."
   - q: "Do side activities count toward 100% completion?"
     a: "Yes. Each activity above has its own target in the 100% checklist, usually a little below the full total."
   - q: "Where do I see my side activity progress?"
@@ -45,6 +45,8 @@ faq:
   - q: "What happened to dominoes and five finger fillet from Red Dead Redemption 2?"
     a: "Players say they aren't in GTA 6. Rockstar hasn't confirmed either way."
 sources:
+  - label: "Casinos.com: the closed Vice City casino and how to get there (19 Nov)"
+    url: "https://www.casinos.com/us/news/we-found-gta-6-s-hidden-casino-how-to-get-there"
   - label: "Timesaver: GTA 6 side activities, counts from the 100% checklist (22 Nov)"
     url: "https://timesaver.gg/blog/gta-6-side-activities"
   - label: "GamesRadar+: GTA 6 side activities list (pre-launch)"

@@ -4,7 +4,7 @@ answer: "GTA 6's biggest changes are a reworked wanted system that depends on wi
 description: "Every new GTA 6 gameplay mechanic in one list: wanted system, character switching, driving, carjacking, respawns, money, robberies and more."
 status: verifying
 statusNote: "Collected from Rockstar's interviews and press previews. We're testing each one in-game and will update as we go."
-updated: 2026-11-28
+updated: 2026-11-29
 listType: steps
 listTitle: "New and changed mechanics"
 items:
@@ -146,6 +146,8 @@ items:
     detail: "From Chapter 3, Randy's Wish List asks for high-end cars, some parked only at set hours, with a bonus for undamaged deliveries."
   - title: "Free car repairs early on"
     detail: "In Chapter 1 you can phone Joey for a free repair; later, Scooter Bros Premium gives three free fixes a day, and gas pumps or a Pay 'n' Spray charge."
+  - title: "Mod shops for every style of car"
+    detail: "Launch guides count 14 specialist mod shops (two are Ultimate Edition only); the first opens in Chapter 1's Just a Scratch, and each sells performance and cosmetic parts for its type of vehicle."
   - title: "Strangers and Freaks questlines"
     detail: "Optional side stories unlock chapter by chapter; finishing eight of them earns the Strangers & Freaks trophy."
   - title: "Side activities with 100% targets"
@@ -289,6 +291,7 @@ order: 0
 - [How to get the key cloner](/gameplay/how-to-get-the-key-cloner-in-gta-6/)
 - [How to remove an advanced tracker](/gameplay/how-to-remove-advanced-trackers-in-gta-6/)
 - [How weather works (and why it rarely rains)](/gameplay/how-does-weather-work-in-gta-6/)
+- [How to customize your car (mod shops)](/gameplay/how-to-customize-your-car-in-gta-6/)
 
 ## How we'll update this page
 
