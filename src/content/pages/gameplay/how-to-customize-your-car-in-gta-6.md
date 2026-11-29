@@ -77,3 +77,4 @@ Several of these are already on our [interactive map](/map/interactive/) under G
 - [How to steal and keep cars](/gameplay/how-to-steal-and-keep-cars-in-gta-6/)
 - [How to remove advanced trackers](/gameplay/how-to-remove-advanced-trackers-in-gta-6/)
 - [How to find rare cars](/gameplay/how-to-find-rare-cars-in-gta-6/)
+- [How to get nitrous](/gameplay/how-to-get-nitrous-in-gta-6/)

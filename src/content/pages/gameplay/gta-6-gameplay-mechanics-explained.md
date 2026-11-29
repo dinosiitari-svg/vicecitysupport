@@ -172,6 +172,8 @@ items:
     detail: "The Chapter 3 Dubious Provenance choice reportedly only shifts your criminal profile; handing him the statue earlier is what unlocks the watch and the cash."
   - title: "Body armor"
     detail: "Buy vests at gun stores (about $250 in one guide) or loot them from police car trunks; a blue bar soaks up bullets and damaged armor can't be repaired (launch guides)."
+  - title: "Nitrous"
+    detail: "Buy Nitrous Boost at a mod shop under Performance > Boost (about $5,000 in one guide), fire it with the left stick, and it refills on its own as you drive (launch guide)."
   - title: "Masks"
     detail: "Bandanas and a ski mask are sold in shops, and Chapter 3's Credit Check gives you robbery masks; a mask hides your face but doesn't clear stars (launch guides)."
   - title: "Hurricanes are unlocked, not random from the start"
@@ -300,6 +302,7 @@ order: 0
 - [Secret missions that boost your stats](/gameplay/which-missions-increase-stats-in-gta-6/)
 - [Can you mod GTA 6?](/launch/can-you-mod-gta-6/)
 - [How to get a mask](/gameplay/how-to-get-a-mask-in-gta-6/)
+- [How to get nitrous](/gameplay/how-to-get-nitrous-in-gta-6/)
 
 ## How we'll update this page
 
