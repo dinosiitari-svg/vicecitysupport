@@ -42,7 +42,7 @@ faq:
   - q: "Can you see cops on the minimap in GTA 6?"
     a: "Reportedly not. Police no longer show on the minimap; instead you use the Focus ability to spot nearby officers, even through walls."
   - q: "Does a mask stop you getting a wanted level?"
-    a: "Wearing a mask and avoiding witnesses and cameras may leave police with no description, which shows as a hollow star. This is reported in guides but not yet confirmed in-game."
+    a: "Wearing a mask and avoiding witnesses and cameras may leave police with no description, which shows as a hollow star. This is reported in guides but not yet confirmed in-game. A mask won't clear stars you already have. See [how to get a mask](/gameplay/how-to-get-a-mask-in-gta-6/)."
   - q: "Can you change clothes without going to a store?"
     a: "Launch guides say yes: Jason's and Lucia's personal vehicles let you keep a spare outfit and weapons in the trunk, so you can swap your look after breaking line of sight. Change only once officers can't see you, or they'll just update your description."
   - q: "Does killing cops make it harder to escape?"

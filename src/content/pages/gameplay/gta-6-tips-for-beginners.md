@@ -80,6 +80,8 @@ items:
     detail: "Weapons taken from enemies are Unowned Weapons and disappear once their ammo runs out. Buy a gun to keep it."
   - title: "Watch out for dye packs"
     detail: "Stolen cash can contain dye packs, so not every bundle is clean money."
+  - title: "Flip people off (at your own risk)"
+    detail: "With no weapon out (holster with L1/LB), hold L2/LT on a pedestrian and press R1/RB. In a car, hold Up on the D-pad to pick a target, then press R1/RB. Some people take it badly, and one tester was shot at for it."
 faq:
   - q: "Is there fast travel in GTA 6?"
     a: "Yes, through the Ryde Me app. Book a ride, then interact with the driver to skip the trip for $100."
@@ -96,6 +98,8 @@ faq:
   - q: "What is Scooter Bros Premium?"
     a: "A $12,500 upgrade to the Scooter Bros app that gives three free vehicle deliveries, repairs or impound pickups per in-game day."
 sources:
+  - label: "VICE: how to flip people off in GTA 6 (28 November 2026)"
+    url: "https://www.vice.com/en/article/how-to-flip-people-off-in-gta-6/"
   - label: "The Tab: 37 helpful GTA 6 tips"
     url: "https://thetab.com/2026/11/27/37-helpful-gta-6-tips-i-wish-i-knew-from-the-start-and-you-will-too"
   - label: "The Big Lead: 8 GTA 6 tips the game doesn't tell you"
@@ -111,6 +115,7 @@ order: 11
 
 ## Related guides
 
+- [How to get a mask](/gameplay/how-to-get-a-mask-in-gta-6/)
 - [How to fix your car for free](/gameplay/how-to-fix-your-car-for-free-in-gta-6/)
 - [How to change to GTA 5 controls](/gameplay/how-to-change-controls-in-gta-6/)
 - [How the GTA 6 wanted system works](/gameplay/how-does-the-wanted-system-work-in-gta-6/)

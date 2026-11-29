@@ -172,6 +172,8 @@ items:
     detail: "The Chapter 3 Dubious Provenance choice reportedly only shifts your criminal profile; handing him the statue earlier is what unlocks the watch and the cash."
   - title: "Body armor"
     detail: "Buy vests at gun stores (about $250 in one guide) or loot them from police car trunks; a blue bar soaks up bullets and damaged armor can't be repaired (launch guides)."
+  - title: "Masks"
+    detail: "Bandanas and a ski mask are sold in shops, and Chapter 3's Credit Check gives you robbery masks; a mask hides your face but doesn't clear stars (launch guides)."
   - title: "Hurricanes are unlocked, not random from the start"
     detail: "Finishing Freddie's Strangers and Freaks questline unlocks hurricane weather, which then turns up at random in free roam (one walkthrough)."
   - title: "Melee: punch on Square, block and counter on Cross"
@@ -296,6 +298,7 @@ order: 0
 - [How to customize your car (mod shops)](/gameplay/how-to-customize-your-car-in-gta-6/)
 - [Secret missions that boost your stats](/gameplay/which-missions-increase-stats-in-gta-6/)
 - [Can you mod GTA 6?](/launch/can-you-mod-gta-6/)
+- [How to get a mask](/gameplay/how-to-get-a-mask-in-gta-6/)
 
 ## How we'll update this page
 
