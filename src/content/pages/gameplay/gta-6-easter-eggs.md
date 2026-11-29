@@ -4,7 +4,7 @@ answer: "The biggest find so far is a hidden puzzle that opens a portal back to 
 description: "GTA 6 easter eggs players have found so far: the Vice City portal, the UFO, the Fast and Furious car, the giant crab, the 'Red Hulk' farmer, the simulation house, the merman and the 'Little Sam' cameo."
 status: verifying
 statusNote: "All player reports picked up by the press in launch week. Rockstar hasn't commented, and we haven't checked them in-game yet."
-updated: 2026-11-28
+updated: 2026-11-29
 listType: steps
 listTitle: "Easter eggs found so far"
 items:
@@ -37,7 +37,7 @@ items:
   - title: "Giant mutant crab (Gullet Marsh)"
     detail: "Players report an oversized crab inside a building in Gullet Marsh. Some think it's tied to a crab research facility in Pelican Valley, but nothing links the two yet."
   - title: "The 'Red Hulk' farmer (side quest)"
-    detail: "A side quest has a farmer trying to grow giant strawberries. He moves on to chemicals and ends up as a huge red-skinned mutant. It plays as a parody, not a Marvel crossover. Where the quest starts hasn't been published."
+    detail: "A side quest has a farmer trying to grow giant strawberries. He moves on to chemicals and ends up as a huge red-skinned mutant. It plays as a parody, not a Marvel crossover. GamesRadar reports it starts in Chapter 2 from a crop-dusting poster outside a motel reception, which sends you to McKittrick Farm, and eating the mutated strawberry at the end permanently raises your Stamina."
   - title: "'It's a simulation' house (Belville)"
     detail: "A house that fans first spotted in a photo inside 2021's GTA San Andreas: The Definitive Edition turns out to be in Belville, near Lake Leonida. Its garage hides a conspiracy theorist's den with notes reading IT'S A SIMULATION and WHY CAN'T I LEAVE?, questions about who L and J are, and boat brochures from someone planning to sail out past Leonida's edge (where, fittingly, the jet-ski dog comes to rescue you)."
   - title: "A merman (Shores Keys)"
@@ -66,6 +66,8 @@ faq:
   - q: "Do easter eggs give trophies in GTA 6?"
     a: "Some do. The UFO unlocks The Truth Is Out There. No reward has been reported for the car, the tower egg or the cameo."
 sources:
+  - label: "GamesRadar: all the GTA 6 stat boost missions we've found"
+    url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-increase-stats-missions/"
   - label: "Addicting Games: GTA 6 players discover a haunted hotel with a dark secret (20 Nov)"
     url: "https://www.addictinggames.com/news/gta-6-players-discover-a-haunted-hotel-with-a-dark-secret"
   - label: "Gfinity: how to find Cool Dog (Lucky Dog)"
@@ -110,7 +112,7 @@ order: 28
 ## What isn't confirmed yet
 
 - Exact spots for the car, the tower, the parrots' liquor store and the horse statue. Both are described in words only, so they're waiting in our map queue rather than on the map.
-- Exact spots for the crab building, the Belville house, the merman's island and Max Manhours' cabin, and where the strawberry farmer's side quest begins.
+- Exact spots for the crab building, the Belville house, the merman's island and Max Manhours' cabin.
 - Whether Max Manhours' story leads anywhere. One guide says it has no reward and no confirmed ending.
 - Clips of a giant kraken and an NPC who can't be killed are going around, but nobody has said where or how to find them. We're leaving them off this list until someone does.
 - Whether the Little Sam character really is a Sam Houser cameo. That's fan speculation.
@@ -122,6 +124,7 @@ order: 28
 
 ## Related guides
 
+- [Secret missions that boost your stats](/gameplay/which-missions-increase-stats-in-gta-6/)
 - [Where is the UFO in GTA 6?](/gameplay/where-is-the-ufo-in-gta-6/)
 - [Where is Bigfoot in GTA 6?](/gameplay/where-is-bigfoot-in-gta-6/)
 - [How to find the secret Hell mission](/gameplay/how-to-find-the-hell-mission-in-gta-6/)

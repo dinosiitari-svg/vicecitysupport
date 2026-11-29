@@ -4,7 +4,7 @@ answer: "GTA 6 has three stats you can train: Health goes up with weight workout
 description: "How to raise Health, Stamina and Focus in GTA 6: which workouts and activities train each stat, the gym, eating, resting and where to check progress."
 status: verifying
 statusNote: "Based on launch-week guides that mostly agree. Health-from-weights and the gym price come from one guide each; we're checking both in-game."
-updated: 2026-11-25
+updated: 2026-11-29
 listType: steps
 listTitle: "How to train each stat"
 items:
@@ -45,6 +45,8 @@ faq:
     a: "It works like Dead Eye in Red Dead Redemption 2: time slows a little so you can aim or spot things. One guide says your criminal profile changes how you earn it in combat, with non-lethal takedowns for Professional or Hardened players and headshots for Violent or Psycho ones."
   - q: "Where are the gyms in GTA 6?"
     a: "Gyms are spread across the map and most need a membership, bought at the front desk the first time you walk in. Jason's house in Key Lento has free weights and a heavy bag, so you can train for free early on."
+  - q: "Are there missions that permanently raise your stats?"
+    a: "Yes. Players have found six hidden side activities that boost maximum Health, Stamina or Focus in one go, including the alien abduction, Circles of Hell and an iguana shooting bet. See our stat boost missions guide."
 sources:
   - label: "Game Rant: how to increase all stats in GTA 6"
     url: "https://gamerant.com/gta-6-upgrade-stats-fast-health-stamina-focus/"
@@ -61,6 +63,7 @@ order: 17
 
 ## Related guides
 
+- [Secret missions that boost your stats](/gameplay/which-missions-increase-stats-in-gta-6/)
 - [How to heal](/gameplay/how-to-heal-in-gta-6/)
 - [Character customization: clothes, hair and tattoos](/gameplay/how-to-change-your-look-in-gta-6/)
 - [Fishing, hunting and side activities](/gameplay/can-you-fish-and-hunt-in-gta-6/)

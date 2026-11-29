@@ -4,7 +4,7 @@ answer: "GTA 6 keeps a six-star wanted level, but police only come after you onc
 description: "GTA 6's wanted system explained: six stars, what the solid, flashing and hollow stars mean, how police identify you, hot areas and how to lose the cops."
 status: verifying
 statusNote: "Based on Rockstar's pre-launch interviews, press previews and launch-week guides. We're checking every detail in-game now that GTA 6 is out."
-updated: 2026-11-22
+updated: 2026-11-29
 listType: steps
 listTitle: "How to lose a wanted level"
 items:
@@ -49,7 +49,13 @@ faq:
     a: "Yes. Guides agree that shooting officers or running people over raises your wanted level, and violence also hurts your criminal profile. Hiding, switching cars and changing your look work better than fighting."
   - q: "Can you talk your way out of a wanted level?"
     a: "At one star, sometimes. Aim at an officer who hasn't drawn a gun and you get options to defuse or provoke; a reviewer reports defusing can clear a one-star wanted level, but some officers attack anyway."
+  - q: "What do white, grey and red wanted stars mean?"
+    a: "A tips list published 27 November breaks it down: white outlined stars mean police know a crime happened but not that it was you; solid white means they're trying to identify you; grey means they know it was you but have lost you; red outlined means you don't currently match their description; solid red means they're on high alert for someone who looks like you. This adds to the solid, flashing and hollow styles above and comes from one source, so treat it as unconfirmed."
+  - q: "What's the difference between a blue and red search zone?"
+    a: "Reportedly, a blue search zone means police are searching the area but haven't linked you to the crime, while a red zone means they have. Leave a red zone and change your look before going back."
 sources:
+  - label: "The Tab: 37 helpful GTA 6 tips"
+    url: "https://thetab.com/2026/11/27/37-helpful-gta-6-tips-i-wish-i-knew-from-the-start-and-you-will-too"
   - label: "PC Gamer: how to reach six stars in GTA 6"
     url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-six-stars/"
   - label: "VGTimes: police dogs, fuel and longer nights from EDGE's preview"

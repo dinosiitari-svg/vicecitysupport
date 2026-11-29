@@ -5,7 +5,7 @@ answer: "GTA 6 is on PlayStation 5 and Xbox Series X|S, released November 19, 20
 description: "GTA 6 platforms confirmed: PS5 and Xbox Series X|S. Is it on PC, PS4, Xbox One or Switch 2? Here's what Rockstar has actually announced."
 status: verified
 lastVerified: 2026-11-13
-updated: 2026-11-26
+updated: 2026-11-29
 listType: locations
 listTitle: "Platform status at launch"
 items:
@@ -24,6 +24,8 @@ faq:
     a: "No. GTA 6 has only been announced for PS5 and Xbox Series X|S."
   - q: "When does GTA 6 come out?"
     a: "November 19, 2026."
+  - q: "Can you mod GTA 6?"
+    a: "Not on PS5 or Xbox. Rockstar's official Cfx Marketplace for mods currently covers GTA 5 and Red Dead Redemption 2 only. More in our Can you mod GTA 6? guide."
   - q: "Can you play GTA 6 on PC with a fan port or emulator?"
     a: "Not properly. Unofficial projects that run the Xbox version on PC have reported anywhere from three to about 25 frames per second, and they keep disappearing: Take-Two had thousands of related GitHub repositories taken down, one project lead quit after its Discord server was removed, and another port's code vanished within an hour of going up. Avoid downloads that promise a playable PC version; none is official."
 sources:

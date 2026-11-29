@@ -3,8 +3,8 @@ question: "What should you know before you start GTA 6? Beginner tips"
 answer: "Eat and drink before trouble starts (it tops up health, stamina and Focus), use your car's trunk as a wardrobe and gun locker, scan stolen cars for trackers with WAINK, fix cars cheaply at gas pumps, and hold down on the D-pad to see nearby activities without opening the map. Most of these systems aren't explained up front."
 description: "GTA 6 beginner tips from launch-week hands-on play: Focus, food, trunk storage, car trackers, cheap repairs, pushing cars, faster swimming, casing robberies and which buildings you can enter."
 status: verifying
-statusNote: "Based on reviewers' hands-on tips published on launch day (Kotaku and The Big Lead, 18 November 2026). Button prompts are for PlayStation controllers; we're checking each one in-game."
-updated: 2026-11-25
+statusNote: "Based on reviewers' hands-on tips published on launch day (Kotaku and The Big Lead, 18 November 2026) and The Tab (27 November). Button prompts are for PlayStation controllers; we're checking each one in-game."
+updated: 2026-11-29
 listType: steps
 listTitle: "Spoiler-free tips for your first hours"
 items:
@@ -64,6 +64,22 @@ items:
     detail: "You don't need the code or a sticky bomb. A grenade, a rocket or a propane tank going off next to a safe will open it, though you may lose some of what's inside."
   - title: "Don't stockpile cash in Chapter 1"
     detail: "Your cash, bank balance, Jason's house stash and cars are wiped when Chapter 1 ends. Spend on guns and clothes, and move up to $5,000 into Family Savings before the call from Kat and Mattia."
+  - title: "Read the Focus colours"
+    detail: "With Focus on, red marks weapons, explosives and enemies, purple marks drugs, green marks cash and white marks things you can interact with."
+  - title: "Duck in the driver's seat"
+    detail: "Hold Circle/B while driving to lean down out of sight of passing police."
+  - title: "Drive at the speed limit"
+    detail: "Hold R2/RT about halfway to cruise at the speed limit, which draws less attention (on PS5 you feel a click in the adaptive trigger). Auto Drive is another low-profile option."
+  - title: "Leave the engine running"
+    detail: "Double-tap Triangle/Y to get out with the engine on, ready for a quick getaway. Hold Triangle/Y instead to climb into the back seat."
+  - title: "Carry pet treats"
+    detail: "Treats from any convenience store distract guard dogs. Firing at the ground near a dog also scares it off without hurting it, which is better for your criminal profile."
+  - title: "Know your hit markers"
+    detail: "White hit markers mean the target is still up, yellow means incapacitated and red means killed or fatally wounded."
+  - title: "Picked-up guns don't last"
+    detail: "Weapons taken from enemies are Unowned Weapons and disappear once their ammo runs out. Buy a gun to keep it."
+  - title: "Watch out for dye packs"
+    detail: "Stolen cash can contain dye packs, so not every bundle is clean money."
 faq:
   - q: "Is there fast travel in GTA 6?"
     a: "Yes, through the Ryde Me app. Book a ride, then interact with the driver to skip the trip for $100."
@@ -80,6 +96,8 @@ faq:
   - q: "What is Scooter Bros Premium?"
     a: "A $12,500 upgrade to the Scooter Bros app that gives three free vehicle deliveries, repairs or impound pickups per in-game day."
 sources:
+  - label: "The Tab: 37 helpful GTA 6 tips"
+    url: "https://thetab.com/2026/11/27/37-helpful-gta-6-tips-i-wish-i-knew-from-the-start-and-you-will-too"
   - label: "The Big Lead: 8 GTA 6 tips the game doesn't tell you"
     url: "https://www.thebiglead.com/gta-6-tips-the-game-doesnt-tell-you/"
   - label: "PowerPyx: GTA 6 all convenience store locations (72 stores, what they sell)"
