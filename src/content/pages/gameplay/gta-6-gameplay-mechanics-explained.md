@@ -95,7 +95,7 @@ items:
   - title: "Steal a fighter jet"
     detail: "Jets, tanks and an attack helicopter are kept at the Mile Zero Air Station military base in the Keys; expect a big wanted level."
   - title: "Fly a plane from the airport"
-    detail: "Passenger jets sit on the runways at Vice City International Airport and can reportedly be taken."
+    detail: "Passenger jets sit on the runways at Vice City International Airport and can reportedly be taken. Easier early planes: seaplanes at the Southwind docks and crop dusters at rural airstrips."
   - title: "Story choices shape your profile"
     detail: "Sparing or killing Arnold in Hey Arnold! is reported to change Jason's criminal profile, but not the story."
   - title: "Cryptid sightings"
@@ -294,6 +294,7 @@ order: 0
 - [How to play golf and mini golf](/gameplay/how-to-play-golf-in-gta-6/)
 - [How to get the key cloner](/gameplay/how-to-get-the-key-cloner-in-gta-6/)
 - [How to remove an advanced tracker](/gameplay/how-to-remove-advanced-trackers-in-gta-6/)
+- [Where to find a plane](/gameplay/where-to-find-a-plane-in-gta-6/)
 - [How weather works (and why it rarely rains)](/gameplay/how-does-weather-work-in-gta-6/)
 - [How to customize your car (mod shops)](/gameplay/how-to-customize-your-car-in-gta-6/)
 - [Secret missions that boost your stats](/gameplay/which-missions-increase-stats-in-gta-6/)

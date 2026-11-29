@@ -50,6 +50,7 @@ order: 29
 
 ## Related guides
 
+- [Where to find a plane](/gameplay/where-to-find-a-plane-in-gta-6/)
 - [Where is the airport in GTA 6?](/gameplay/where-is-the-airport-in-gta-6/)
 - [How to get a helicopter (no wanted level)](/gameplay/how-to-get-a-helicopter-in-gta-6/)
 - [How the GTA 6 wanted system works](/gameplay/how-does-the-wanted-system-work-in-gta-6/)

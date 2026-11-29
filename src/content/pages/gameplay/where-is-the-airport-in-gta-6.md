@@ -38,6 +38,7 @@ order: 30
 
 ## Related guides
 
+- [Where to find a plane](/gameplay/where-to-find-a-plane-in-gta-6/)
 - [How to get a fighter jet](/gameplay/how-to-get-a-fighter-jet-in-gta-6/)
 - [How to make money in GTA 6](/gameplay/how-to-make-money-in-gta-6/)
 - [All GTA 6 gameplay mechanics](/gameplay/gta-6-gameplay-mechanics-explained/)

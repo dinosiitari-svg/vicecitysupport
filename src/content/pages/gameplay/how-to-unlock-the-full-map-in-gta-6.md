@@ -45,6 +45,7 @@ order: 52
 
 ## Related guides
 
+- [Where to find a plane](/gameplay/where-to-find-a-plane-in-gta-6/)
 - [How big is the GTA 6 map?](/launch/how-big-is-the-gta-6-map/)
 - [How to get a helicopter](/gameplay/how-to-get-a-helicopter-in-gta-6/)
 - [How to get a fighter jet](/gameplay/how-to-get-a-fighter-jet-in-gta-6/)

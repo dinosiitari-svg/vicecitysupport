@@ -52,6 +52,7 @@ order: 53
 
 ## Related guides
 
+- [Where to find a plane](/gameplay/where-to-find-a-plane-in-gta-6/)
 - [How to unlock the full map](/gameplay/how-to-unlock-the-full-map-in-gta-6/)
 - [How to get a fighter jet](/gameplay/how-to-get-a-fighter-jet-in-gta-6/)
 - [Where is the airport?](/gameplay/where-is-the-airport-in-gta-6/)

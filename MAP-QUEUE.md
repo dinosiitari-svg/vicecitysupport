@@ -19,6 +19,21 @@ Set `"status": "confirmed"` only once you've seen it in-game yourself.
 
 ## Pending
 
+### 2026-11-29 · Planes · "Bottcher Duster airstrip off Boundary Road, Mariana County"
+- Source: https://beebom.com/how-to-get-plane-in-gta-6/ (guide, 19 Nov; no coordinates)
+- Small airstrip off Boundary Road, about 1.4 km from Jason's Key Lento house; reached by driving north toward Hamlet then looping south. Two gtadb "Airfield" markers sit in Mariana County, so it's unclear which one this is.
+- Suggested category: `vehicle-spots`.
+
+### 2026-11-29 · Planes · "McKittrick Farm airstrip (Kyle's Mallard), Frogswater"
+- Source: https://howtovideogame.com/gta-6-plane-locations/ (guide, 25 Nov; no coordinates)
+- Dirt runway with hangars at McKittrick Farm, Frogswater, Kelly County, just east of Port Gellhorn. The gtadb "Airfield" marker labelled Port Gellhorn may be it, but the source doesn't say so.
+- Suggested category: `vehicle-spots`.
+
+### 2026-11-29 · Planes · "Wild Hog Point small planes, western Kelly County"
+- Source: https://gtaculture.com/guides/gta-6-how-to-get-a-plane-helicopter (fan wiki citing GameSpot, 27 Nov; no coordinates)
+- On the coast west of Port Gellhorn. Open two-seat planes parked. No Wild Hog Point marker to derive from.
+- Suggested category: `vehicle-spots`.
+
 ### 2026-11-29 00:15 · Mod shops · "Eight mod shops not yet on the map"
 - Source: https://www.powerpyx.com/gta-6-all-mod-shops-locations/ , https://gamesfuze.com/locations/how-to-customize-your-car-in-gta-6-all-locations/ (guides, 18–24 Nov; county only, no coordinates)
 - Capri Classic (muscle cars, Mariana County); Two Wheel Fury Motorsport (sports bikes, Vice-Dale); Vice Auto Customs (tuners, Vice-Dale); Lowballers Customs (lowriders, Vice-Dale); Stockyard Speedshop (hot rods, Vice-Dale); Whisler Motorsport (racing, Kelly County); Dirt Merchants (dirt bikes, Kelly County); Ledford Motorcycle Workshop (choppers, Lummox County). Already pinned: Coastal Auto Care, Euroform, Vice Vinyl, Rideout Customs, Wasteland Off-Road, One-Eyed Willie's. In-game: Map > Vehicles > Mod Shops lists discovered ones.
