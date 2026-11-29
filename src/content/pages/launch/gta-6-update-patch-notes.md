@@ -5,7 +5,7 @@ description: "GTA 6 update patch notes (November 23, 2026): all 7 fixes from Roc
 status: verified
 lastVerified: 2026-11-23
 statusNote: "The fix list is from Rockstar Support. Download sizes and the remaining bug come from press and player reports."
-updated: 2026-11-23
+updated: 2026-11-30
 listType: steps
 listTitle: "November 23, 2026 update: what Rockstar fixed"
 items:
@@ -33,7 +33,7 @@ faq:
   - q: "Does it fix getting stuck as Lucia after Missing Persons?"
     a: "Apparently not. Players still report that finishing the Missing Persons side mission in Kelly County during Chapter 3 can leave you unable to switch back to Jason. Rockstar hasn't mentioned it. Keep a manual save from before that mission."
   - q: "Does the update change performance or graphics?"
-    a: "The notes don't mention frame rate, graphics or performance modes."
+    a: "The notes don't mention frame rate, graphics or performance modes. Some PS5 and PS5 Pro players say textures and lighting look worse since the update, but Rockstar hasn't commented. See our graphics downgrade page for what's reported and the display reset players are trying."
   - q: "What came before this update?"
     a: "Earlier updates 01.002.000 (November 13) and 01.002.001 (November 16) arrived before launch with no public patch notes. This November 23 update is the first one with notes from Rockstar."
 sources:
@@ -45,11 +45,14 @@ sources:
     url: "https://www.keengamer.com/articles/news/gta-6-gets-new-update-on-ps5-and-xbox-full-patch-notes-revealed/"
   - label: "PlayStation LifeStyle: GTA 6 PS5 update 1.002.002 rolling out"
     url: "https://www.playstationlifestyle.net/2026/11/23/gta-6-update-1002002-november-23-2026-patch-notes"
+  - label: "Dexerto: PS5 settings trick for the reported graphics downgrade"
+    url: "https://www.dexerto.com/gta/gta-6-players-say-simple-ps5-settings-trick-fixes-graphics-downgrade-after-first-patch-3431987/"
 order: 1
 ---
 
 ## Related
 
+- [Did GTA 6 get a graphics downgrade after the update?](/launch/did-gta-6-get-a-graphics-downgrade/)
 - [Why won't GTA 6 start?](/launch/why-wont-gta-6-start/)
 - [How does the wanted system work?](/gameplay/how-does-the-wanted-system-work-in-gta-6/)
 - [How to save in GTA 6](/gameplay/how-to-save-in-gta-6/)
