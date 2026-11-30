@@ -4,7 +4,7 @@ answer: "You can rob stores just by walking in and pulling a weapon, with no mis
 description: "How GTA 6 robberies work: rob any store, when jewelry stores and banks unlock, masks, wanted level, safes and fencing your loot."
 status: verifying
 statusNote: "Pieced together from press previews and a pre-launch trophy guide. Payouts and cooldowns aren't confirmed yet; we're testing in-game."
-updated: 2026-11-30
+updated: 2026-12-01
 listType: steps
 listTitle: "How a robbery plays out"
 items:
@@ -30,7 +30,7 @@ faq:
   - q: "How do you get the snap gun in GTA 6?"
     a: "Yasmani gives it to you in Chapter 3, after the jewelry job in the mission Dubious Provenance. Use it on a locked door, find the lock's sweet spot with the left stick, then hold the right trigger until the meter fills. It's quieter than kicking the door in, but the alarm can still go off from other doors, smashed display cases or staff. Open the back door to reach the office, where you can switch the alarm off."
   - q: "Can you rob banks in GTA 6?"
-    a: "Yes. Large bank vault robberies and armored trucks are reported to open after the optional Chapter 4 mission That's Where The Money Is."
+    a: "Yes. Bank vault jobs are reported to open after the optional Chapter 4 mission That's Where The Money Is. Guides disagree on whether free-roam armored trucks need that mission too: one says you can rob security vans before it. See our armored truck guide."
   - q: "How much money do robberies pay in GTA 6?"
     a: "Not confirmed. Pre-launch reports suggested small stores pay a couple of thousand dollars at most, with jewelry stores and banks paying much more. We'll add real figures once we've tested them."
   - q: "How do you know if a store has a safe?"
@@ -67,6 +67,7 @@ order: 3
 
 - [How to rob a jewelry store](/gameplay/how-to-rob-a-jewelry-store-in-gta-6/)
 - [How to rob an ATM](/gameplay/how-to-rob-an-atm-in-gta-6/)
+- [How to rob an armored truck](/gameplay/how-to-rob-an-armored-truck-in-gta-6/)
 - [How Smash 'n' Grab robberies work](/gameplay/how-do-smash-and-grab-robberies-work-in-gta-6/)
 - [How to lose the cops](/gameplay/how-to-lose-the-cops-in-gta-6/)
 - [How to get a mask](/gameplay/how-to-get-a-mask-in-gta-6/)

@@ -4,7 +4,7 @@ answer: "In GTA 6 story mode you make money mainly by robbing places, from corne
 description: "How to make money in GTA 6: robberies, fencing loot, banking cash at ATMs, selling cards, and why you need money to progress the story."
 status: verifying
 statusNote: "Based on Rockstar interviews, press previews and early guides. Exact payouts aren't confirmed yet; we're testing in-game and will add real numbers."
-updated: 2026-11-22
+updated: 2026-12-01
 listType: steps
 listTitle: "The money loop, step by step"
 items:
@@ -73,6 +73,8 @@ GTA 6 separates your money into three pots, and knowing the difference saves you
 - [How to open a bank account](/gameplay/how-to-open-a-bank-account-in-gta-6/)
 - [Where are the ATMs?](/gameplay/where-are-the-atms-in-gta-6/)
 - [How robberies work in GTA 6](/gameplay/how-do-robberies-work-in-gta-6/)
+- [How to rob an armored truck](/gameplay/how-to-rob-an-armored-truck-in-gta-6/)
+- [Is there a money glitch? (stash bag duplication)](/gameplay/is-there-a-money-glitch-in-gta-6/)
 - [How collectible cards work (and what they sell for)](/collectibles/how-do-collectible-cards-work-in-gta-6/)
 - [How the wanted system works](/gameplay/how-does-the-wanted-system-work-in-gta-6/)
 

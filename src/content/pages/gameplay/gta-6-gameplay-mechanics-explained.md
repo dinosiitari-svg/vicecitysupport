@@ -4,7 +4,7 @@ answer: "GTA 6's biggest changes are a reworked wanted system that depends on wi
 description: "Every new GTA 6 gameplay mechanic in one list: wanted system, character switching, driving, carjacking, respawns, money, robberies and more."
 status: verifying
 statusNote: "Collected from Rockstar's interviews and press previews. We're testing each one in-game and will update as we go."
-updated: 2026-11-30
+updated: 2026-12-01
 listType: steps
 listTitle: "New and changed mechanics"
 items:
@@ -198,6 +198,10 @@ items:
     detail: "Open in Chapter 3 with Yasmani; the quiet route is Snap Gun on the back door, alarm off, footage wiped, safe code from a note in the office (guides: roughly $4,500–$25,000 a store)."
   - title: "Ripping out ATMs"
     detail: "Hook a towable ATM with a winch vehicle, drag it until the cash cassettes fall out, then shoot them open for marked bills (launch reports)."
+  - title: "Armored truck robberies"
+    detail: "Stop a security van on its Vice City route, blow the back doors with a sticky bomb and take the cash trays as marked bills; guides report about $10,000–$22,000 a truck."
+  - title: "Stash bag money glitch"
+    detail: "Dropping and picking up a stash bag while crouched raises its value each time; reported to still work after Update 1.003 (unintended, may be patched)."
 faq:
   - q: "Is GTA 6 more realistic than GTA 5?"
     a: "In several systems, yes: police need witnesses, driving and carjacking were rebuilt, and Jason and Lucia have needs like food and sleep."
@@ -315,6 +319,8 @@ order: 0
 - [How to lose the cops](/gameplay/how-to-lose-the-cops-in-gta-6/)
 - [How to rob a jewelry store](/gameplay/how-to-rob-a-jewelry-store-in-gta-6/)
 - [How to rob an ATM](/gameplay/how-to-rob-an-atm-in-gta-6/)
+- [How to rob an armored truck](/gameplay/how-to-rob-an-armored-truck-in-gta-6/)
+- [Is there a money glitch?](/gameplay/is-there-a-money-glitch-in-gta-6/)
 
 ## How we'll update this page
 
