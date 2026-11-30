@@ -194,6 +194,10 @@ items:
     detail: "One guide counts 35, opening in Chapter 2 (pawn shops) and Chapter 3 (jewelry stores); 34 are needed for 100%, and the back-room safe has to be looted too."
   - title: "Losing the cops"
     detail: "Break line of sight, then change car, outfit or weapon so the police description is wrong, and leave the search zone; fighting back makes it harder (launch guides)."
+  - title: "Jewelry store robberies"
+    detail: "Open in Chapter 3 with Yasmani; the quiet route is Snap Gun on the back door, alarm off, footage wiped, safe code from a note in the office (guides: roughly $4,500–$25,000 a store)."
+  - title: "Ripping out ATMs"
+    detail: "Hook a towable ATM with a winch vehicle, drag it until the cash cassettes fall out, then shoot them open for marked bills (launch reports)."
 faq:
   - q: "Is GTA 6 more realistic than GTA 5?"
     a: "In several systems, yes: police need witnesses, driving and carjacking were rebuilt, and Jason and Lucia have needs like food and sleep."
@@ -309,6 +313,8 @@ order: 0
 - [How to get nitrous](/gameplay/how-to-get-nitrous-in-gta-6/)
 - [How Smash 'n' Grab robberies work](/gameplay/how-do-smash-and-grab-robberies-work-in-gta-6/)
 - [How to lose the cops](/gameplay/how-to-lose-the-cops-in-gta-6/)
+- [How to rob a jewelry store](/gameplay/how-to-rob-a-jewelry-store-in-gta-6/)
+- [How to rob an ATM](/gameplay/how-to-rob-an-atm-in-gta-6/)
 
 ## How we'll update this page
 

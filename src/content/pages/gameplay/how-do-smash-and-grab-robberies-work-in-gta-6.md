@@ -45,6 +45,7 @@ order: 83
 
 ## Related guides
 
+- [How to rob a jewelry store, step by step](/gameplay/how-to-rob-a-jewelry-store-in-gta-6/)
 - [How robberies work](/gameplay/how-do-robberies-work-in-gta-6/)
 - [How to get a mask](/gameplay/how-to-get-a-mask-in-gta-6/)
 - [Where the fences are](/gameplay/where-are-the-fences-in-gta-6/)

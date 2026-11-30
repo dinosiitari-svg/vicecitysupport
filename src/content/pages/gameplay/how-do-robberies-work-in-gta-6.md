@@ -26,7 +26,7 @@ items:
     detail: "Carried cash is reported to be lost if you die, so deposit it at an ATM."
 faq:
   - q: "When can you rob jewelry stores in GTA 6?"
-    a: "A pre-launch trophy guide reports jewelry store robberies, and the Snap Gun tool, unlock after Chapter 3."
+    a: "In Chapter 3, through Yasmani's jewelry jobs, which also give you the Snap Gun. See [how to rob a jewelry store](/gameplay/how-to-rob-a-jewelry-store-in-gta-6/)."
   - q: "How do you get the snap gun in GTA 6?"
     a: "Yasmani gives it to you in Chapter 3, after the jewelry job in the mission Dubious Provenance. Use it on a locked door, find the lock's sweet spot with the left stick, then hold the right trigger until the meter fills. It's quieter than kicking the door in, but the alarm can still go off from other doors, smashed display cases or staff. Open the back door to reach the office, where you can switch the alarm off."
   - q: "Can you rob banks in GTA 6?"
@@ -37,6 +37,8 @@ faq:
     a: "Select the business on the map. A launch-day guide says it shows whether there's a safe, the security level and the rough value of the goods."
   - q: "Do robberies count toward 100%?"
     a: "Guides list optional robberies among the things to clear for completion. We'll confirm exactly which ones count."
+  - q: "Can you rob ATMs in GTA 6?"
+    a: "Yes, by ripping towable ATMs out of the wall with a winch vehicle and breaking the cash cassettes open. See [how to rob an ATM](/gameplay/how-to-rob-an-atm-in-gta-6/)."
   - q: "What are Smash 'n' Grabs?"
     a: "Pawn shop and jewelry store robberies. One launch guide counts 35 of them, with 34 needed for 100%. See [how Smash 'n' Grabs work](/gameplay/how-do-smash-and-grab-robberies-work-in-gta-6/)."
 sources:
@@ -63,6 +65,8 @@ order: 3
 
 ## Related
 
+- [How to rob a jewelry store](/gameplay/how-to-rob-a-jewelry-store-in-gta-6/)
+- [How to rob an ATM](/gameplay/how-to-rob-an-atm-in-gta-6/)
 - [How Smash 'n' Grab robberies work](/gameplay/how-do-smash-and-grab-robberies-work-in-gta-6/)
 - [How to lose the cops](/gameplay/how-to-lose-the-cops-in-gta-6/)
 - [How to get a mask](/gameplay/how-to-get-a-mask-in-gta-6/)
