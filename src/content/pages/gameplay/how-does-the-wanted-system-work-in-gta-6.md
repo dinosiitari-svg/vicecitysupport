@@ -4,7 +4,7 @@ answer: "GTA 6 keeps a six-star wanted level, but police only come after you onc
 description: "GTA 6's wanted system explained: six stars, what the solid, flashing and hollow stars mean, how police identify you, hot areas and how to lose the cops."
 status: verifying
 statusNote: "Based on Rockstar's pre-launch interviews, press previews and launch-week guides. We're checking every detail in-game now that GTA 6 is out."
-updated: 2026-11-29
+updated: 2026-11-30
 listType: steps
 listTitle: "How to lose a wanted level"
 items:
@@ -76,6 +76,8 @@ sources:
     url: "https://tech.yahoo.com/gaming/articles/gta-6-wanted-level-explained-170115765.html"
 order: 1
 ---
+
+For a step-by-step escape guide, see [how to lose the cops](/gameplay/how-to-lose-the-cops-in-gta-6/).
 
 ## What's new compared with GTA V
 

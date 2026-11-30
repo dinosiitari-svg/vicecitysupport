@@ -4,7 +4,7 @@ answer: "GTA 6's biggest changes are a reworked wanted system that depends on wi
 description: "Every new GTA 6 gameplay mechanic in one list: wanted system, character switching, driving, carjacking, respawns, money, robberies and more."
 status: verifying
 statusNote: "Collected from Rockstar's interviews and press previews. We're testing each one in-game and will update as we go."
-updated: 2026-11-29
+updated: 2026-11-30
 listType: steps
 listTitle: "New and changed mechanics"
 items:
@@ -190,6 +190,10 @@ items:
     detail: "Rain can fall in one area while another stays sunny; a launch bug kept skies clear for hours until the 23 November patch, and a Cycle Weather cheat unlocks after the story."
   - title: "Hidden missions raise your stats"
     detail: "Secrets like the alien abduction, Circles of Hell and an iguana shooting bet give one-off boosts to maximum Health, Stamina or Focus."
+  - title: "Smash 'n' Grabs: pawn shops and jewelry stores"
+    detail: "One guide counts 35, opening in Chapter 2 (pawn shops) and Chapter 3 (jewelry stores); 34 are needed for 100%, and the back-room safe has to be looted too."
+  - title: "Losing the cops"
+    detail: "Break line of sight, then change car, outfit or weapon so the police description is wrong, and leave the search zone; fighting back makes it harder (launch guides)."
 faq:
   - q: "Is GTA 6 more realistic than GTA 5?"
     a: "In several systems, yes: police need witnesses, driving and carjacking were rebuilt, and Jason and Lucia have needs like food and sleep."
@@ -303,6 +307,8 @@ order: 0
 - [Can you mod GTA 6?](/launch/can-you-mod-gta-6/)
 - [How to get a mask](/gameplay/how-to-get-a-mask-in-gta-6/)
 - [How to get nitrous](/gameplay/how-to-get-nitrous-in-gta-6/)
+- [How Smash 'n' Grab robberies work](/gameplay/how-do-smash-and-grab-robberies-work-in-gta-6/)
+- [How to lose the cops](/gameplay/how-to-lose-the-cops-in-gta-6/)
 
 ## How we'll update this page
 

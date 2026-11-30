@@ -4,7 +4,7 @@ answer: "You can rob stores just by walking in and pulling a weapon, with no mis
 description: "How GTA 6 robberies work: rob any store, when jewelry stores and banks unlock, masks, wanted level, safes and fencing your loot."
 status: verifying
 statusNote: "Pieced together from press previews and a pre-launch trophy guide. Payouts and cooldowns aren't confirmed yet; we're testing in-game."
-updated: 2026-11-19
+updated: 2026-11-30
 listType: steps
 listTitle: "How a robbery plays out"
 items:
@@ -37,7 +37,11 @@ faq:
     a: "Select the business on the map. A launch-day guide says it shows whether there's a safe, the security level and the rough value of the goods."
   - q: "Do robberies count toward 100%?"
     a: "Guides list optional robberies among the things to clear for completion. We'll confirm exactly which ones count."
+  - q: "What are Smash 'n' Grabs?"
+    a: "Pawn shop and jewelry store robberies. One launch guide counts 35 of them, with 34 needed for 100%. See [how Smash 'n' Grabs work](/gameplay/how-do-smash-and-grab-robberies-work-in-gta-6/)."
 sources:
+  - label: "PowerPyx: GTA 6 all Smash 'n' Grabs locations"
+    url: "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
   - label: "PC Gamer: how to get a snap gun in GTA 6"
     url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-snap-gun/"
   - label: "PC Gamer: GTA 6 safe codes and where to find them"
@@ -59,6 +63,8 @@ order: 3
 
 ## Related
 
+- [How Smash 'n' Grab robberies work](/gameplay/how-do-smash-and-grab-robberies-work-in-gta-6/)
+- [How to lose the cops](/gameplay/how-to-lose-the-cops-in-gta-6/)
 - [How to get a mask](/gameplay/how-to-get-a-mask-in-gta-6/)
 - [How safe codes work](/gameplay/how-do-safe-codes-work-in-gta-6/)
 - [How gang Illegal Operations work](/gameplay/how-do-gang-illegal-operations-work-in-gta-6/)
