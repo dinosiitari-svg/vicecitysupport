@@ -1,14 +1,16 @@
 ---
 question: "Did GTA 6 get a graphics downgrade after the update?"
-seoTitle: "Did GTA 6 Get a Graphics Downgrade? Update 01.002.002 and the PS5 HDR Fix"
-answer: "Nobody has proved it yet. Since update 01.002.002 (November 23, 2026), some PS5 and PS5 Pro players say textures, lighting, clouds and hair look worse, but many others see no difference. Rockstar hasn't commented, and the patch notes list no graphics changes. A console display reset that players share (turn HDR off, drop to 1080p, restart, then switch both back) is said to fix it for some people."
-description: "Did GTA 6 get a graphics downgrade? What players report after update 01.002.002 on PS5 and PS5 Pro, the HDR/resolution reset trick, and what Rockstar has said."
+seoTitle: "Did GTA 6 Get a Graphics Downgrade? Update 1.003 Fixes and the PS5 HDR Reset"
+answer: "Nobody has proved a deliberate downgrade. After update 01.002.002 (November 23, 2026), some PS5 and PS5 Pro players said textures, lighting, clouds and hair looked worse, while many others saw no difference. Rockstar never called it a downgrade, but update 1.003 on November 30 fixes blurry road textures, low-detail cars, pop-in, shadow flicker and ghosting, which covers many of the complaints. Install it first. If things still look off, players share a display reset: HDR off, 1080p, restart, then switch both back."
+description: "Did GTA 6 get a graphics downgrade? What PS5 players reported after 01.002.002, the graphics fixes in update 1.003, and the HDR reset trick."
 status: verifying
-statusNote: "These are player reports from Reddit and X, gathered by Dexerto and other outlets on November 28–29, 2026. Rockstar hasn't confirmed any visual change, and the fix below is unverified."
+statusNote: "The complaints are player reports from Reddit and X (Dexerto and others, November 28–29, 2026). The 1.003 graphics fixes come from Rockstar's notes as reported by Push Square. The display reset below is unverified."
 updated: 2026-11-30
 listType: steps
 listTitle: "The display reset players are trying (PS5)"
 items:
+  - title: "Install update 1.003 first"
+    detail: "Released November 30, 2026 (about 1.18 GB on PS5). It fixes several texture, pop-in, shadow and anti-aliasing problems, so check again after it's installed before trying anything else."
   - title: "Close GTA 6 completely"
     detail: "Quit the game from the home screen rather than leaving it suspended."
   - title: "Turn HDR off and set the resolution to 1080p"
@@ -23,7 +25,9 @@ faq:
   - q: "What do players say looks worse?"
     a: "The most common complaints are blurrier textures on buildings with more pop-in in the distance, flatter lighting at sunrise and sunset, low-resolution clouds, hazy or washed-out rain and reflections, and softer hair and faces on Jason and Lucia. The first widely shared post came from a PS5 Pro owner."
   - q: "Has Rockstar admitted a downgrade?"
-    a: "No. Rockstar hasn't said anything about it, and the November 23 patch notes only list bug fixes. One player says Rockstar Support suggested clearing the console cache, which didn't help them."
+    a: "No. Rockstar hasn't used the word or commented on the complaints. But its notes for update 1.003 (November 30) list graphics fixes: multiple texture issues, blurry road textures, cars shown at low detail with visible pop-in, lighting, grass and water popping in, shadow corruption and flicker, ghosting around characters, reflections, occlusion and anti-aliasing. One player says Rockstar Support earlier suggested clearing the console cache, which didn't help them."
+  - q: "Did update 1.003 fix the graphics?"
+    a: "It targets many of the same problems players described, so it should help. It's too soon to say whether everyone's game now looks like it did at launch. If yours still looks worse, try the display reset above and check your TV's HDMI settings."
   - q: "Is it only on PS5?"
     a: "Most reports are from PS5 and PS5 Pro. Reports disagree on Xbox: one outlet found no Xbox complaints, while some Xbox Series X players replying to the fix said it helped them too."
   - q: "Why might the graphics have changed?"
@@ -35,6 +39,8 @@ faq:
   - q: "Has this happened before?"
     a: "Yes. In 2015 Rockstar acknowledged that a GTA 5 update had hurt the graphics on PS4 and Xbox One, and fixed it in a later patch."
 sources:
+  - label: "Push Square: GTA 6 patch 1.003 notes (Nov 30, 2026)"
+    url: "https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here"
   - label: "Dexerto: GTA 6 players say simple PS5 settings trick fixes graphics downgrade after first patch (Nov 29, 2026)"
     url: "https://www.dexerto.com/gta/gta-6-players-say-simple-ps5-settings-trick-fixes-graphics-downgrade-after-first-patch-3431987/"
   - label: "Nacionale: Did GTA 6 get a graphics downgrade? Update 01.002.002"
@@ -52,5 +58,5 @@ order: 10
 
 ## What isn't confirmed yet
 
-- Whether update 01.002.002 changed the graphics at all, or whether players are seeing display-setting problems.
-- Whether a later patch will address it. A viral claim that Rockstar promised a performance update for November 25 didn't come true, and no new patch has been announced.
+- Whether update 01.002.002 changed the graphics at all, or whether players were seeing bugs and display-setting problems.
+- Whether update 1.003 (November 30) fully restores the look players remember from launch. Early reactions are still coming in.

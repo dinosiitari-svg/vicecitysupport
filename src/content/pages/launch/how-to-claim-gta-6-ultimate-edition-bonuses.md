@@ -4,7 +4,7 @@ answer: "Ultimate Edition items unlock chapter by chapter and are claimed in the
 description: "Every GTA 6 Ultimate Edition bonus and how to claim it: Chapter 1 bike and kayak, mod shops, tattoos, weapons, Wyman's cars, the boat and the '95 Cheetah."
 status: verifying
 statusNote: "From two launch-day press guides that mostly agree. We're checking each unlock in-game."
-updated: 2026-11-20
+updated: 2026-11-30
 listType: steps
 listTitle: "Ultimate Edition items by chapter"
 checklist: true
@@ -36,6 +36,8 @@ items:
   - title: "Chapter 5: '95 Grotti Cheetah"
     detail: "In the garage under Pegassi Residences. Follow the Exploration index task."
 faq:
+  - q: "Why are some Ultimate Edition items missing from stores?"
+    a: "It was a bug. Rockstar's notes for update 1.003 (November 30, 2026) fix some Ultimate Edition content not showing at in-game stores and businesses. Install the update, restart the game and check the store again."
   - q: "Can you miss Ultimate Edition items in GTA 6?"
     a: "Reportedly yes for some. The Enduro bike, the kayak and the Ganado Retro Build are tied to Chapter 1. Everything else stays available once unlocked."
   - q: "Where can I see what I've unlocked?"
@@ -45,6 +47,8 @@ faq:
   - q: "Where is the Ultimate Edition garage?"
     a: "The Dominator buggy comes with a garage that one guide puts in Watson Bay (Paradise Garage). The second guide doesn't name it."
 sources:
+  - label: "Push Square: GTA 6 patch 1.003 notes (Nov 30, 2026)"
+    url: "https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here"
   - label: "GamesRadar+: how to unlock GTA 6 Ultimate Edition content and pre-order exclusives"
     url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-ultimate-edition-pre-order-bonuses/"
   - label: "PC Gamer: how to collect your GTA 6 Ultimate Edition bonuses"

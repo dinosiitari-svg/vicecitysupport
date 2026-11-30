@@ -4,7 +4,7 @@ answer: "GTA 6 reportedly has 130 stunt jumps spread across all five counties, p
 description: "GTA 6 stunt jumps explained: how many there are, the other stunt types, the Cunning Stunts trophy, what 100% needs and how to find them on the map."
 status: verifying
 statusNote: "From a launch-week guide that's still being filled in. We're checking the counts and the 100% rule in-game."
-updated: 2026-11-21
+updated: 2026-11-30
 listType: steps
 listTitle: "How to find and complete stunts"
 items:
@@ -29,11 +29,15 @@ faq:
     a: "Complete 250 stunts of any type."
   - q: "Do you have to complete the stunt jump challenge?"
     a: "Reportedly not for 100%. Landing the jump counts as done. The extra challenge is a bonus."
+  - q: "Why didn't I get the reward after finishing every stunt jump?"
+    a: "Stunt Jumps sometimes didn't register, so the reward never unlocked. Rockstar fixed this in update 1.003 on November 30, 2026. Install the update and check the Stunts section of the Progress menu again."
   - q: "What's the best vehicle for stunt jumps?"
     a: "No guide has tested this yet. In past GTA games a fast, light motorbike was the easy pick, but we'll confirm what works best in GTA 6."
 sources:
   - label: "PowerPyx: GTA 6 all stunt jump locations"
     url: "https://www.powerpyx.com/gta-6-all-stunt-jump-locations/"
+  - label: "Push Square: GTA 6 patch 1.003 notes (Nov 30, 2026)"
+    url: "https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here"
 order: 44
 ---
 

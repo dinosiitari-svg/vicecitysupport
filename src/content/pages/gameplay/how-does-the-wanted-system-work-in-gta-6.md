@@ -21,6 +21,8 @@ items:
   - title: "Use a Pay 'n' Spray"
     detail: "Previews report that a respray still clears your wanted level."
 faq:
+  - q: "Why did I get a Wanted Level when nobody saw me?"
+    a: "That was a bug. Update 1.003 (November 30, 2026) fixes Wanted Levels being given with no witnesses, levels rising or dropping for no reason, and destroying alarms and CCTV not working properly. If it still happens after updating, check for cameras or people you might have missed."
   - q: "Do police use dogs and spike strips in GTA 6?"
     a: "Yes, according to EDGE's hands-on preview: a K9 unit chased Jason down during a motorbike pursuit and pinned him after he missed a spike strip laid across the road."
   - q: "How many wanted stars are there in GTA 6?"
@@ -54,6 +56,8 @@ faq:
   - q: "What's the difference between a blue and red search zone?"
     a: "Reportedly, a blue search zone means police are searching the area but haven't linked you to the crime, while a red zone means they have. Leave a red zone and change your look before going back."
 sources:
+  - label: "Push Square: GTA 6 patch 1.003 notes (Nov 30, 2026)"
+    url: "https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here"
   - label: "The Tab: 37 helpful GTA 6 tips"
     url: "https://thetab.com/2026/11/27/37-helpful-gta-6-tips-i-wish-i-knew-from-the-start-and-you-will-too"
   - label: "PC Gamer: how to reach six stars in GTA 6"

@@ -4,7 +4,7 @@ answer: "You can't open a bank account whenever you like in GTA 6. It comes thro
 description: "How to get a bank account in GTA 6: the Buck Me story mission, the BuckMe app, using ATMs, Family Savings and why carried cash is at risk."
 status: verifying
 statusNote: "Based on launch-day guides that don't fully agree on the mission details. We're checking the unlock and the account limit in-game."
-updated: 2026-11-25
+updated: 2026-11-30
 listType: steps
 listTitle: "How to get and use your bank account"
 items:
@@ -24,7 +24,7 @@ faq:
   - q: "Is there a limit on how much money you can have in the bank?"
     a: "One launch guide reports a $15,000 limit on the checking account that rises as the story moves on, with upgrades arriving as app notifications. Other guides don't mention a limit, so treat this as unconfirmed."
   - q: "What is Family Savings in GTA 6?"
-    a: "It's a shared savings pot for Jason and Lucia inside BuckMe. It opens in the Buck Me mission with a $100 welcome deposit. Money you put in can't be taken back out or spent on guns, cars, garages or clothes, but it isn't lost when you die and it survives the end of Chapter 1. One guide says it also earns interest and feeds into the story's ending."
+    a: "It's a shared savings pot for Jason and Lucia inside BuckMe. It opens in the Buck Me mission with a $100 welcome deposit. Money you put in can't be taken back out or spent on guns, cars, garages or clothes, but it isn't lost when you die and it survives the end of Chapter 1. One guide says it also earns interest and feeds into the story's ending. Rockstar's notes for update 1.003 (November 30) fix interest payments being blocked on BuckMe balances, which backs up that interest exists."
   - q: "How do you put money into Family Savings?"
     a: "Deposit cash at an ATM first, then open BuckMe on the phone (up on the D-pad), choose Buck Yourself, pick an amount from your checking balance and confirm. The transfer can't be undone. Progress is tracked by a story task called Save for the Future."
   - q: "What are the Family Savings goals and perks?"
@@ -40,6 +40,8 @@ faq:
   - q: "Can you rob ATMs?"
     a: "Yes, later in the story. See our [money guide](/gameplay/how-to-make-money-in-gta-6/)."
 sources:
+  - label: "Push Square: GTA 6 patch 1.003 notes (Nov 30, 2026)"
+    url: "https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here"
   - label: "Tech4Gamers: GTA 6 Family Savings explained"
     url: "https://gta.tech4gamers.com/gta-6/guides/family-savings/"
   - label: "GamesRadar: how to use GTA 6 ATMs"

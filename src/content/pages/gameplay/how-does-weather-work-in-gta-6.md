@@ -1,10 +1,10 @@
 ---
 question: "How does weather work in GTA 6?"
-answer: "GTA 6's weather is local and moves across the map, so it can be raining in one area and sunny a few miles away. Leonida gets sunny spells, wind, rain, thunderstorms and morning mist, and hurricanes unlock later through a side questline. Rain often seems rare because at launch the weather could get stuck on clear for hours. Rockstar's 23 November update fixed that bug, but some players still report long dry stretches. You can't pick the weather during the story. Your options are to drive toward a storm or sleep to move the clock on. After the story, a Cycle Weather cheat lets you switch it, but cheats turn off saving."
+answer: "GTA 6's weather is local and moves across the map, so it can be raining in one area and sunny a few miles away. Leonida gets sunny spells, wind, rain, thunderstorms and morning mist, and hurricanes unlock later through a side questline. Rain often seems rare because at launch the weather could get stuck on clear for hours. Rockstar's 23 November update fixed that bug, and update 1.003 on 30 November fixed more weather problems (weather not changing, or changing too fast). You can't pick the weather during the story. Your options are to drive toward a storm or sleep to move the clock on. After the story, a Cycle Weather cheat lets you switch it, but cheats turn off saving."
 description: "GTA 6 weather explained: weather types, why rain feels rare, the stuck-weather fix, how to find or change the weather, the Cycle Weather cheat and what rain does to driving."
 status: verifying
 statusNote: "The stuck-weather fix is in Rockstar's official 23 November patch notes. Everything else comes from launch-week guides and player reports, which don't all agree, plus Rockstar's pre-launch previews. We haven't tested it in-game ourselves yet."
-updated: 2026-11-28
+updated: 2026-11-30
 listType: steps
 listTitle: "How to get rain or a different weather in GTA 6"
 items:
@@ -24,7 +24,7 @@ faq:
   - q: "Why doesn't it rain in GTA 6?"
     a: "There are two reasons. At launch, a bug could keep the weather on clear for hours, and Rockstar fixed it in the 23 November update. On top of that, the weather is local, so you can miss a storm just by being in the wrong area. Players were still reporting long dry spells after the patch (GameRant, 27 Nov)."
   - q: "Did Rockstar fix the weather?"
-    a: "Partly. The official notes for update 01.002.002 say the weather no longer gets stuck for extended periods. Some players say it's still stuck for them. A PS5 cache-clearing fix has been shared online, with mixed results. Rockstar hasn't commented beyond the patch notes."
+    a: "Rockstar has tried twice. Update 01.002.002 (23 November) stopped the weather getting stuck for long periods, but players still reported dry spells. Update 1.003 (30 November) fixes more weather bugs, where it wouldn't move on or changed too quickly, plus time of day not moving in Chapter 2. It's too early to say whether rain is now back to normal for everyone."
   - q: "What weather types are in GTA 6?"
     a: "Guides list sunny spells, strong wind, rain, thunderstorms with lightning and morning mist that burns off. Hurricanes come once you unlock them. Rockstar's previews also mentioned fog banks and tropical storms."
   - q: "What does rain do in GTA 6?"
@@ -36,6 +36,8 @@ faq:
   - q: "Can you change the weather without cheats?"
     a: "Not directly. You can drive to where a storm is, or sleep to move time on. The Cycle Weather cheat only works after the story, and using it turns off saving."
 sources:
+  - label: "Push Square: GTA 6 patch 1.003 notes (30 November)"
+    url: "https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here"
   - label: "Rockstar Support via GameRant: GTA 6 update patch notes, 23 November"
     url: "https://gamerant.com/new-gta-6-update-patch-notes-november-23-2026/"
   - label: "GameRant: GTA 6 weather system still broken a week after launch (27 Nov)"
