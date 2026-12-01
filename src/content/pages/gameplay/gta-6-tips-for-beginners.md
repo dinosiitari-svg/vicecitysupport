@@ -3,8 +3,8 @@ question: "What should you know before you start GTA 6? Beginner tips"
 answer: "Eat and drink before trouble starts (it tops up health, stamina and Focus), use your car's trunk as a wardrobe and gun locker, scan stolen cars for trackers with WAINK, fix cars cheaply at gas pumps, and hold down on the D-pad to see nearby activities without opening the map. Most of these systems aren't explained up front."
 description: "GTA 6 beginner tips from launch-week hands-on play: Focus, food, trunk storage, car trackers, cheap repairs, pushing cars, faster swimming, casing robberies and which buildings you can enter."
 status: verifying
-statusNote: "Based on reviewers' hands-on tips published on launch day (Kotaku and The Big Lead, 18 November 2026) and The Tab (27 November). Button prompts are for PlayStation controllers; we're checking each one in-game."
-updated: 2026-11-29
+statusNote: "Based on reviewers' hands-on tips published on launch day (Kotaku and The Big Lead, 18 November 2026), The Tab (27 November) and GamingBolt (30 November). Button prompts are for PlayStation controllers; we're checking each one in-game."
+updated: 2026-12-02
 listType: steps
 listTitle: "Spoiler-free tips for your first hours"
 items:
@@ -59,7 +59,7 @@ items:
   - title: "Case a robbery before you pull it"
     detail: "Walk in as a normal customer, lock on to a guard and press right on the D-pad to tag them with an arrow, so you always know where they are once things kick off."
   - title: "Read the building colours on the map"
-    detail: "Dark blue buildings have somewhere you can go inside, even if it's only a garage or a corridor. Light blue ones can't be entered. Look for the interaction prompt near the doors."
+    detail: "Map buildings come in two shades of blue, and one shade marks places you can go inside, even if it's only a garage or a corridor. Guides disagree on which: The Tab says dark blue is enterable, GamingBolt (30 November) says light blue is. Check the legend on your map and look for the interaction prompt near the doors."
   - title: "Any explosion opens a safe"
     detail: "You don't need the code or a sticky bomb. A grenade, a rocket or a propane tank going off next to a safe will open it, though you may lose some of what's inside."
   - title: "Don't stockpile cash in Chapter 1"
@@ -80,6 +80,16 @@ items:
     detail: "Weapons taken from enemies are Unowned Weapons and disappear once their ammo runs out. Buy a gun to keep it."
   - title: "Watch out for dye packs"
     detail: "Stolen cash can contain dye packs, so not every bundle is clean money."
+  - title: "Climb straight into the back seat"
+    detail: "Hold Triangle/Y at a car to get into a rear seat instead of the front passenger door, which gets a gunner into position faster at the start of a chase (GamingBolt)."
+  - title: "Swap guns without going to the trunk"
+    detail: "You can change weapons while sitting in a car, so you don't have to stop and walk round to the trunk mid-chase (GamingBolt)."
+  - title: "Lean, rest and sit anywhere"
+    detail: "On foot, hold Circle/B near a railing, wall or bench and Jason or Lucia will lean, rest or sit, depending on what they're facing. Handy for photos (GamingBolt)."
+  - title: "Turn the radio off quickly"
+    detail: "Double-tap left on the D-pad in a vehicle to switch the radio on or off without scrolling through stations (GamingBolt)."
+  - title: "Scan more than cars with WAiNK"
+    detail: "WAiNK prompts also turn up on magazines and other objects, and QR codes on ads and billboards are part of the same system. Scanning them unlocks items and a few side missions (GamingBolt)."
   - title: "Flip people off (at your own risk)"
     detail: "With no weapon out (holster with L1/LB), hold L2/LT on a pedestrian and press R1/RB. In a car, hold Up on the D-pad to pick a target, then press R1/RB. Some people take it badly, and one tester was shot at for it."
 faq:
@@ -98,6 +108,8 @@ faq:
   - q: "What is Scooter Bros Premium?"
     a: "A $12,500 upgrade to the Scooter Bros app that gives three free vehicle deliveries, repairs or impound pickups per in-game day."
 sources:
+  - label: "GamingBolt: 15 more secret GTA 6 tips and tricks (30 November 2026)"
+    url: "https://gamingbolt.com/gta-6-guide-15-more-secret-tips-and-tricks-you-need-to-know"
   - label: "VICE: how to flip people off in GTA 6 (28 November 2026)"
     url: "https://www.vice.com/en/article/how-to-flip-people-off-in-gta-6/"
   - label: "The Tab: 37 helpful GTA 6 tips"

@@ -1,50 +1,56 @@
 ---
 question: "Is there a first-person mode in GTA 6?"
-seoTitle: "GTA 6 First-Person Mode: Does the Remap Trick Still Work After 1.003?"
-answer: "Not as an official menu option. After launch, players found a controller remap trick that kept the camera in first person (set the touchpad or View button to the second camera option, then press it as you put the phone away in a car). Update 1.003 (30 November) fixed \"being stuck in a first-person view after using the in-game phone\", and players on r/GTA6 report the trick no longer works since that patch. Rockstar hasn't announced an official first-person mode; GTA 5 only got one in its later console re-release."
-description: "Is there first person in GTA 6? The controller remap trick players used, why Update 1.003 seems to have broken it, and what first-person views are left."
+seoTitle: "GTA 6 First-Person Mode: The New Garage Glitch After Update 1.003"
+answer: "Not as an official option, but players found a new way in after Update 1.003 broke the old one. You need two registered personal vehicles and a garage with one of them parked inside: drive the other car to the garage, walk in, get into the parked car, bring up the phone and drive out. A short save/load-style transition swaps the two cars and the camera can stay stuck in first person, which shows as soon as you get out. It was posted on X on 30 November and reported by Kotaku, GamingBolt and GamersExtra on 1 December. The older controller remap trick stopped working with 1.003, which fixed \"being stuck in a first-person view after using the in-game phone\". Rockstar hasn't commented, and the new glitch may be patched too."
+description: "Is there first person in GTA 6? The new garage glitch players found after Update 1.003, why the old remap trick stopped working, and what's still unconfirmed."
 status: verifying
-statusNote: "Trick reported by Kotaku and PC Gamer (20 Nov). Update 1.003 notes include a first-person fix, and community reports say the trick stopped working; we haven't tested it ourselves on 1.003 yet."
-updated: 2026-12-01
+statusNote: "New garage method posted by @gtasix_ on X (30 Nov) and reported by Kotaku, GamingBolt and GamersExtra (1 Dec); the outlets describe the steps slightly differently. Not tested by us yet."
+updated: 2026-12-02
 listType: steps
-listTitle: "The first-person trick (before Update 1.003)"
+listTitle: "The garage first-person glitch (after Update 1.003)"
 items:
-  - title: "Remap the touchpad or View button"
-    detail: "Open the controller settings and, under Controller Features, change what the touchpad (PS5) or select/View button (Xbox) does from opening the map to the second camera option (Camera 2 of 2)."
-  - title: "Get in any car"
-    detail: "The trick only starts from inside a vehicle."
-  - title: "Open the phone, then put it away"
-    detail: "Press up on the D-pad for the phone, then close it with Circle (PS5) or B (Xbox)."
-  - title: "Press the remapped button straight away"
-    detail: "Tap the touchpad or View button the moment the phone goes away. The timing is tight, so it may take a few tries."
-  - title: "Get out and play"
-    detail: "If it worked, the camera stays in first person on foot, while aiming and in cars, for Jason or Lucia."
-  - title: "Reload a save to go back"
-    detail: "There's no toggle back. Load a save (or restart the game) to return to third person. Saving while in first person and loading that save also puts you back in third person."
+  - title: "Have two personal vehicles and a garage"
+    detail: "You need at least two registered personal vehicles and a garage you own, with one of the two vehicles parked inside it."
+  - title: "Drive the other vehicle to the garage"
+    detail: "Take your second personal vehicle to the entrance of that garage, get out and walk inside."
+  - title: "Get into the parked vehicle"
+    detail: "Climb into the car that's already stored in the garage."
+  - title: "Bring up the phone and drive out"
+    detail: "While seated, press up on the D-pad for the phone, then drive out of the garage onto the street."
+  - title: "Wait for the transition"
+    detail: "A brief save/load-style screen with a saturated colour effect plays and the two vehicles swap places. If the glitch worked, the camera doesn't reset."
+  - title: "Get out and play in first person"
+    detail: "On foot you now see through Jason's or Lucia's eyes, with proper first-person weapon animations. GamingBolt says driving and combat also work; Kotaku and GamersExtra only describe it on foot and call it glitchy."
 faq:
-  - q: "Does the first-person trick still work after Update 1.003?"
-    a: "Probably not. The 1.003 patch notes (30 November) list a fix for players getting stuck in first-person view after using the phone, which is how the trick worked, and r/GTA6 threads report it no longer works. If your console hasn't installed 1.003 yet it may still work. Some outlets mention players hunting for a new first-person glitch after the patch, but no working method has been confirmed."
-  - q: "What first-person views are left after the patch?"
-    a: "The normal built-in ones: looking through a scope, binoculars and the phone view while driving still give a first-person look, just not as a permanent camera."
-  - q: "Is the first-person trick an official mode?"
-    a: "No. It's a quirk of the camera settings that Reddit players found and outlets have since tested. Some players think it's a hidden mode Rockstar is still polishing for a later update, but nothing has been announced."
-  - q: "Does first person work on Xbox?"
-    a: "PC Gamer's method uses the select/View button and lists both Circle and B, so it should work on Xbox Series X|S as well as PS5. The first report only described the PS5 touchpad."
+  - q: "Is there a new first-person glitch after Update 1.003?"
+    a: "Yes. Less than a day after 1.003 removed the remap trick, players found a garage method: swap into a personal vehicle stored in your garage, open the phone and drive out. The X account @gtasix_ posted it on 30 November and Kotaku, GamingBolt and GamersExtra covered it on 1 December."
+  - q: "Why didn't the garage glitch work for me?"
+    a: "Check you have two registered personal vehicles, that one is parked inside the garage you're entering, and that you open the phone while sitting in the parked car before you drive out. Outlets describe the steps a little differently (GamingBolt gives a shorter three-step version), and GamersExtra calls the result unpredictable, so it may take more than one attempt."
+  - q: "How do you get back to third person?"
+    a: "None of the reports give a toggle. With the old trick, loading a save or restarting the game put the camera back in third person, and that's the most likely way out of the new one too, though we haven't confirmed it."
+  - q: "Does the old remap trick still work after Update 1.003?"
+    a: "Probably not. The 1.003 patch notes (30 November) list a fix for players getting stuck in first-person view after using the phone, which is how the remap trick worked, and r/GTA6 threads report it no longer works. It set the touchpad (PS5) or View button (Xbox) to the second camera option and pressed it as you put the phone away in a car."
   - q: "What are the problems with first person in GTA 6?"
-    a: "It's rough around the edges: your shoulders clip into the camera when holding a long gun, and breaking into cars looks odd. Otherwise testers describe it as fully playable."
+    a: "It's rough: GamersExtra says the camera behaves inconsistently around vehicles, weapon draws, collisions, missions and phone use, and can stay stuck during a mission. With the old trick, shoulders clipped into the camera when holding a long gun."
+  - q: "What first-person views are there without the glitch?"
+    a: "The normal built-in ones: looking through a scope, binoculars and the phone view while driving give a first-person look, just not as a permanent camera."
+  - q: "Does the first-person glitch work on Xbox?"
+    a: "GamingBolt files its report under both PS5 and Xbox Series X|S, and the garage method only uses the phone, not a platform-specific button, so it should work on both. No outlet names a platform it was tested on."
   - q: "Can you get banned for using first person?"
-    a: "It's a single-player camera trick that only uses normal settings, so a ban is very unlikely. A patch could remove it at any time."
-  - q: "Is holding L2 and clicking R3 first person?"
-    a: "One tips list says holding L2 then clicking R3 gives a first-person view, but no other source we've seen confirms it. The remap trick above is the method outlets have tested."
+    a: "It's a single-player camera glitch, so a ban is very unlikely. Expect a future patch to remove it; Kotaku guesses within about a week."
   - q: "Will Rockstar add an official first-person mode?"
-    a: "Nothing has been announced. GTA 5 and GTA Online got a first-person option about a year after the original release, in the next-generation console version, so many players expect something similar."
+    a: "Nothing has been announced, and Rockstar hasn't commented on either glitch. GTA 5 and GTA Online got a first-person option about a year after the original release, in the next-generation console version, so many players expect something similar."
 sources:
+  - label: "Kotaku: new first-person glitch found right after the patch (1 December 2026)"
+    url: "https://kotaku.com/grand-theft-auto-vi-gta6-first-person-exploit-mode-bug-patch-2001002056"
+  - label: "GamingBolt: players discover new way to access first-person mode (1 December 2026)"
+    url: "https://gamingbolt.com/gta-6-players-discover-new-way-to-access-first-person-mode-following-recent-bug-fix"
+  - label: "GamersExtra: players found another first-person glitch (1 December 2026)"
+    url: "https://gamersextra.com/news/gta-6-players-have-found-another-first-person-glitch-after-the-previous-one-was-patched/"
   - label: "PC Gamer: GTA 6 is playable in first-person, here's how to activate it"
     url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-is-playable-in-first-person-heres-how-to-activate-it/"
   - label: "Kotaku: someone discovered how to glitch into first-person mode in GTA 6"
     url: "https://kotaku.com/someone-discovered-how-to-glitch-into-first-person-mode-in-gta-6-2000758931"
-  - label: "The Tab: 37 helpful GTA 6 tips"
-    url: "https://thetab.com/2026/11/27/37-helpful-gta-6-tips-i-wish-i-knew-from-the-start-and-you-will-too"
   - label: "Timesaver: GTA 6 Update 1.003.000 patch notes and the first-person glitch"
     url: "https://timesaver.gg/blog/gta-6-update-patch-notes"
 order: 41
@@ -52,13 +58,16 @@ order: 41
 
 ## What isn't confirmed yet
 
-- Whether any version of the trick still works on Update 1.003 (community reports say no).
-- Whether a new first-person glitch has been found after the patch.
-- Whether the touchpad/View remap stays saved between sessions.
+- Whether the garage glitch works with any garage, or needs a specific one.
+- Whether driving and combat stay in first person (outlets disagree).
+- How to get back to third person, and whether it survives a save and reload.
+- Whether the old remap trick works in any form on Update 1.003 (community reports say no).
 - Whether Rockstar plans an official first-person mode.
 
 ## Related guides
 
+- [How to buy garages](/gameplay/how-to-buy-garages-in-gta-6/)
+- [How to save cars](/gameplay/how-to-save-cars-in-gta-6/)
 - [How to change to GTA 5 controls](/gameplay/how-to-change-controls-in-gta-6/)
 - [GTA 6 easter eggs found so far](/gameplay/gta-6-easter-eggs/)
 - [All GTA 6 gameplay mechanics](/gameplay/gta-6-gameplay-mechanics-explained/)

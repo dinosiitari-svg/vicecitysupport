@@ -4,7 +4,7 @@ answer: "GTA 6's biggest changes are a reworked wanted system that depends on wi
 description: "Every new GTA 6 gameplay mechanic in one list: wanted system, character switching, driving, carjacking, respawns, money, robberies and more."
 status: verifying
 statusNote: "Collected from Rockstar's interviews and press previews. We're testing each one in-game and will update as we go."
-updated: 2026-12-01
+updated: 2026-12-02
 listType: steps
 listTitle: "New and changed mechanics"
 items:
@@ -107,7 +107,7 @@ items:
   - title: "Tiered gun stores"
     detail: "24 gun stores reported; only Expanded stores sell snipers and launchers, and big buys need BuckMe money."
   - title: "No official first-person mode"
-    detail: "GTA 6 is third-person only at launch, though a PS5 camera glitch forces first person."
+    detail: "GTA 6 is third-person only; Update 1.003 broke the first camera glitch, but a new garage glitch still forces first person (unconfirmed)."
   - title: "Two shooting ranges"
     detail: "Griffin (Vice City) and Rodgers Ranch (Port Gellhorn): $5 waiver, 12 challenges, 42 golds, and every attempt raises Focus."
   - title: "Fishing open from the start"
