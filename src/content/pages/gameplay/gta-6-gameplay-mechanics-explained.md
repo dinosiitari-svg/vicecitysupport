@@ -204,6 +204,8 @@ items:
     detail: "Small banks open after Chapter 3's Credit Check, vaults after an optional Chapter 4 mission; a vault is only open while a security van is delivering (guides: about $65,000–$205,000 a vault)."
   - title: "Stash bag money glitch"
     detail: "Dropping and picking up a stash bag while crouched raises its value each time; reported to still work after Update 1.003 (unintended, may be patched)."
+  - title: "Photo Studio and a phone camera"
+    detail: "A full photo mode in the pause menu with lighting, depth of field and filters, plus a phone camera for selfies with poses."
 faq:
   - q: "Is GTA 6 more realistic than GTA 5?"
     a: "In several systems, yes: police need witnesses, driving and carjacking were rebuilt, and Jason and Lucia have needs like food and sleep."
@@ -324,6 +326,7 @@ order: 0
 - [How to rob an armored truck](/gameplay/how-to-rob-an-armored-truck-in-gta-6/)
 - [Is there a money glitch?](/gameplay/is-there-a-money-glitch-in-gta-6/)
 - [How to rob a bank](/gameplay/how-to-rob-a-bank-in-gta-6/)
+- [How to use photo mode](/gameplay/how-to-use-photo-mode-in-gta-6/)
 
 ## How we'll update this page
 

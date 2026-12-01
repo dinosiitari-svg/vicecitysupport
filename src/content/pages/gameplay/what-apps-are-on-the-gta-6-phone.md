@@ -54,6 +54,7 @@ In GTA V the phone was a menu with an internet browser. In GTA 6 it's an object 
 - [How weapons and the trunk loadout work](/gameplay/how-do-weapons-work-in-gta-6/)
 - [How the GTA 6 wanted system works](/gameplay/how-does-the-wanted-system-work-in-gta-6/)
 - [Switching between Jason and Lucia](/gameplay/can-you-switch-between-jason-and-lucia/)
+- [How to use photo mode and the phone camera](/gameplay/how-to-use-photo-mode-in-gta-6/)
 
 ## What isn't confirmed yet
 
