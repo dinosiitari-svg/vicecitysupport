@@ -200,6 +200,8 @@ items:
     detail: "Hook a towable ATM with a winch vehicle, drag it until the cash cassettes fall out, then shoot them open for marked bills (launch reports)."
   - title: "Armored truck robberies"
     detail: "Stop a security van on its Vice City route, blow the back doors with a sticky bomb and take the cash trays as marked bills; guides report about $10,000–$22,000 a truck."
+  - title: "Bank robberies: 14 branches and 8 vaults"
+    detail: "Small banks open after Chapter 3's Credit Check, vaults after an optional Chapter 4 mission; a vault is only open while a security van is delivering (guides: about $65,000–$205,000 a vault)."
   - title: "Stash bag money glitch"
     detail: "Dropping and picking up a stash bag while crouched raises its value each time; reported to still work after Update 1.003 (unintended, may be patched)."
 faq:
@@ -321,6 +323,7 @@ order: 0
 - [How to rob an ATM](/gameplay/how-to-rob-an-atm-in-gta-6/)
 - [How to rob an armored truck](/gameplay/how-to-rob-an-armored-truck-in-gta-6/)
 - [Is there a money glitch?](/gameplay/is-there-a-money-glitch-in-gta-6/)
+- [How to rob a bank](/gameplay/how-to-rob-a-bank-in-gta-6/)
 
 ## How we'll update this page
 

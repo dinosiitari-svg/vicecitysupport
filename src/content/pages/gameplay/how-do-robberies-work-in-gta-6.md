@@ -30,7 +30,7 @@ faq:
   - q: "How do you get the snap gun in GTA 6?"
     a: "Yasmani gives it to you in Chapter 3, after the jewelry job in the mission Dubious Provenance. Use it on a locked door, find the lock's sweet spot with the left stick, then hold the right trigger until the meter fills. It's quieter than kicking the door in, but the alarm can still go off from other doors, smashed display cases or staff. Open the back door to reach the office, where you can switch the alarm off."
   - q: "Can you rob banks in GTA 6?"
-    a: "Yes. Bank vault jobs are reported to open after the optional Chapter 4 mission That's Where The Money Is. Guides disagree on whether free-roam armored trucks need that mission too: one says you can rob security vans before it. See our armored truck guide."
+    a: "Yes. Guides count 22 bank jobs: small branches open after the Chapter 3 mission Credit Check, and the 8 vaults after the optional Chapter 4 mission That's Where The Money Is. Guides disagree on whether free-roam armored trucks need that mission too. See our bank and armored truck guides."
   - q: "How much money do robberies pay in GTA 6?"
     a: "Not confirmed. Pre-launch reports suggested small stores pay a couple of thousand dollars at most, with jewelry stores and banks paying much more. We'll add real figures once we've tested them."
   - q: "How do you know if a store has a safe?"
@@ -67,6 +67,7 @@ order: 3
 
 - [How to rob a jewelry store](/gameplay/how-to-rob-a-jewelry-store-in-gta-6/)
 - [How to rob an ATM](/gameplay/how-to-rob-an-atm-in-gta-6/)
+- [How to rob a bank](/gameplay/how-to-rob-a-bank-in-gta-6/)
 - [How to rob an armored truck](/gameplay/how-to-rob-an-armored-truck-in-gta-6/)
 - [How Smash 'n' Grab robberies work](/gameplay/how-do-smash-and-grab-robberies-work-in-gta-6/)
 - [How to lose the cops](/gameplay/how-to-lose-the-cops-in-gta-6/)

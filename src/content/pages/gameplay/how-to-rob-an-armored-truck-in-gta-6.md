@@ -58,6 +58,7 @@ order: 87
 
 ## Related guides
 
+- [How to rob a bank](/gameplay/how-to-rob-a-bank-in-gta-6/)
 - [How robberies work](/gameplay/how-do-robberies-work-in-gta-6/)
 - [How to rob an ATM](/gameplay/how-to-rob-an-atm-in-gta-6/)
 - [How to rob a jewelry store](/gameplay/how-to-rob-a-jewelry-store-in-gta-6/)
