@@ -206,6 +206,8 @@ items:
     detail: "Dropping and picking up a stash bag while crouched raises its value each time; reported to still work after Update 1.003 (unintended, may be patched)."
   - title: "Photo Studio and a phone camera"
     detail: "A full photo mode in the pause menu with lighting, depth of field and filters, plus a phone camera for selfies with poses."
+  - title: "Keeping a Sheriff pickup"
+    detail: "A rare Sheriff version of the Construction Bison in Mariana County can be registered as a personal vehicle, with working sirens (player-found bug, may be patched)."
 faq:
   - q: "Is GTA 6 more realistic than GTA 5?"
     a: "In several systems, yes: police need witnesses, driving and carjacking were rebuilt, and Jason and Lucia have needs like food and sleep."
@@ -327,6 +329,7 @@ order: 0
 - [Is there a money glitch?](/gameplay/is-there-a-money-glitch-in-gta-6/)
 - [How to rob a bank](/gameplay/how-to-rob-a-bank-in-gta-6/)
 - [How to use photo mode](/gameplay/how-to-use-photo-mode-in-gta-6/)
+- [Can you own a police car?](/gameplay/can-you-own-a-police-car-in-gta-6/)
 
 ## How we'll update this page
 

@@ -1,13 +1,13 @@
 ---
 question: "Is there a first-person mode in GTA 6?"
-seoTitle: "GTA 6 First-Person Mode: How to Turn It On (Controller Remap Trick)"
-answer: "Not as an official menu option, but you can play GTA 6 in first person with a controller remap trick players found after launch: set the touchpad (PS5) or View button (Xbox) to the second camera option, then put the phone away inside a car and press that button straight after. The camera then stays in first person on foot and while aiming until you reload a save. GTA 5 only got an official first-person mode in its later console re-release, and Rockstar hasn't announced one for GTA 6."
-description: "How to play GTA 6 in first person: the controller remap trick that works on foot and while aiming, how to switch back, and its limits."
+seoTitle: "GTA 6 First-Person Mode: Does the Remap Trick Still Work After 1.003?"
+answer: "Not as an official menu option. After launch, players found a controller remap trick that kept the camera in first person (set the touchpad or View button to the second camera option, then press it as you put the phone away in a car). Update 1.003 (30 November) fixed \"being stuck in a first-person view after using the in-game phone\", and players on r/GTA6 report the trick no longer works since that patch. Rockstar hasn't announced an official first-person mode; GTA 5 only got one in its later console re-release."
+description: "Is there first person in GTA 6? The controller remap trick players used, why Update 1.003 seems to have broken it, and what first-person views are left."
 status: verifying
-statusNote: "Player-found trick reported by Kotaku (20 Nov) and tested by PC Gamer (20 Nov). Rockstar hasn't commented and a patch could remove it; we haven't tested it ourselves yet."
-updated: 2026-11-29
+statusNote: "Trick reported by Kotaku and PC Gamer (20 Nov). Update 1.003 notes include a first-person fix, and community reports say the trick stopped working; we haven't tested it ourselves on 1.003 yet."
+updated: 2026-12-01
 listType: steps
-listTitle: "How to switch GTA 6 to first person"
+listTitle: "The first-person trick (before Update 1.003)"
 items:
   - title: "Remap the touchpad or View button"
     detail: "Open the controller settings and, under Controller Features, change what the touchpad (PS5) or select/View button (Xbox) does from opening the map to the second camera option (Camera 2 of 2)."
@@ -22,6 +22,10 @@ items:
   - title: "Reload a save to go back"
     detail: "There's no toggle back. Load a save (or restart the game) to return to third person. Saving while in first person and loading that save also puts you back in third person."
 faq:
+  - q: "Does the first-person trick still work after Update 1.003?"
+    a: "Probably not. The 1.003 patch notes (30 November) list a fix for players getting stuck in first-person view after using the phone, which is how the trick worked, and r/GTA6 threads report it no longer works. If your console hasn't installed 1.003 yet it may still work. Some outlets mention players hunting for a new first-person glitch after the patch, but no working method has been confirmed."
+  - q: "What first-person views are left after the patch?"
+    a: "The normal built-in ones: looking through a scope, binoculars and the phone view while driving still give a first-person look, just not as a permanent camera."
   - q: "Is the first-person trick an official mode?"
     a: "No. It's a quirk of the camera settings that Reddit players found and outlets have since tested. Some players think it's a hidden mode Rockstar is still polishing for a later update, but nothing has been announced."
   - q: "Does first person work on Xbox?"
@@ -41,12 +45,15 @@ sources:
     url: "https://kotaku.com/someone-discovered-how-to-glitch-into-first-person-mode-in-gta-6-2000758931"
   - label: "The Tab: 37 helpful GTA 6 tips"
     url: "https://thetab.com/2026/11/27/37-helpful-gta-6-tips-i-wish-i-knew-from-the-start-and-you-will-too"
+  - label: "Timesaver: GTA 6 Update 1.003.000 patch notes and the first-person glitch"
+    url: "https://timesaver.gg/blog/gta-6-update-patch-notes"
 order: 41
 ---
 
 ## What isn't confirmed yet
 
-- Whether the trick survives the next patch.
+- Whether any version of the trick still works on Update 1.003 (community reports say no).
+- Whether a new first-person glitch has been found after the patch.
 - Whether the touchpad/View remap stays saved between sessions.
 - Whether Rockstar plans an official first-person mode.
 
