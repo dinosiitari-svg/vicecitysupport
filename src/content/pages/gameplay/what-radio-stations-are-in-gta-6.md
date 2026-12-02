@@ -4,7 +4,7 @@ answer: "GTA 6 has the biggest radio line-up in the series: launch guides count 
 description: "Every GTA 6 radio station with its genre and hosts, how many songs there are, how to change station, listen on foot and unlock the hidden playlists."
 status: verifying
 statusNote: "Based on launch-week guides (VGC, KeenGamer). The two guides list slightly different stations and genre labels, and the song total comes from one guide. We haven't counted the dial ourselves yet."
-updated: 2026-11-27
+updated: 2026-12-02
 listType: locations
 listTitle: "Every radio station in GTA 6"
 items:
@@ -69,11 +69,15 @@ faq:
     a: "VGC says there's a setting to turn off licensed music, meant for people streaming or recording the game."
   - q: "Are there podcasts in GTA 6?"
     a: "KeenGamer says on-demand podcasts play through Jason's and Lucia's phones rather than the radio dial."
+  - q: "Does GTA 6 radio have holiday or seasonal ads?"
+    a: "It looks that way. Game Informer noticed a WKTT ad that mentions Thanksgiving in the week after the US holiday, and Push Square reported it on 2 December. Nobody knows yet whether it arrived with patch 1.003 or is triggered by your console's date. Rockstar hasn't said whether more seasonal content is coming."
 sources:
   - label: "VGC: all GTA 6 radio stations and genres"
     url: "https://www.videogameschronicle.com/guide/gta-6-all-radio-stations-genres-grand-theft-auto/"
   - label: "KeenGamer: all GTA 6 radio stations and full soundtrack list"
     url: "https://www.keengamer.com/articles/guides/gta-6-all-radio-stations-and-full-soundtrack-list/"
+  - label: "Push Square: GTA 6 seems to be secretly sprinkling in new holiday content (2 Dec)"
+    url: "https://www.pushsquare.com/news/2026/12/gta-6-seems-to-be-secretly-sprinkling-in-new-holiday-content"
 order: 69
 ---
 
@@ -82,6 +86,7 @@ order: 69
 - **The exact station count.** Guides say 22 or 23 depending on whether The Vault Radio counts as a station or a hidden playlist.
 - **Genre labels.** VGC and KeenGamer describe several stations differently (VCRR as trap or hip-hop, Kaleidoscope FM as synth pop or international pop). We've combined both.
 - **The 810-song total.** It comes from a single guide.
+- **Seasonal ads.** Whether the Thanksgiving WKTT ad came with a patch or switches on by date, and whether Christmas content follows.
 - **Custom playlists.** No guide mentions a GTA V-style Self Radio or a way to build your own playlist.
 
 ## Related guides

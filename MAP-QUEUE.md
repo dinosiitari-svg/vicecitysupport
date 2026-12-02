@@ -19,6 +19,13 @@ Set `"status": "confirmed"` only once you've seen it in-game yourself.
 
 ## Pending
 
+### 2026-12-02 18:15 · Collectible card / easter egg · "León Correo (Messi parody) cards ×3"
+- Source: https://khelnow.com/gaming/gta-6-lionel-messi-leon-corre-card-202612 (news, 2 Dec; X posts by @433 27 Nov and @NitroFooty 29 Nov; no coordinates)
+- Gold: villa on the south-east of Capri Island, top floor, "two houses north on the southern road" from the helipad (no helipad pin in our file).
+- Dusty pink: inside the Waterfront Suites residential complex, Washington Island.
+- Silver: inside a residential complex near Peacock Bay.
+- Suggested category: `other` (easter egg) or a cards category. Pages: /gameplay/gta-6-easter-eggs/ , /collectibles/how-do-collectible-cards-work-in-gta-6/
+
 ### 2026-12-02 12:15 · Easter egg / puzzle · "Leonidan Supremacy mystery: Evergreen Cabin + clue spots"
 - Source: https://rockstarintel.com/gta-vi-players-discover-a-hidden-mystery-across-leonida-how-to-access-hidden-locations/ (news, 30 Nov; credits u/akspree on r/GTA6; no coordinates)
 - Evergreen Cabin, western side of Lake Tallaloko: locked room, code 7304 → Tallaloko Knife + jewellery lockbox (>$60k). This is the main pin.

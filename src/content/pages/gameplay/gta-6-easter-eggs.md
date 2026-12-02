@@ -56,6 +56,8 @@ items:
     detail: "A Red Dead Redemption nod: inside a hidden garage in the northernmost building on the Rialto Islands, a painting on an easel shows Ayauhtéotl holding the cursed jade mask from Undead Nightmare. No trigger is needed, you just walk in and look. Spotted by community creator Synth Potato on X on 29 November. No reward has been reported."
   - title: "Ninja Turtles in a storm drain"
     detail: "A Teenage Mutant Ninja Turtles nod: follow a storm drain to its end and you reportedly find four turtles sitting next to a stack of pizza boxes. A clip shared by DiscussingFilm on X on 24 November spread widely, but nobody has said which drain it is or how to get in."
+  - title: "A Messi parody card: León Correo (Capri and Vice City)"
+    detail: "Football fans spotted a collectible card of 'León Correo', a long-haired forward with a headband who plays for Vice City Club de Fútbol and looks a lot like a young Lionel Messi. Players report three versions: gold in a villa on the south-east of Capri (top floor, a couple of houses north of the helipad along the southern road), dusty pink in the Waterfront Suites complex on Washington Island, and silver in a residential complex near Peacock Bay. Shared on X from 27 November; Rockstar hasn't said who it's based on."
 faq:
   - q: "Is there a UFO in GTA 6?"
     a: "Yes, according to player reports. It's a random encounter in Kelly County after Chapter 1, best tried after 2 AM in-game."
@@ -70,6 +72,8 @@ faq:
   - q: "Do easter eggs give trophies in GTA 6?"
     a: "Some do. The UFO unlocks The Truth Is Out There. No reward has been reported for the car, the tower egg or the cameo."
 sources:
+  - label: "Khel Now: GTA 6 Lionel Messi parody card, León Correo (2 Dec)"
+    url: "https://khelnow.com/gaming/gta-6-lionel-messi-leon-corre-card-202612"
   - label: "RockstarINTEL: players discover a hidden mystery across Leonida (30 Nov)"
     url: "https://rockstarintel.com/gta-vi-players-discover-a-hidden-mystery-across-leonida-how-to-access-hidden-locations/"
   - label: "KeenGamer: GTA 6 players discover hidden Undead Nightmare easter egg (30 Nov)"
@@ -128,6 +132,7 @@ order: 28
 - When Arthur Morgan's hat is on sale. Gfinity and Ayther say Chapter 2 (Ayther: Lucia only, and possibly gone later); Games Horizon says it's near the start area. Gfinity says Jason can wear it later in Chapter 2, which conflicts with Ayther.
 - The haunted hotel's name and exact spot, and whether it needs a certain time or chapter. Only one report so far.
 - The exact garage for the Undead Nightmare painting. The report only says the northernmost building on the Rialto Islands, so it's in our map queue.
+- The exact rooms for the three León Correo cards. The report describes the buildings in words only, so they're in our map queue, and nobody has said what the card sells for or which set it belongs to.
 - Which storm drain the Ninja Turtles are in. The clip that spread doesn't say, so it isn't on the map or in our queue yet.
 - More easter eggs are being reported every day. We'll add them here as they're confirmed.
 

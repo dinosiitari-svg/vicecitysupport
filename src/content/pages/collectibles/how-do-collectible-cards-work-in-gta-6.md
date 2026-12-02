@@ -5,7 +5,7 @@ answer: "GTA 6 has 480 collectible cards split into 18 themed sets; you find the
 description: "GTA 6 collectible cards explained: 480 cards in 18 sets, selling at pawn shops, trophies, and how many sets you need for 100%."
 status: verifying
 statusNote: "Early numbers from guide writers who played before launch. We are checking them in-game and will update."
-updated: 2026-11-18
+updated: 2026-12-02
 listType: steps
 listTitle: "Card sets in short"
 checklist: false
@@ -26,11 +26,15 @@ faq:
     a: "No. Reports say 15 complete sets are enough for the 100% Completion Checklist."
   - q: "Should I sell my GTA 6 cards?"
     a: "Selling reportedly doesn't remove a card from your collection, so it looks safe for cash. We're confirming this in-game."
+  - q: "Is there a Messi card in GTA 6?"
+    a: "Not by name, but players have found a footballer card called León Correo who looks like a young Lionel Messi. It reportedly comes in gold, silver and dusty pink versions found in Capri, on Washington Island and near Peacock Bay. Rockstar hasn't commented. Details are on our [easter eggs page](/gameplay/gta-6-easter-eggs/)."
 sources:
   - label: "PowerPyx: GTA 6 collectible guide and Progress Database overview"
     url: "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/"
   - label: "PowerPyx: GTA 6 collectible card sets overview"
     url: "https://www.powerpyx.com/gta-6-all-collectible-card-sets-locations/"
+  - label: "Khel Now: GTA 6 Lionel Messi parody card, León Correo (2 Dec)"
+    url: "https://khelnow.com/gaming/gta-6-lionel-messi-leon-corre-card-202612"
 order: 6
 ---
 
