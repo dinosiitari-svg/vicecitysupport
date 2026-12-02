@@ -4,7 +4,7 @@ answer: "In GTA 6 story mode you make money mainly by robbing places, from corne
 description: "How to make money in GTA 6: robberies, fencing loot, banking cash at ATMs, selling cards, and why you need money to progress the story."
 status: verifying
 statusNote: "Based on Rockstar interviews, press previews and early guides. Exact payouts aren't confirmed yet; we're testing in-game and will add real numbers."
-updated: 2026-12-01
+updated: 2026-12-02
 listType: steps
 listTitle: "The money loop, step by step"
 items:
@@ -25,6 +25,8 @@ items:
   - title: "Spend it to unlock the next part of the story"
     detail: "Some story steps need a cash target before you can carry on. Rockstar hasn't said exactly how much."
 faq:
+  - q: "How much money is at the Manatee Motel in GTA 6?"
+    a: "GTA Boom's hands-on run (19 Nov) found about $1,066 in a black safe by the first-aid supplies and $342 in another room at the Manatee Motel, south of Hamlet in Mariana County, plus cocaine that sold for around $640 to $800 to Brian or Donnie. You can do it right after the Gone Fishing mission, but a tiger is loose in the rooms and Kingfisher gang members and police can turn up while you loot. The Kingfisher's Laird 350 sniper rifle is there too."
   - q: "Do you need money to progress in GTA 6?"
     a: "Yes. Rockstar North's Rob Nelson has said story progress slows or stops until you meet certain cash goals. You choose how to earn it."
   - q: "What is the fastest way to make money in GTA 6?"
@@ -44,6 +46,8 @@ faq:
   - q: "Is there a stock market in GTA 6?"
     a: "Rockstar hasn't confirmed one. We'll update this if one turns up in-game."
 sources:
+  - label: "GTA Boom: early money at the motel tiger attack (19 Nov)"
+    url: "https://www.gtaboom.com/gta-6-early-money-motel-tiger-attack-614c"
   - label: "GamesRadar+: how to farm money in GTA 6"
     url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-make-money-fast/"
   - label: "GTAbase: GTA 6 money-making guide"

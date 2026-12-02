@@ -1,10 +1,10 @@
 ---
 question: "What are the best easter eggs in GTA 6?"
-answer: "The biggest find so far is a hidden puzzle that opens a portal back to the 2002 Vice City and unlocks Tommy Vercetti's shirt, followed by a secret night-time mission in Port Gellhorn that sends you to Hell to fight Satan. Players also found a UFO abduction in Kelly County, a green street-racer car in a garage on Vespucci Island that nods to The Fast and the Furious, a bird's nest on a tall tower whose eggs you can throw for a short cutscene, a possible cameo by Rockstar co-founder Sam Houser in a Chapter 3 mission, a boat near Jason's house whose GPS shows Los Santos, a skunk ape sighting in the Keys, a giant mutant crab in Gullet Marsh, a farmer who turns into a red-skinned monster in a strawberry side quest, a 'simulation' conspiracy hideout in a Belville garage, a merman on an island in the Keys, a massacre mystery on Belpoint Island, and smaller finds like a Mount Chiliad conversation, a jet-ski rescue dog, a Dexter-style apartment, Arthur Morgan's cowboy hat at a Port Gellhorn yard sale, a haunted hotel for sale in Crosstown and four Ninja Turtles at the end of a storm drain."
+answer: "The biggest find so far is a hidden puzzle that opens a portal back to the 2002 Vice City and unlocks Tommy Vercetti's shirt, followed by a secret night-time mission in Port Gellhorn that sends you to Hell to fight Satan. Players also found a UFO abduction in Kelly County, a green street-racer car in a garage on Vespucci Island that nods to The Fast and the Furious, a bird's nest on a tall tower whose eggs you can throw for a short cutscene, a possible cameo by Rockstar co-founder Sam Houser in a Chapter 3 mission, a boat near Jason's house whose GPS shows Los Santos, a skunk ape sighting in the Keys, a giant mutant crab in Gullet Marsh, a farmer who turns into a red-skinned monster in a strawberry side quest, a 'simulation' conspiracy hideout in a Belville garage, a merman on an island in the Keys, a massacre mystery on Belpoint Island, and smaller finds like a Mount Chiliad conversation, a jet-ski rescue dog, a Dexter-style apartment, Arthur Morgan's cowboy hat at a Port Gellhorn yard sale, a haunted hotel for sale in Crosstown, an Undead Nightmare painting on the Rialto Islands and four Ninja Turtles at the end of a storm drain."
 description: "GTA 6 easter eggs players have found so far: the Vice City portal, the UFO, the Fast and Furious car, the giant crab, the 'Red Hulk' farmer, the simulation house, the merman and the 'Little Sam' cameo."
 status: verifying
 statusNote: "All player reports picked up by the press in launch week. Rockstar hasn't commented, and we haven't checked them in-game yet."
-updated: 2026-11-29
+updated: 2026-12-02
 listType: steps
 listTitle: "Easter eggs found so far"
 items:
@@ -52,6 +52,8 @@ items:
     detail: "A Red Dead Redemption 2 nod. Three guides report a yard sale on the south side of Port Gellhorn, at a house with balloons out front, selling a 'Genuine Cowboy Hat' for $35. It's by the couch, and the rope knot on the band is what marks it as Arthur's. Gfinity and Ayther say it's on sale in Chapter 2, and Ayther says only while you're playing Lucia. Press Triangle / Y to preview it, then buy."
   - title: "A haunted hotel (Crosstown, Vice City)"
     detail: "Players found an abandoned hotel that's up for sale in Crosstown, across the interstate from downtown Vice City. Explore it and a shadowy figure appears in a corner, a door slams behind you, sigils cover the room and you're led through fog up to the roof. Up there you'll find a note from the seller about how long the place has been on the market, plus one of the game's collectible luxury watches. One report so far, with no hotel name, time of day or chapter given."
+  - title: "Undead Nightmare painting (Rialto Islands)"
+    detail: "A Red Dead Redemption nod: inside a hidden garage in the northernmost building on the Rialto Islands, a painting on an easel shows Ayauhtéotl holding the cursed jade mask from Undead Nightmare. No trigger is needed, you just walk in and look. Spotted by community creator Synth Potato on X on 29 November. No reward has been reported."
   - title: "Ninja Turtles in a storm drain"
     detail: "A Teenage Mutant Ninja Turtles nod: follow a storm drain to its end and you reportedly find four turtles sitting next to a stack of pizza boxes. A clip shared by DiscussingFilm on X on 24 November spread widely, but nobody has said which drain it is or how to get in."
 faq:
@@ -66,6 +68,8 @@ faq:
   - q: "Do easter eggs give trophies in GTA 6?"
     a: "Some do. The UFO unlocks The Truth Is Out There. No reward has been reported for the car, the tower egg or the cameo."
 sources:
+  - label: "KeenGamer: GTA 6 players discover hidden Undead Nightmare easter egg (30 Nov)"
+    url: "https://www.keengamer.com/articles/news/gta-6-players-discover-hidden-undead-nightmare-easter-egg/"
   - label: "GamesRadar: all the GTA 6 stat boost missions we've found"
     url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-increase-stats-missions/"
   - label: "Addicting Games: GTA 6 players discover a haunted hotel with a dark secret (20 Nov)"
@@ -119,6 +123,7 @@ order: 28
 - Whether the Marquis boat is meant to be Michael's. The Los Santos GPS is a player find, not something Rockstar has explained.
 - When Arthur Morgan's hat is on sale. Gfinity and Ayther say Chapter 2 (Ayther: Lucia only, and possibly gone later); Games Horizon says it's near the start area. Gfinity says Jason can wear it later in Chapter 2, which conflicts with Ayther.
 - The haunted hotel's name and exact spot, and whether it needs a certain time or chapter. Only one report so far.
+- The exact garage for the Undead Nightmare painting. The report only says the northernmost building on the Rialto Islands, so it's in our map queue.
 - Which storm drain the Ninja Turtles are in. The clip that spread doesn't say, so it isn't on the map or in our queue yet.
 - More easter eggs are being reported every day. We'll add them here as they're confirmed.
 
@@ -131,4 +136,5 @@ order: 28
 - [How to start the secret Capri Cops mission](/gameplay/how-to-start-the-secret-capri-cops-mission-in-gta-6/)
 - [How to unlock the Vice City portal](/gameplay/how-to-unlock-the-vice-city-portal-in-gta-6/)
 - [How to find the jet-ski dog (Cool Dog)](/gameplay/how-to-find-the-jet-ski-dog-in-gta-6/)
+- [Will GTA 6 get DLC or a story expansion?](/launch/will-gta-6-get-dlc/)
 - [All GTA 6 gameplay mechanics](/gameplay/gta-6-gameplay-mechanics-explained/)

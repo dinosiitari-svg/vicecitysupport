@@ -19,6 +19,16 @@ Set `"status": "confirmed"` only once you've seen it in-game yourself.
 
 ## Pending
 
+### 2026-12-02 06:15 · Easter egg · "Undead Nightmare painting garage, Rialto Islands"
+- Source: https://www.keengamer.com/articles/news/gta-6-players-discover-hidden-undead-nightmare-easter-egg/ (news, 30 Nov; credits Synth Potato on X; no coordinates)
+- Hidden garage in the northernmost building on the Rialto Islands; easel painting of Ayauhtéotl with the jade mask. Rialto Islands has gtadb markers (Redwood Suites, Rivo Bridge) but none is "the northernmost building".
+- Suggested category: `other` (easter egg). Page: /gameplay/gta-6-easter-eggs/
+
+### 2026-12-02 06:15 · Money spot · "Manatee Motel (safe, tiger, Laird 350)"
+- Source: https://www.gtaboom.com/gta-6-early-money-motel-tiger-attack-614c (hands-on guide, 19 Nov; no coordinates)
+- South of Hamlet and north-east of Cottonmouth Lake, Mariana County. Safe ~$1,066 + $342 + cocaine; Kingfisher's Laird 350. Same motel as the older Laird 350 entry in this file.
+- Suggested category: `other` or `weapons`. Pages: /gameplay/how-to-make-money-in-gta-6/ , /gameplay/where-to-find-free-weapons-in-gta-6/
+
 ### 2026-11-29 · Planes · "Bottcher Duster airstrip off Boundary Road, Mariana County"
 - Source: https://beebom.com/how-to-get-plane-in-gta-6/ (guide, 19 Nov; no coordinates)
 - Small airstrip off Boundary Road, about 1.4 km from Jason's Key Lento house; reached by driving north toward Hamlet then looping south. Two gtadb "Airfield" markers sit in Mariana County, so it's unclear which one this is.
