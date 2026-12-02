@@ -1,6 +1,6 @@
 ---
 question: "What are the best easter eggs in GTA 6?"
-answer: "The biggest find so far is a hidden puzzle that opens a portal back to the 2002 Vice City and unlocks Tommy Vercetti's shirt, followed by a secret night-time mission in Port Gellhorn that sends you to Hell to fight Satan. Players also found a UFO abduction in Kelly County, a green street-racer car in a garage on Vespucci Island that nods to The Fast and the Furious, a bird's nest on a tall tower whose eggs you can throw for a short cutscene, a possible cameo by Rockstar co-founder Sam Houser in a Chapter 3 mission, a boat near Jason's house whose GPS shows Los Santos, a skunk ape sighting in the Keys, a giant mutant crab in Gullet Marsh, a farmer who turns into a red-skinned monster in a strawberry side quest, a 'simulation' conspiracy hideout in a Belville garage, a merman on an island in the Keys, a massacre mystery on Belpoint Island, and smaller finds like a Mount Chiliad conversation, a jet-ski rescue dog, a Dexter-style apartment, Arthur Morgan's cowboy hat at a Port Gellhorn yard sale, a haunted hotel for sale in Crosstown, an Undead Nightmare painting on the Rialto Islands and four Ninja Turtles at the end of a storm drain."
+answer: "The biggest find so far is a hidden puzzle that opens a portal back to the 2002 Vice City and unlocks Tommy Vercetti's shirt, followed by a secret night-time mission in Port Gellhorn that sends you to Hell to fight Satan. Players also found a UFO abduction in Kelly County, a green street-racer car in a garage on Vespucci Island that nods to The Fast and the Furious, a bird's nest on a tall tower whose eggs you can throw for a short cutscene, a possible cameo by Rockstar co-founder Sam Houser in a Chapter 3 mission, a boat near Jason's house whose GPS shows Los Santos, a skunk ape sighting in the Keys, a giant mutant crab in Gullet Marsh, a farmer who turns into a red-skinned monster in a strawberry side quest, a 'simulation' conspiracy hideout in a Belville garage, a merman on an island in the Keys, a four-horse statue puzzle that opens a ritual room at Lake Tallaloko, a massacre mystery on Belpoint Island, and smaller finds like a Mount Chiliad conversation, a jet-ski rescue dog, a Dexter-style apartment, Arthur Morgan's cowboy hat at a Port Gellhorn yard sale, a haunted hotel for sale in Crosstown, an Undead Nightmare painting on the Rialto Islands and four Ninja Turtles at the end of a storm drain."
 description: "GTA 6 easter eggs players have found so far: the Vice City portal, the UFO, the Fast and Furious car, the giant crab, the 'Red Hulk' farmer, the simulation house, the merman and the 'Little Sam' cameo."
 status: verifying
 statusNote: "All player reports picked up by the press in launch week. Rockstar hasn't commented, and we haven't checked them in-game yet."
@@ -29,7 +29,7 @@ items:
   - title: "Talking parrots (the Keys)"
     detail: "At a liquor store in the Keys, parrots cheer on a fight and one gives away hidden cash near a generator (Reddit find)."
   - title: "Four-horse statue (near Manifest Canyon)"
-    detail: "Get close and the controller vibrates and beeps. One horse wears a traffic cone. Nobody knows yet if it leads anywhere (Reddit find)."
+    detail: "Get close and the controller vibrates and beeps. One horse wears a traffic cone. Players have now solved it: symbols on the horses link to three other landmarks and give the code 7304 for a locked ritual room in Evergreen Cabin by Lake Tallaloko, with a unique knife and over $60,000 in jewellery inside. Steps are in our Leonidan Supremacy guide, linked below."
   - title: "Abandoned car in the woods (Chapter 2)"
     detail: "An empty car with its doors open and the alarm going off. Search the woods nearby to find a body and signs of an alien abduction (Reddit find)."
   - title: "Dexter's apartment? (Vice Beach)"
@@ -65,9 +65,13 @@ faq:
     a: "Yes, according to a player who solved it on 23 November and press coverage since. Rockstar hasn't commented. See our [Vice City portal guide](/gameplay/how-to-unlock-the-vice-city-portal-in-gta-6/)."
   - q: "Where is Arthur Morgan's hat in GTA 6?"
     a: "Guides put it at a yard sale on the south side of Port Gellhorn during Chapter 2, sold as the Genuine Cowboy Hat for $35. It isn't on the map yet because nobody has given an exact spot."
+  - q: "What does the four-horse statue do in GTA 6?"
+    a: "It's the start of a puzzle. Players report its symbols, plus three other landmarks and two emails, give the code 7304 for a locked room in Evergreen Cabin. See our [Leonidan Supremacy guide](/gameplay/how-to-solve-the-leonidan-supremacy-mystery-in-gta-6/)."
   - q: "Do easter eggs give trophies in GTA 6?"
     a: "Some do. The UFO unlocks The Truth Is Out There. No reward has been reported for the car, the tower egg or the cameo."
 sources:
+  - label: "RockstarINTEL: players discover a hidden mystery across Leonida (30 Nov)"
+    url: "https://rockstarintel.com/gta-vi-players-discover-a-hidden-mystery-across-leonida-how-to-access-hidden-locations/"
   - label: "KeenGamer: GTA 6 players discover hidden Undead Nightmare easter egg (30 Nov)"
     url: "https://www.keengamer.com/articles/news/gta-6-players-discover-hidden-undead-nightmare-easter-egg/"
   - label: "GamesRadar: all the GTA 6 stat boost missions we've found"
@@ -115,7 +119,7 @@ order: 28
 
 ## What isn't confirmed yet
 
-- Exact spots for the car, the tower, the parrots' liquor store and the horse statue. Both are described in words only, so they're waiting in our map queue rather than on the map.
+- Exact spots for the car, the tower and the parrots' liquor store. They're described in words only, so they're waiting in our map queue rather than on the map.
 - Exact spots for the crab building, the Belville house, the merman's island and Max Manhours' cabin.
 - Whether Max Manhours' story leads anywhere. One guide says it has no reward and no confirmed ending.
 - Clips of a giant kraken and an NPC who can't be killed are going around, but nobody has said where or how to find them. We're leaving them off this list until someone does.
@@ -136,5 +140,6 @@ order: 28
 - [How to start the secret Capri Cops mission](/gameplay/how-to-start-the-secret-capri-cops-mission-in-gta-6/)
 - [How to unlock the Vice City portal](/gameplay/how-to-unlock-the-vice-city-portal-in-gta-6/)
 - [How to find the jet-ski dog (Cool Dog)](/gameplay/how-to-find-the-jet-ski-dog-in-gta-6/)
+- [How to solve the Leonidan Supremacy mystery](/gameplay/how-to-solve-the-leonidan-supremacy-mystery-in-gta-6/)
 - [Will GTA 6 get DLC or a story expansion?](/launch/will-gta-6-get-dlc/)
 - [All GTA 6 gameplay mechanics](/gameplay/gta-6-gameplay-mechanics-explained/)

@@ -19,6 +19,12 @@ Set `"status": "confirmed"` only once you've seen it in-game yourself.
 
 ## Pending
 
+### 2026-12-02 12:15 · Easter egg / puzzle · "Leonidan Supremacy mystery: Evergreen Cabin + clue spots"
+- Source: https://rockstarintel.com/gta-vi-players-discover-a-hidden-mystery-across-leonida-how-to-access-hidden-locations/ (news, 30 Nov; credits u/akspree on r/GTA6; no coordinates)
+- Evergreen Cabin, western side of Lake Tallaloko: locked room, code 7304 → Tallaloko Knife + jewellery lockbox (>$60k). This is the main pin.
+- Clue spots, also unplaced: Blanco Memorial (Salton Memorial Island), bell at Tallaloko Amphitheater, Poppers Convenience back office (Watson Bay), underwater BURG research facility. Monument (Manifest Canyon) and Big Entrance (Dalton Island) already have guide-placed WAiNK pins.
+- Suggested category: `other` (easter egg). Page: /gameplay/how-to-solve-the-leonidan-supremacy-mystery-in-gta-6/
+
 ### 2026-12-02 06:15 · Easter egg · "Undead Nightmare painting garage, Rialto Islands"
 - Source: https://www.keengamer.com/articles/news/gta-6-players-discover-hidden-undead-nightmare-easter-egg/ (news, 30 Nov; credits Synth Potato on X; no coordinates)
 - Hidden garage in the northernmost building on the Rialto Islands; easel painting of Ayauhtéotl with the jade mask. Rialto Islands has gtadb markers (Redwood Suites, Rivo Bridge) but none is "the northernmost building".

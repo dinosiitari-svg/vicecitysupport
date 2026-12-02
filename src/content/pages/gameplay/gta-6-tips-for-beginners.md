@@ -127,6 +127,7 @@ order: 11
 
 ## Related guides
 
+- [Every hidden car control](/gameplay/what-hidden-car-controls-are-in-gta-6/)
 - [How to get a mask](/gameplay/how-to-get-a-mask-in-gta-6/)
 - [How to fix your car for free](/gameplay/how-to-fix-your-car-for-free-in-gta-6/)
 - [How to change to GTA 5 controls](/gameplay/how-to-change-controls-in-gta-6/)
