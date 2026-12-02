@@ -4,7 +4,7 @@ answer: "GTA 6 has the biggest radio line-up in the series: launch guides count 
 description: "Every GTA 6 radio station with its genre and hosts, how many songs there are, how to change station, listen on foot and unlock the hidden playlists."
 status: verifying
 statusNote: "Based on launch-week guides (VGC, KeenGamer). The two guides list slightly different stations and genre labels, and the song total comes from one guide. We haven't counted the dial ourselves yet."
-updated: 2026-12-02
+updated: 2026-12-03
 listType: locations
 listTitle: "Every radio station in GTA 6"
 items:
@@ -55,6 +55,8 @@ items:
   - title: "The Wipe (talk)"
     detail: "Call-in talk shows, including an advice show with Anitta."
 faq:
+  - q: "Can you buy the GTA 6 soundtrack?"
+    a: "Yes. Grand Theft Auto VI: The Album (34 new songs made for the game) is out now on streaming, CD and vinyl, and Justice's Original Score follows on 11 December 2026. Most of the licensed radio songs aren't on either album. See our soundtrack page, linked below."
   - q: "How many radio stations are in GTA 6?"
     a: "KeenGamer counts 23: 21 music stations and 2 talk stations. VGC lists 22 and leaves out The Vault Radio, which other guides say is a hidden playlist you unlock. Either way it's more than any earlier GTA."
   - q: "How many songs are in GTA 6?"
@@ -91,6 +93,7 @@ order: 69
 
 ## Related guides
 
+- [Is there a GTA 6 soundtrack album?](/launch/is-there-a-gta-6-soundtrack-album/)
 - [All unique playlist locations](/collectibles/all-unique-playlist-locations/)
 - [What apps are on the GTA 6 phone?](/gameplay/what-apps-are-on-the-gta-6-phone/)
 - [GTA 6 easter eggs](/gameplay/gta-6-easter-eggs/)

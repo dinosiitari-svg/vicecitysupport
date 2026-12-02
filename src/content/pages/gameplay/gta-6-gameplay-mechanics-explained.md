@@ -4,7 +4,7 @@ answer: "GTA 6's biggest changes are a reworked wanted system that depends on wi
 description: "Every new GTA 6 gameplay mechanic in one list: wanted system, character switching, driving, carjacking, respawns, money, robberies and more."
 status: verifying
 statusNote: "Collected from Rockstar's interviews and press previews. We're testing each one in-game and will update as we go."
-updated: 2026-12-02
+updated: 2026-12-03
 listType: steps
 listTitle: "New and changed mechanics"
 items:
@@ -212,6 +212,8 @@ items:
     detail: "Turn signals on the D-pad, a light trigger pull to hold the speed limit, headlights, windows and hazards, back-seat entry and leaving the engine running."
   - title: "The Leonidan Supremacy puzzle"
     detail: "Symbols on a four-horse statue and three other landmarks give a code for a hidden ritual room with a unique knife and jewellery (player-solved)."
+  - title: "No difficulty slider, but an easy mode"
+    detail: "Accessible Combat and Reduced Vehicle Damage in the Gameplay settings make fights and driving easier without blocking trophies."
 faq:
   - q: "Is GTA 6 more realistic than GTA 5?"
     a: "In several systems, yes: police need witnesses, driving and carjacking were rebuilt, and Jason and Lucia have needs like food and sleep."
@@ -336,6 +338,7 @@ order: 0
 - [Can you own a police car?](/gameplay/can-you-own-a-police-car-in-gta-6/)
 - [What hidden car controls are there?](/gameplay/what-hidden-car-controls-are-in-gta-6/)
 - [How to solve the Leonidan Supremacy mystery](/gameplay/how-to-solve-the-leonidan-supremacy-mystery-in-gta-6/)
+- [Can you change the difficulty?](/gameplay/can-you-change-the-difficulty-in-gta-6/)
 
 ## How we'll update this page
 
