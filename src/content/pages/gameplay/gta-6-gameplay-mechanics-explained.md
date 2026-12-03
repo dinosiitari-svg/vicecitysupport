@@ -214,6 +214,8 @@ items:
     detail: "Symbols on a four-horse statue and three other landmarks give a code for a hidden ritual room with a unique knife and jewellery (player-solved)."
   - title: "No difficulty slider, but an easy mode"
     detail: "Accessible Combat and Reduced Vehicle Damage in the Gameplay settings make fights and driving easier without blocking trophies."
+  - title: "Petting animals, but no pets to adopt"
+    detail: "You can pet, scold, feed and study dogs and cats with the left trigger, but you can't adopt one or take it home (reported by launch guides)."
 faq:
   - q: "Is GTA 6 more realistic than GTA 5?"
     a: "In several systems, yes: police need witnesses, driving and carjacking were rebuilt, and Jason and Lucia have needs like food and sleep."
@@ -339,6 +341,7 @@ order: 0
 - [What hidden car controls are there?](/gameplay/what-hidden-car-controls-are-in-gta-6/)
 - [How to solve the Leonidan Supremacy mystery](/gameplay/how-to-solve-the-leonidan-supremacy-mystery-in-gta-6/)
 - [Can you change the difficulty?](/gameplay/can-you-change-the-difficulty-in-gta-6/)
+- [Can you have a pet?](/gameplay/can-you-have-a-pet-in-gta-6/)
 
 ## How we'll update this page
 
