@@ -4,7 +4,7 @@ answer: "Early guides count roughly 3,000 trackable items in GTA 6's in-game Pro
 description: "How many collectibles are in GTA 6? About 3,000 tracked items, including 480 cards in 18 sets and 125 Cocaine Flamingos. Counts by type."
 status: verifying
 statusNote: "Early numbers from guide writers who played before launch. We are checking them in-game and will update."
-updated: 2026-11-21
+updated: 2026-12-03
 listType: locations
 listTitle: "Collectible types and counts (early reports)"
 checklist: false
@@ -19,7 +19,7 @@ items:
     detail: "Four groups: 31 landmarks, 35 curiosities, 23 sculptures and 23 No Flusher tags."
     mapCat: "waink"
   - title: "Underwater discoveries: 33"
-    detail: "Found by diving."
+    detail: "Found by diving for Kenton Rees in Mariana County, unlocked after the Chapter 1 mission Island Dreams. Tracked under Progress > Collections > Exploration."
   - title: "Magazines, books and comics: 27"
     detail: "Plus 7 book swap spots."
     mapCat: "magazines"
@@ -81,3 +81,4 @@ GTA 6 tracks a lot more than hidden items. The Progress list reportedly also cov
 - [How do WAiNK scans work?](/collectibles/how-do-waink-scans-work-in-gta-6/)
 - [How do meteorite chunks work?](/collectibles/how-do-meteorite-chunks-work-in-gta-6/)
 - [How do stunt jumps work?](/gameplay/how-do-stunt-jumps-work-in-gta-6/)
+- [How to find sunken treasure (underwater discoveries)](/gameplay/how-to-find-sunken-treasure-in-gta-6/)
