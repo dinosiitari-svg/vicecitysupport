@@ -19,6 +19,12 @@ Set `"status": "confirmed"` only once you've seen it in-game yourself.
 
 ## Pending
 
+### 2026-12-03 06:15 · Money spot (glitch, reportedly patched) · "Red barn north-east of Hamlet (Apollo Aggregates?)"
+- Source: https://kami-labs.fr/en/grand-theft-auto-6/faille-argent-gta-6-grange-hamlet/ (21 Nov; relays Insider Gaming and KeenGamer, which name it Apollo Aggregates; no coordinates)
+- Red barn north-east / east of Hamlet, north of Key Lento, South Vice-Dale County. Cocaine in the small back office, cash bag in the open van in the middle.
+- Glitch reportedly stopped working after Update 1.003 (Reddit via Bozok Media, 2 Dec) — the loot spot may still be worth a pin.
+- Suggested category: `other` or a money category. Page: /gameplay/is-there-a-money-glitch-in-gta-6/
+
 ### 2026-12-02 18:15 · Collectible card / easter egg · "León Correo (Messi parody) cards ×3"
 - Source: https://khelnow.com/gaming/gta-6-lionel-messi-leon-corre-card-202612 (news, 2 Dec; X posts by @433 27 Nov and @NitroFooty 29 Nov; no coordinates)
 - Gold: villa on the south-east of Capri Island, top floor, "two houses north on the southern road" from the helipad (no helipad pin in our file).

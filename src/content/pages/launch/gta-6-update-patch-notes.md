@@ -4,7 +4,7 @@ answer: "The latest GTA 6 update is 1.003 (01.003.000 on PS5), released on Novem
 description: "GTA 6 update 1.003 patch notes (November 30, 2026): the main fixes, download size on PS5 and Xbox, rollout times, and the earlier November 23 update."
 status: verifying
 statusNote: "Push Square and PC Games Hardware say this fix list comes from Rockstar's official notes on Rockstar Support. We couldn't open Rockstar's page ourselves yet, so it's marked as checking until we do. Download sizes come from press reports."
-updated: 2026-11-30
+updated: 2026-12-03
 listType: steps
 listTitle: "Update 1.003 (November 30, 2026): the main fixes"
 items:
@@ -33,6 +33,8 @@ items:
   - title: "Xbox frame rate after resume"
     detail: "Xbox Series X|S could run at the wrong frame rate after resuming the game. That's fixed."
 faq:
+  - q: "When is the next GTA 6 update?"
+    a: "Rockstar hasn't announced one. Some sites expect Monday 7 December because the last two patches came out on Mondays (23 and 30 November), but that's a guess from the pattern, not a date from Rockstar. We'll update this page when the next patch goes live."
   - q: "How big is update 1.003?"
     a: "About 1.18 GB on PS5 and PS5 Pro and about 2.34 GB on Xbox Series X|S, according to press reports. Rockstar hasn't published sizes."
   - q: "What version number is it?"
@@ -48,6 +50,8 @@ faq:
   - q: "What was in the November 23 update?"
     a: "Update 01.002.002 (about 604 MB on PS5, 1.6 GB on Xbox) fixed crashes, weather stuck for hours, broken autosaves, story phone calls not arriving, a Wanted Level you couldn't lose, the gym deadlift bar, and partners not handing over loot bags for fences. Updates 01.002.000 (November 13) and 01.002.001 (November 16) came out before launch with no notes."
 sources:
+  - label: "Game Rant: GTA 6 players need to circle December 7 (pattern-based guess, Dec 2, 2026)"
+    url: "https://gamerant.com/gta-6-future-updates-release-december-7-2026/"
   - label: "Push Square: GTA 6 PS5 patch 1.003 out now (Nov 30, 2026)"
     url: "https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here"
   - label: "PC Games Hardware: GTA 6 update 01.003.000 patch notes (Nov 30, 2026)"

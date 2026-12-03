@@ -1,10 +1,10 @@
 ---
 question: "Is there a money glitch in GTA 6?"
-answer: "Yes. Players found a stash bag duplication glitch: crouch, drop a stash bag from the weapon wheel, pick it back up without moving, and its value goes up each time until it hits a limit. Then you sell the bag to a fence. Reports say it still worked after Update 1.003 on 30 November. Rockstar hasn't commented, and a later patch will probably fix it."
-description: "The GTA 6 stash bag duplication money glitch: how it works, how much it pays, whether it still works after Update 1.003, and the risks."
+answer: "Yes. The one that still works is the stash bag duplication glitch: crouch, drop a stash bag from the weapon wheel, pick it back up without moving, and its value goes up each time until it hits a limit. Then you sell the bag to a fence. Reports say it still worked after Update 1.003 on 30 November. An older red barn glitch near Hamlet (loot, save, reload, repeat) reportedly stopped working after that update, going by Reddit players. Rockstar hasn't commented on either."
+description: "The GTA 6 money glitches: the stash bag duplication glitch and the red barn glitch near Hamlet, how they work, what they pay, whether they still work after Update 1.003, and the risks."
 status: verifying
-statusNote: "From player reports and news articles (28–30 November 2026). Not an intended feature, and we haven't tested it ourselves. Rockstar could patch it at any time."
-updated: 2026-12-01
+statusNote: "From player reports and news articles (20 November – 2 December 2026). Not an intended feature, and we haven't tested it ourselves. Rockstar could patch it at any time."
+updated: 2026-12-03
 listType: steps
 listTitle: "How the stash bag glitch works"
 items:
@@ -23,6 +23,8 @@ items:
 faq:
   - q: "Does the GTA 6 money glitch still work after Update 1.003?"
     a: "News sites relaying Insider Gaming's test say yes, it still worked after the 30 November update. Rockstar's notes for 1.003 don't mention it."
+  - q: "Does the red barn money glitch near Hamlet still work?"
+    a: "Probably not. In the first week players looted a red barn north-east of Hamlet (South Vice-Dale County): cocaine from the office and a cash bag from the van inside, put the bags in the car trunk, made a manual save, reloaded and went back, because the loot came back after every reload. Guides put it at roughly $8,000–$11,000 a trip, sold at Brian's lockup or another fence. Since Update 1.003, Reddit players report the loot no longer comes back. Rockstar's patch notes don't mention it, so this rests on player reports only."
   - q: "How much money can you make with the glitch?"
     a: "One PC Gamer writer made $30,000 in under a minute, and a VICE writer got a single bag to $277,200. Reddit players claim up to $1 million in a few minutes and far more using stolen vans to store bags. Those big claims aren't verified."
   - q: "Can you get banned for the GTA 6 money glitch?"
@@ -40,6 +42,10 @@ sources:
     url: "https://www.vice.com/en/article/new-gta-6-money-glitch-lets-you-duplicate-millions-in-minutes/"
   - label: "Playday: does the money glitch still work after the November 30 update?"
     url: "https://playday.one/2026/11/30/gta-6-money-glitch-still-working-after-update/"
+  - label: "Bozok Media: GTA 6 patch removes popular infinite money glitch (Dec 2, 2026)"
+    url: "https://www.bozokmedia.com/en/gaming/2026/12/02/gta-6-patch-removes-highly-popular-infinite-money-glitch-457603/"
+  - label: "Kami Labs: GTA 6 money glitch, the Hamlet barn explained"
+    url: "https://kami-labs.fr/en/grand-theft-auto-6/faille-argent-gta-6-grange-hamlet/"
   - label: "stupidDOPE: stash bag test after patch 01.003.000"
     url: "https://stupiddope.com/2026/11/gta-vi-money-glitch-still-works-after-patch-01-003-000-stash-bag-test-on-november-30/"
 order: 88
@@ -49,7 +55,9 @@ order: 88
 
 - Whether each pickup doubles the bag or adds its starting value again.
 - The exact cap per bag. Reports range from about $118,000 to $330,000 depending on the loot.
-- When Rockstar will patch it. Rockstar hasn't said anything about it.
+- When Rockstar will patch the stash bag glitch. Rockstar hasn't said anything about it.
+- Whether the red barn glitch is really gone for everyone. Only player reports say so, and Rockstar's notes for 1.003 don't list it.
+- How many bags the barn gave per trip. Guides say two or four.
 
 ## Related guides
 
