@@ -4,7 +4,7 @@ answer: "GTA 6's biggest changes are a reworked wanted system that depends on wi
 description: "Every new GTA 6 gameplay mechanic in one list: wanted system, character switching, driving, carjacking, respawns, money, robberies and more."
 status: verifying
 statusNote: "Collected from Rockstar's interviews and press previews. We're testing each one in-game and will update as we go."
-updated: 2026-12-03
+updated: 2026-12-04
 listType: steps
 listTitle: "New and changed mechanics"
 items:
@@ -94,6 +94,8 @@ items:
     detail: "Five goods fences and two car buyers unlock through the story; some pay on the spot, others via drop boxes."
   - title: "Steal a fighter jet"
     detail: "Jets, tanks and an attack helicopter are kept at the Mile Zero Air Station military base in the Keys; expect a big wanted level."
+  - title: "Steal a tank"
+    detail: "The Hauners Rhino tank is reported at Mile Zero Air Station; the south-east stunt jump is the usual way into the base."
   - title: "Fly a plane from the airport"
     detail: "Passenger jets sit on the runways at Vice City International Airport and can reportedly be taken. Easier early planes: seaplanes at the Southwind docks and crop dusters at rural airstrips."
   - title: "Story choices shape your profile"
@@ -342,6 +344,7 @@ order: 0
 - [How to solve the Leonidan Supremacy mystery](/gameplay/how-to-solve-the-leonidan-supremacy-mystery-in-gta-6/)
 - [Can you change the difficulty?](/gameplay/can-you-change-the-difficulty-in-gta-6/)
 - [Can you have a pet?](/gameplay/can-you-have-a-pet-in-gta-6/)
+- [How to get a tank](/gameplay/how-to-get-a-tank-in-gta-6/)
 
 ## How we'll update this page
 
