@@ -4,7 +4,7 @@ answer: "The GTA 6 phone is a physical device Jason and Lucia pull out of a pock
 description: "GTA 6 phone apps explained: WAINK, Snapmatic, Ryde Me, Scooter Bros, BuckMe and more, plus why Jason and Lucia can't post on social media."
 status: verifying
 statusNote: "Based on Rockstar interviews and press previews. App names and features are being checked in-game now that GTA 6 is out."
-updated: 2026-11-18
+updated: 2026-12-04
 listType: steps
 listTitle: "Phone apps reported so far"
 items:
@@ -33,6 +33,10 @@ faq:
     a: "Yes. Book a ride with Ryde Me, then interact with the driver (hold the left trigger) to skip the trip for $100, according to a reviewer's launch-day tips."
   - q: "Are LifeInvader, Bleeter or WhatUp in GTA 6?"
     a: "Those names come up in rumours and leaks, but they aren't confirmed apps yet. We'll update this list as we play."
+  - q: "Can you get directions from a social media post?"
+    a: "Reportedly, yes. A YouTube creator (TGG) shows opening a post's options in the social feed and choosing its destination, which marks the spot. In his video it led to a shack with a bag of drugs to pick up. He says it often works for posts showing valuables, businesses and influencers, but that's his experience, not a tested rule."
+  - q: "What happens if you film the police with your phone?"
+    a: "Reports differ. The same creator says pointing the phone camera at officers searching someone makes them turn on you and let the person go, while another report says filming an arrest gave a one-star wanted level. Neither is confirmed."
   - q: "Does using your phone affect your wanted level?"
     a: "One guide suggests being visible online can feed into police attention, but we haven't seen that confirmed anywhere."
 sources:
@@ -42,6 +46,8 @@ sources:
     url: "https://beebom.com/all-gta-6-phone-apps/"
   - label: "All Things How: GTA 6 phone, Snapmatic and WAINK explained"
     url: "https://allthings.how/gta-6-phone-explained-snapmatic-waink-and-wanted-levels/"
+  - label: "GTASix.org: no-plate tolls and phone tricks (reporting TGG's video)"
+    url: "https://gtasix.org/en/news/gta6-hidden-mechanics-toll-skip-phone-tricks/"
 order: 9
 ---
 

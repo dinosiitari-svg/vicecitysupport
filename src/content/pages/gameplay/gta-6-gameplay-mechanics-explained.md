@@ -100,6 +100,8 @@ items:
     detail: "Reported: crouch to cut noise (white rings round the minimap arrow), whistle or throw a bottle to lure a guard, then grab from behind for a takedown and hide the body."
   - title: "Vanessa's pink Growler"
     detail: "Reported: a free pink Pfister Growler sits in a La Perle lock-up, unlocked through Vanessa's laptop in the Chapter 3 apartment."
+  - title: "License plates and tolls"
+    detail: "Reported: mod shops sell plate designs, registering a car gives it a new number, and Vice Pass toll lanes take $5 automatically."
   - title: "Fly a plane from the airport"
     detail: "Passenger jets sit on the runways at Vice City International Airport and can reportedly be taken. Easier early planes: seaplanes at the Southwind docks and crop dusters at rural airstrips."
   - title: "Story choices shape your profile"
@@ -354,6 +356,7 @@ order: 0
 - [How does stealth work?](/gameplay/how-does-stealth-work-in-gta-6/)
 - [How to get Vanessa's pink Growler](/gameplay/how-to-get-vanessas-pink-growler-in-gta-6/)
 - [Is there a casino in GTA 6?](/gameplay/is-there-a-casino-in-gta-6/)
+- [How to change your license plate](/gameplay/how-to-change-your-license-plate-in-gta-6/)
 
 ## How we'll update this page
 
