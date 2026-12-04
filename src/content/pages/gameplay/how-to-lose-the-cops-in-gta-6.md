@@ -4,7 +4,7 @@ answer: "Get out of the officers' sight, then make the description they have of 
 description: "How to lose the cops in GTA 6: break line of sight, hide, change car and clothes, leave the search zone, and what makes a chase harder to escape."
 status: verifying
 statusNote: "From launch-week guides (Beebom, KeenGamer, Gfinity, Dexerto, 19–23 November 2026). We're checking each tip in-game."
-updated: 2026-11-30
+updated: 2026-12-04
 listType: steps
 listTitle: "How to lose a wanted level"
 items:
@@ -25,6 +25,10 @@ items:
   - title: "Don't treat red stars as safe"
     detail: "Red stars mean the chase is over but police are still watching the area. If they recognise you there, the chase starts again."
 faq:
+  - q: "What do the circles around the minimap arrow mean when you're wanted?"
+    a: "GamesFuze (30 November) breaks it down: a white circle with a black pointer means police can see you and are chasing; a grey circle with a white pointer means they're searching but can't see you; a grey circle with a black pointer means you're hidden, for example in a vehicle or a bush. Outside a chase, white rings show how much noise you're making. One source so far, so treat the colours as unconfirmed."
+  - q: "Does shooting give away your position during a search?"
+    a: "Reportedly yes. Firing an unsuppressed gun inside the search area pulls the search towards you. Hold fire, or use a suppressor, until you're clear. See [how stealth works](/gameplay/how-does-stealth-work-in-gta-6/)."
   - q: "Does killing cops make it harder to lose them?"
     a: "Yes. Every guide we read says shooting officers raises the response. Beebom adds that killing people hurts your criminal profile, while threatening them doesn't. Gfinity suggests suppressing fire or aiming for armour if you have to shoot."
   - q: "Do police dogs track you in GTA 6?"
@@ -38,6 +42,8 @@ faq:
   - q: "Can you bribe the police in GTA 6?"
     a: "None of the guides we read mention bribes. At one star, aiming at an officer who hasn't drawn yet can give you an option to defuse things."
 sources:
+  - label: "GamesFuze: GTA 6 best secret mechanics to improve your gameplay (30 November 2026)"
+    url: "https://gamesfuze.com/guides/gta-6-best-secret-mechanics-to-improve-your-gameplay/"
   - label: "Beebom: how to lose cops in GTA 6 and avoid getting busted"
     url: "https://beebom.com/gta-6-how-to-lose-cops-avoid-arrest/"
   - label: "KeenGamer: how to lose the cops and clear your wanted level"

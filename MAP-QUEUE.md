@@ -19,6 +19,11 @@ Set `"status": "confirmed"` only once you've seen it in-game yourself.
 
 ## Pending
 
+### 2026-12-04 06:15 · Rare car / garage · "Vanessa's lock-up (pink Pfister Growler), La Perle"
+- Source: https://www.gamesradar.com/games/grand-theft-auto/gta-6-growler-pink-porsche/ (guide, updated 3 Dec; no coordinates)
+- Lock-up in La Perle, right next to Auntie's Place. Door code 92665 (from Vanessa's laptop in the Chapter 3 apartment). Holds a baby-pink Pfister Growler; opening it unlocks the lock-up as a garage.
+- Suggested category: `vehicle-spawns` (or rare cars). Page: /gameplay/how-to-get-vanessas-pink-growler-in-gta-6/
+
 ### 2026-12-03 06:15 · Money spot (glitch, reportedly patched) · "Red barn north-east of Hamlet (Apollo Aggregates?)"
 - Source: https://kami-labs.fr/en/grand-theft-auto-6/faille-argent-gta-6-grange-hamlet/ (21 Nov; relays Insider Gaming and KeenGamer, which name it Apollo Aggregates; no coordinates)
 - Red barn north-east / east of Hamlet, north of Key Lento, South Vice-Dale County. Cocaine in the small back office, cash bag in the open van in the middle.

@@ -96,6 +96,10 @@ items:
     detail: "Jets, tanks and an attack helicopter are kept at the Mile Zero Air Station military base in the Keys; expect a big wanted level."
   - title: "Steal a tank"
     detail: "The Hauners Rhino tank is reported at Mile Zero Air Station; the south-east stunt jump is the usual way into the base."
+  - title: "Stealth and takedowns"
+    detail: "Reported: crouch to cut noise (white rings round the minimap arrow), whistle or throw a bottle to lure a guard, then grab from behind for a takedown and hide the body."
+  - title: "Vanessa's pink Growler"
+    detail: "Reported: a free pink Pfister Growler sits in a La Perle lock-up, unlocked through Vanessa's laptop in the Chapter 3 apartment."
   - title: "Fly a plane from the airport"
     detail: "Passenger jets sit on the runways at Vice City International Airport and can reportedly be taken. Easier early planes: seaplanes at the Southwind docks and crop dusters at rural airstrips."
   - title: "Story choices shape your profile"
@@ -345,6 +349,8 @@ order: 0
 - [Can you change the difficulty?](/gameplay/can-you-change-the-difficulty-in-gta-6/)
 - [Can you have a pet?](/gameplay/can-you-have-a-pet-in-gta-6/)
 - [How to get a tank](/gameplay/how-to-get-a-tank-in-gta-6/)
+- [How does stealth work?](/gameplay/how-does-stealth-work-in-gta-6/)
+- [How to get Vanessa's pink Growler](/gameplay/how-to-get-vanessas-pink-growler-in-gta-6/)
 
 ## How we'll update this page
 
