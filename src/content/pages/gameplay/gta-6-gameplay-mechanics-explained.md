@@ -222,6 +222,8 @@ items:
     detail: "Accessible Combat and Reduced Vehicle Damage in the Gameplay settings make fights and driving easier without blocking trophies."
   - title: "Petting animals, but no pets to adopt"
     detail: "You can pet, scold, feed and study dogs and cats with the left trigger, but you can't adopt one or take it home (reported by launch guides)."
+  - title: "Closed casinos, no gambling"
+    detail: "Casino buildings exist but stay shut all story, with no poker, blackjack or slots; the only bets are small cash stakes on bar pool games."
 faq:
   - q: "Is GTA 6 more realistic than GTA 5?"
     a: "In several systems, yes: police need witnesses, driving and carjacking were rebuilt, and Jason and Lucia have needs like food and sleep."
@@ -351,6 +353,7 @@ order: 0
 - [How to get a tank](/gameplay/how-to-get-a-tank-in-gta-6/)
 - [How does stealth work?](/gameplay/how-does-stealth-work-in-gta-6/)
 - [How to get Vanessa's pink Growler](/gameplay/how-to-get-vanessas-pink-growler-in-gta-6/)
+- [Is there a casino in GTA 6?](/gameplay/is-there-a-casino-in-gta-6/)
 
 ## How we'll update this page
 

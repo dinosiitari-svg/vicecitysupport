@@ -82,6 +82,7 @@ Water sports like jet skiing, airboating and kayaking, scuba diving, clubbing, e
 ## Related guides
 
 - [How to unlock street races](/gameplay/how-to-unlock-street-races-in-gta-6/)
+- [Is there a casino in GTA 6?](/gameplay/is-there-a-casino-in-gta-6/)
 - [How stunt jumps work](/gameplay/how-do-stunt-jumps-work-in-gta-6/)
 - [How shooting ranges work](/gameplay/how-do-shooting-ranges-work-in-gta-6/)
 - [How hunting works](/gameplay/how-does-hunting-work-in-gta-6/)
