@@ -4,7 +4,7 @@ answer: "GTA 6's biggest changes are a reworked wanted system that depends on wi
 description: "Every new GTA 6 gameplay mechanic in one list: wanted system, character switching, driving, carjacking, respawns, money, robberies and more."
 status: verifying
 statusNote: "Collected from Rockstar's interviews and press previews. We're testing each one in-game and will update as we go."
-updated: 2026-12-04
+updated: 2026-12-05
 listType: steps
 listTitle: "New and changed mechanics"
 items:
@@ -102,6 +102,8 @@ items:
     detail: "Reported: a free pink Pfister Growler sits in a La Perle lock-up, unlocked through Vanessa's laptop in the Chapter 3 apartment."
   - title: "License plates and tolls"
     detail: "Reported: mod shops sell plate designs, registering a car gives it a new number, and Vice Pass toll lanes take $5 automatically."
+  - title: "Motorcycles"
+    detail: "Reported: hold throttle and pull the stick back to wheelie, put the helmet on from the item wheel, and a Wheelie challenge asks for 0.25 miles in one go."
   - title: "Fly a plane from the airport"
     detail: "Passenger jets sit on the runways at Vice City International Airport and can reportedly be taken. Easier early planes: seaplanes at the Southwind docks and crop dusters at rural airstrips."
   - title: "Story choices shape your profile"
@@ -357,6 +359,7 @@ order: 0
 - [How to get Vanessa's pink Growler](/gameplay/how-to-get-vanessas-pink-growler-in-gta-6/)
 - [Is there a casino in GTA 6?](/gameplay/is-there-a-casino-in-gta-6/)
 - [How to change your license plate](/gameplay/how-to-change-your-license-plate-in-gta-6/)
+- [How to ride a motorcycle](/gameplay/how-to-ride-a-motorcycle-in-gta-6/)
 
 ## How we'll update this page
 
