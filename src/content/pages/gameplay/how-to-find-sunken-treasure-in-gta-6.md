@@ -70,6 +70,7 @@ order: 54
 
 ## Related guides
 
+- [How to swim and dive underwater](/gameplay/how-to-swim-and-dive-underwater-in-gta-6/)
 - [How to make money in GTA 6](/gameplay/how-to-make-money-in-gta-6/)
 - [How to increase stats](/gameplay/how-to-increase-stats-in-gta-6/)
 - [Can you fish and hunt in GTA 6?](/gameplay/can-you-fish-and-hunt-in-gta-6/)

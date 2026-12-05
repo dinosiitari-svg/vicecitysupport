@@ -127,6 +127,7 @@ order: 11
 
 ## Related guides
 
+- [How random events work](/gameplay/how-do-random-events-work-in-gta-6/)
 - [Every hidden car control](/gameplay/what-hidden-car-controls-are-in-gta-6/)
 - [How to get a mask](/gameplay/how-to-get-a-mask-in-gta-6/)
 - [How to fix your car for free](/gameplay/how-to-fix-your-car-for-free-in-gta-6/)

@@ -228,6 +228,10 @@ items:
     detail: "You can pet, scold, feed and study dogs and cats with the left trigger, but you can't adopt one or take it home (reported by launch guides)."
   - title: "Closed casinos, no gambling"
     detail: "Casino buildings exist but stay shut all story, with no poker, blackjack or slots; the only bets are small cash stakes on bar pool games."
+  - title: "Random events with no map icons"
+    detail: "Unmarked encounters you find by sound and Focus; most play out once and can pay cash, weapons or a watch (player reports)."
+  - title: "Swimming and diving"
+    detail: "Automatic surface swimming, R1/RB to dive, an oxygen meter underwater, and scuba gear for longer dives (player guides)."
 faq:
   - q: "Is GTA 6 more realistic than GTA 5?"
     a: "In several systems, yes: police need witnesses, driving and carjacking were rebuilt, and Jason and Lucia have needs like food and sleep."
@@ -360,6 +364,8 @@ order: 0
 - [Is there a casino in GTA 6?](/gameplay/is-there-a-casino-in-gta-6/)
 - [How to change your license plate](/gameplay/how-to-change-your-license-plate-in-gta-6/)
 - [How to ride a motorcycle](/gameplay/how-to-ride-a-motorcycle-in-gta-6/)
+- [How do random events work?](/gameplay/how-do-random-events-work-in-gta-6/)
+- [How to swim and dive underwater](/gameplay/how-to-swim-and-dive-underwater-in-gta-6/)
 
 ## How we'll update this page
 
