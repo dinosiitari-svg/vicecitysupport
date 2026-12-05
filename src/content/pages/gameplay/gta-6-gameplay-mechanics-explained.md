@@ -232,6 +232,10 @@ items:
     detail: "Unmarked encounters you find by sound and Focus; most play out once and can pay cash, weapons or a watch (player reports)."
   - title: "Swimming and diving"
     detail: "Automatic surface swimming, R1/RB to dive, an oxygen meter underwater, and scuba gear for longer dives (player guides)."
+  - title: "Eating and drinking"
+    detail: "Buy food around Leonida or grab it free at safehouses, hold R1/RB to eat, and pick heart-icon food for health; hunger and weight gain are reported but unconfirmed."
+  - title: "Drive-by shooting"
+    detail: "Fire with R1/RB while driving and aim with the right stick, helped by a Drive-By Assist setting; your partner can drive while you shoot (player guides)."
 faq:
   - q: "Is GTA 6 more realistic than GTA 5?"
     a: "In several systems, yes: police need witnesses, driving and carjacking were rebuilt, and Jason and Lucia have needs like food and sleep."
@@ -366,6 +370,8 @@ order: 0
 - [How to ride a motorcycle](/gameplay/how-to-ride-a-motorcycle-in-gta-6/)
 - [How do random events work?](/gameplay/how-do-random-events-work-in-gta-6/)
 - [How to swim and dive underwater](/gameplay/how-to-swim-and-dive-underwater-in-gta-6/)
+- [How to eat and drink](/gameplay/how-to-eat-and-drink-in-gta-6/)
+- [How to shoot while driving](/gameplay/how-to-shoot-while-driving-in-gta-6/)
 
 ## How we'll update this page
 
