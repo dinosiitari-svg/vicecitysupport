@@ -19,6 +19,21 @@ Set `"status": "confirmed"` only once you've seen it in-game yourself.
 
 ## Pending
 
+### 2026-12-06 00:15 · Rare car spawn · "Ocelot Bloodless Jugular garage, north Belville"
+- Source: https://www.pcgamer.com/games/grand-theft-auto/gta-6-ocelot-bloodless-jugular-location/ (hands-on guide, 24 Nov; no coordinates)
+- Northern edge of Belville (Leonard County). Cluster of four homes laid out in an X; the car is in the garage of the southernmost house. Key cloner needed; armed owner; standard tracker (no police).
+- Suggested category: `vehicle-spawns` (or rare cars). Page: /gameplay/where-to-find-the-ocelot-bloodless-jugular-in-gta-6/
+
+### 2026-12-06 00:15 · Rare car spawn · "Red Queen Dubsta mansion (south Leaf Links) and Freddie's Dubsta bunker (NW of Lake Leonida)"
+- Source: https://www.pcgamer.com/games/grand-theft-auto/gta-6-benefactor-dubsta-location/ (hands-on guide, 3 Dec; no coordinates)
+- Red Queen Dubsta: parked in front of a mansion in southern Leaf Links. Freddie's Dubsta: inside his doomsday bunker north-west of Lake Leonida. Both described as guaranteed. (Gilded Dubsta = Buckingham Jubilee mansion entry below.)
+- Suggested category: `vehicle-spawns` (or rare cars). Page: /gameplay/where-to-find-the-benefactor-dubsta-in-gta-6/
+
+### 2026-12-06 00:15 · Rare car spawn · "Bravado Banshee showroom, Southside (south Vice-Dale County)"
+- Source: https://insider-gaming.com/where-to-find-the-bravado-banshee-in-gta-6/ (guide with video; no coordinates, no date shown)
+- Large showroom building in the top-right of Southside, just left of Peacock Bay; the Banshee is inside. Drive out through the glass window.
+- Suggested category: `vehicle-spawns` (or rare cars). No page yet.
+
 ### 2026-12-05 18:15 · Rare car spawn · "Buckingham Jubilee mansion, north-west Starfish Island"
 - Source: https://www.pcgamer.com/games/grand-theft-auto/gta-6-buckingham-jubilee-location/ (hands-on guide, 1 Dec; no coordinates)
 - Mansion on the north-west side of Starfish Island, inside the gated private neighbourhood. Jubilee in the open driveway; Benefactor Gilded Dubsta always in the garage; Pegassi Infernus spawned on the right side of the house afterwards. Gate guards trigger the advanced tracker on exit.

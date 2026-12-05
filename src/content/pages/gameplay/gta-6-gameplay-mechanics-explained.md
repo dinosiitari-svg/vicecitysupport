@@ -4,7 +4,7 @@ answer: "GTA 6's biggest changes are a reworked wanted system that depends on wi
 description: "Every new GTA 6 gameplay mechanic in one list: wanted system, character switching, driving, carjacking, respawns, money, robberies and more."
 status: verifying
 statusNote: "Collected from Rockstar's interviews and press previews. We're testing each one in-game and will update as we go."
-updated: 2026-12-05
+updated: 2026-12-06
 listType: steps
 listTitle: "New and changed mechanics"
 items:
@@ -240,6 +240,10 @@ items:
     detail: "About three drinks from a bar, liquor store or safehouse fridge blur your vision and make driving sloppy; a Drunk cheat unlocks after the story (player guides)."
   - title: "Buckingham Jubilee"
     detail: "A rare SUV for Randy's Wish List with a reported regular spawn at a mansion on north-west Starfish Island (press guide)."
+  - title: "Benefactor Dubsta"
+    detail: "A common luxury SUV for Randy's Wish List with no fixed spawn, plus three special versions in reported fixed spots (press guide)."
+  - title: "Ocelot Bloodless Jugular"
+    detail: "A white sports car for Randy kept in a Belville home garage; bring the key cloner and watch for the armed owner (press guide)."
 faq:
   - q: "Is GTA 6 more realistic than GTA 5?"
     a: "In several systems, yes: police need witnesses, driving and carjacking were rebuilt, and Jason and Lucia have needs like food and sleep."
@@ -378,6 +382,8 @@ order: 0
 - [How to shoot while driving](/gameplay/how-to-shoot-while-driving-in-gta-6/)
 - [How to get drunk](/gameplay/how-to-get-drunk-in-gta-6/)
 - [Where to find the Buckingham Jubilee](/gameplay/where-to-find-the-buckingham-jubilee-in-gta-6/)
+- [Where to find the Benefactor Dubsta](/gameplay/where-to-find-the-benefactor-dubsta-in-gta-6/)
+- [Where to find the Ocelot Bloodless Jugular](/gameplay/where-to-find-the-ocelot-bloodless-jugular-in-gta-6/)
 
 ## How we'll update this page
 
