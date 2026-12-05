@@ -19,6 +19,11 @@ Set `"status": "confirmed"` only once you've seen it in-game yourself.
 
 ## Pending
 
+### 2026-12-05 18:15 · Rare car spawn · "Buckingham Jubilee mansion, north-west Starfish Island"
+- Source: https://www.pcgamer.com/games/grand-theft-auto/gta-6-buckingham-jubilee-location/ (hands-on guide, 1 Dec; no coordinates)
+- Mansion on the north-west side of Starfish Island, inside the gated private neighbourhood. Jubilee in the open driveway; Benefactor Gilded Dubsta always in the garage; Pegassi Infernus spawned on the right side of the house afterwards. Gate guards trigger the advanced tracker on exit.
+- Suggested category: `vehicle-spawns` (or rare cars). Page: /gameplay/where-to-find-the-buckingham-jubilee-in-gta-6/
+
 ### 2026-12-04 06:15 · Rare car / garage · "Vanessa's lock-up (pink Pfister Growler), La Perle"
 - Source: https://www.gamesradar.com/games/grand-theft-auto/gta-6-growler-pink-porsche/ (guide, updated 3 Dec; no coordinates)
 - Lock-up in La Perle, right next to Auntie's Place. Door code 92665 (from Vanessa's laptop in the Chapter 3 apartment). Holds a baby-pink Pfister Growler; opening it unlocks the lock-up as a garage.

@@ -47,11 +47,12 @@ order: 99
 
 - Whether there's a real hunger system. Only one guide mentions the hunger debuff.
 - How quickly weight gain shows, how to lose it, and whether it changes any stat.
-- What alcohol does. Beer is in every safehouse fridge, but no guide describes being drunk.
+- How long being drunk lasts. See [how to get drunk](/gameplay/how-to-get-drunk-in-gta-6/) for what guides report so far.
 - Food prices, and how many snacks you can carry.
 
 ## Related guides
 
+- [How to get drunk](/gameplay/how-to-get-drunk-in-gta-6/)
 - [How to heal (Zombix, food, first aid, sleep)](/gameplay/how-to-heal-in-gta-6/)
 - [How to increase stats](/gameplay/how-to-increase-stats-in-gta-6/)
 - [How to skip time and sleep](/gameplay/how-to-skip-time-and-sleep-in-gta-6/)

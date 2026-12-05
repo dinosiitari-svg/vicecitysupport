@@ -4,7 +4,7 @@ answer: "Yes, but you have to earn them. GTA 6's cheats only work after you've f
 description: "GTA 6 cheats explained: when they unlock, how to enter them on the phone, how challenges unlock each cheat, and why cheats turn off saving."
 status: verifying
 statusNote: "Based on launch-day guides from players who have finished the story. We haven't tested the cheat menu ourselves yet."
-updated: 2026-11-28
+updated: 2026-12-05
 listType: steps
 listTitle: "How to use cheats in GTA 6"
 items:
@@ -37,6 +37,8 @@ faq:
     a: "A $250,000 cash cheat is reported, but like every cheat it only works after the story and with saving switched off, so the money can't be kept."
   - q: "How do you unlock the weather and time cheats?"
     a: "Guides report the time-of-day cheats are tied to finding collectible watches, while some cheats, such as cycling the weather, have no listed challenge."
+  - q: "How do you unlock the drunk cheat in GTA 6?"
+    a: "Player guides say spending $2,500 on alcohol after the story unlocks it, and two give the code as Up, Left, Right, Up, Up, Left, Right, Up, Left, Right (one earlier list says it wasn't found yet). See [how to get drunk](/gameplay/how-to-get-drunk-in-gta-6/)."
 sources:
   - label: "Tpose Gaming: GTA 6 no rain? (Cycle Weather code, 26 Nov)"
     url: "https://tposegaming.com/gta-6-no-rain/"
@@ -44,6 +46,8 @@ sources:
     url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/"
   - label: "TweakTown: GTA 6 has 61 cheats, but you'll have to beat the story first"
     url: "https://www.tweaktown.com/news/114769/gta-6-has-61-cheats-but-youll-have-to-beat-the-story-before-using-any-of-them/index.html"
+  - label: "GTA Vibes: bars, getting drunk and the drunk cheat (29 Nov)"
+    url: "https://www.gtavibes.com/guides/gta-6-bars-locations-how-to-get-drunk"
 order: 17
 ---
 

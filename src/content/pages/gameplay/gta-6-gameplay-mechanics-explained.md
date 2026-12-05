@@ -236,6 +236,10 @@ items:
     detail: "Buy food around Leonida or grab it free at safehouses, hold R1/RB to eat, and pick heart-icon food for health; hunger and weight gain are reported but unconfirmed."
   - title: "Drive-by shooting"
     detail: "Fire with R1/RB while driving and aim with the right stick, helped by a Drive-By Assist setting; your partner can drive while you shoot (player guides)."
+  - title: "Getting drunk"
+    detail: "About three drinks from a bar, liquor store or safehouse fridge blur your vision and make driving sloppy; a Drunk cheat unlocks after the story (player guides)."
+  - title: "Buckingham Jubilee"
+    detail: "A rare SUV for Randy's Wish List with a reported regular spawn at a mansion on north-west Starfish Island (press guide)."
 faq:
   - q: "Is GTA 6 more realistic than GTA 5?"
     a: "In several systems, yes: police need witnesses, driving and carjacking were rebuilt, and Jason and Lucia have needs like food and sleep."
@@ -372,6 +376,8 @@ order: 0
 - [How to swim and dive underwater](/gameplay/how-to-swim-and-dive-underwater-in-gta-6/)
 - [How to eat and drink](/gameplay/how-to-eat-and-drink-in-gta-6/)
 - [How to shoot while driving](/gameplay/how-to-shoot-while-driving-in-gta-6/)
+- [How to get drunk](/gameplay/how-to-get-drunk-in-gta-6/)
+- [Where to find the Buckingham Jubilee](/gameplay/where-to-find-the-buckingham-jubilee-in-gta-6/)
 
 ## How we'll update this page
 

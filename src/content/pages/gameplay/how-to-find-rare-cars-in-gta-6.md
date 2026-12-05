@@ -4,7 +4,7 @@ answer: "Rare cars come in two kinds. Randy's Wish List opens in Chapter 3 after
 description: "How rare cars work in GTA 6: unlocking Randy's Wish List, spotting standout vehicles, trackers, timed spawns, payouts and how to keep a rare car."
 status: verifying
 statusNote: "Based on launch-week guides (Macetes GTA 6, Leonida Players, GTA Bay) that mostly gather what players and YouTubers report. Counts and payouts differ between them, and we haven't delivered every car ourselves."
-updated: 2026-11-25
+updated: 2026-12-05
 listType: steps
 listTitle: "How to find and deliver rare cars"
 items:
@@ -65,6 +65,7 @@ order: 61
 
 ## Related guides
 
+- [Where to find the Buckingham Jubilee](/gameplay/where-to-find-the-buckingham-jubilee-in-gta-6/)
 - [How to get the key cloner](/gameplay/how-to-get-the-key-cloner-in-gta-6/)
 - [How to remove an advanced tracker](/gameplay/how-to-remove-advanced-trackers-in-gta-6/)
 - [How to steal and keep cars](/gameplay/how-to-steal-and-keep-cars-in-gta-6/)
