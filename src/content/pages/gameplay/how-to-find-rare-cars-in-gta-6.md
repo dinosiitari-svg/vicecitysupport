@@ -4,7 +4,7 @@ answer: "Rare cars come in two kinds. Randy's Wish List opens in Chapter 3 after
 description: "How rare cars work in GTA 6: unlocking Randy's Wish List, spotting standout vehicles, trackers, timed spawns, payouts and how to keep a rare car."
 status: verifying
 statusNote: "Based on launch-week guides (Macetes GTA 6, Leonida Players, GTA Bay) that mostly gather what players and YouTubers report. Counts and payouts differ between them, and we haven't delivered every car ourselves."
-updated: 2026-12-05
+updated: 2026-12-06
 listType: steps
 listTitle: "How to find and deliver rare cars"
 items:
@@ -24,7 +24,7 @@ items:
     detail: "Moses in Port Gellhorn (from Chapter 2) can register rare cars, which swaps the plates. It isn't cheap, and you need a free owned-vehicle slot."
 faq:
   - q: "How many cars are on Randy's Wish List?"
-    a: "Guides don't agree. One lists 10 cars, while others count about 20 or 22. Part of the gap is the Mamba GT, which only joins the list through a separate side mission called Dale Mamba."
+    a: "Guides don't agree. Push Square counts 20 and quotes the Touch Pad tracker as 'Collected 0 of 20'. VGC lists 22, counting two final cars (the Mamba GT and Truffade Thrax) that Randy asks for once the main list is done. Older guides gave 10."
   - q: "How much does Randy pay?"
     a: "Only a few figures have been reported: about $21,250 for the Zorrusso, plus $10,000 if it's undamaged, and about $16,640 plus the same bonus for another supercar. Cheaper cars reportedly get a $5,000 or $7,500 condition bonus."
   - q: "What are standout vehicles?"
@@ -36,7 +36,9 @@ faq:
   - q: "Can I use the key cloner on every rare car?"
     a: "Reportedly not. One guide says the Mamba GT needs its physical key, which you find inside the building where it's kept."
   - q: "Is there a trophy for rare cars?"
-    a: "One guide says the trophy Supply & Demand needs deliveries to Randy. We haven't seen it confirmed elsewhere yet."
+    a: "Push Square says Supply & Demand unlocks after Delivery Day, the final wish-list mission. VGC and others say Capital Offense unlocks when you drive the Bravado Banshee out through a showroom window."
+  - q: "What happens when you finish the list?"
+    a: "Two final cars, a Delivery Day mission and a free Pegassi Tempesta, according to VGC and Push Square. See [what you get for finishing Randy's Wish List](/gameplay/what-do-you-get-for-finishing-randys-wish-list-in-gta-6/)."
 sources:
   - label: "Macetes GTA 6: rare cars on Randy's Wish List (updated 23 Nov)"
     url: "https://macetesgta6.com.br/en/tip/gta-6-rare-car-locations-randy/"
@@ -44,6 +46,10 @@ sources:
     url: "https://leonidaplayers.com/guides/gta-6-standout-vehicles-rare-car-locations-list"
   - label: "GTA Bay: rare cars, times and trackers (updated 24 Nov)"
     url: "https://gtabay.com/en/guides/gta-6-rare-cars-locations"
+  - label: "VGC: all Randy's Wish List car locations (3 Dec, updated 4 Dec)"
+    url: "https://www.videogameschronicle.com/guide/gta-6-randys-wish-list-car-locations/"
+  - label: "Push Square: Randy's Wish List vehicle locations (updated 29 Nov)"
+    url: "https://www.pushsquare.com/guides/gta-6-randys-wish-list-vehicle-locations"
 order: 61
 ---
 
@@ -57,7 +63,7 @@ order: 61
 
 ## What isn't confirmed yet
 
-- The full wish list and its count (10, 20 or 22).
+- The full wish list and its count (20 or 22).
 - Randy's full price list.
 - Which places register which tracker levels.
 - Whether some car names differ between guides because they're different cars or just mislabelled.
@@ -65,6 +71,7 @@ order: 61
 
 ## Related guides
 
+- [What you get for finishing Randy's Wish List](/gameplay/what-do-you-get-for-finishing-randys-wish-list-in-gta-6/)
 - [Where to find the Buckingham Jubilee](/gameplay/where-to-find-the-buckingham-jubilee-in-gta-6/)
 - [Where to find the Benefactor Dubsta](/gameplay/where-to-find-the-benefactor-dubsta-in-gta-6/)
 - [Where to find the Ocelot Bloodless Jugular](/gameplay/where-to-find-the-ocelot-bloodless-jugular-in-gta-6/)

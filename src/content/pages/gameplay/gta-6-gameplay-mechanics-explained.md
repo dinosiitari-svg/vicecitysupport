@@ -246,6 +246,8 @@ items:
     detail: "A white sports car for Randy kept in a Belville home garage; bring the key cloner and watch for the armed owner (press guide)."
   - title: "Bravado Banshee"
     detail: "A blue convertible for Randy on display in a Southside showroom; clone the key and drive out through the glass (press and player guides)."
+  - title: "Finishing Randy's Wish List"
+    detail: "Two final cars, a Delivery Day mission and a free Pegassi Tempesta reportedly wait at the end of the list (press guides, details disputed)."
 faq:
   - q: "Is GTA 6 more realistic than GTA 5?"
     a: "In several systems, yes: police need witnesses, driving and carjacking were rebuilt, and Jason and Lucia have needs like food and sleep."
@@ -387,6 +389,7 @@ order: 0
 - [Where to find the Benefactor Dubsta](/gameplay/where-to-find-the-benefactor-dubsta-in-gta-6/)
 - [Where to find the Bravado Banshee](/gameplay/where-to-find-the-bravado-banshee-in-gta-6/)
 - [Where to find the Ocelot Bloodless Jugular](/gameplay/where-to-find-the-ocelot-bloodless-jugular-in-gta-6/)
+- [What you get for finishing Randy's Wish List](/gameplay/what-do-you-get-for-finishing-randys-wish-list-in-gta-6/)
 
 ## How we'll update this page
 

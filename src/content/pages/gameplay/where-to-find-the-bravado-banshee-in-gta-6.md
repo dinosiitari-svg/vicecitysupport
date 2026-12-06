@@ -22,7 +22,7 @@ faq:
   - q: "What is the Bravado Banshee in GTA 6?"
     a: "A convertible sports car with a long bonnet, a returning Grand Theft Auto name. The showroom one is blue with a white stripe down the middle."
   - q: "Does stealing the Banshee give a trophy?"
-    a: "Beebom and Magic Game World say driving the showroom Banshee through the window unlocks the Capital Offense trophy or achievement, sometimes a few seconds after you drive away. PC Gamer doesn't mention it."
+    a: "Beebom, Magic Game World and VGC say driving the showroom Banshee through the window unlocks the Capital Offense trophy or achievement, sometimes a few seconds after you drive away. PC Gamer doesn't mention it."
   - q: "Do you get a wanted level for stealing it?"
     a: "None of the guides says you get stars straight away. The car has a tracker that can ping your location to the police, so leave quickly."
   - q: "Are there other Banshee spawns?"
@@ -38,6 +38,8 @@ sources:
     url: "https://www.magicgameworld.com/gta-6-bravado-banshee-location-sunrise-premium-autos-and-capital-offense/"
   - label: "Insider Gaming: where to find the Bravado Banshee"
     url: "https://insider-gaming.com/where-to-find-the-bravado-banshee-in-gta-6/"
+  - label: "VGC: all Randy's Wish List car locations (3 Dec, updated 4 Dec)"
+    url: "https://www.videogameschronicle.com/guide/gta-6-randys-wish-list-car-locations/"
 order: 105
 ---
 
@@ -52,6 +54,7 @@ order: 105
 ## Related guides
 
 - [How to find rare cars](/gameplay/how-to-find-rare-cars-in-gta-6/)
+- [What you get for finishing Randy's Wish List](/gameplay/what-do-you-get-for-finishing-randys-wish-list-in-gta-6/)
 - [Where to find the Benefactor Dubsta](/gameplay/where-to-find-the-benefactor-dubsta-in-gta-6/)
 - [Where to find the Ocelot Bloodless Jugular](/gameplay/where-to-find-the-ocelot-bloodless-jugular-in-gta-6/)
 - [How to get Vanessa's pink Growler](/gameplay/how-to-get-vanessas-pink-growler-in-gta-6/)
