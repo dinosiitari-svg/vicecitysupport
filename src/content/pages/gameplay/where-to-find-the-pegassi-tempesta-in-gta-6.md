@@ -57,6 +57,7 @@ order: 107
 - [How to find rare cars](/gameplay/how-to-find-rare-cars-in-gta-6/)
 - [How to get the key cloner](/gameplay/how-to-get-the-key-cloner-in-gta-6/)
 - [What you get for finishing Randy's Wish List](/gameplay/what-do-you-get-for-finishing-randys-wish-list-in-gta-6/)
+- [Where to find the Piccia Furia](/gameplay/where-to-find-the-piccia-furia-in-gta-6/)
 - [Where to find the Bravado Banshee](/gameplay/where-to-find-the-bravado-banshee-in-gta-6/)
 - [Where to find the Benefactor Dubsta](/gameplay/where-to-find-the-benefactor-dubsta-in-gta-6/)
 - [Where to find the Buckingham Jubilee](/gameplay/where-to-find-the-buckingham-jubilee-in-gta-6/)

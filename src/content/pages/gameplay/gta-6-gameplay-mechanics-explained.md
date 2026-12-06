@@ -4,7 +4,7 @@ answer: "GTA 6's biggest changes are a reworked wanted system that depends on wi
 description: "Every new GTA 6 gameplay mechanic in one list: wanted system, character switching, driving, carjacking, respawns, money, robberies and more."
 status: verifying
 statusNote: "Collected from Rockstar's interviews and press previews. We're testing each one in-game and will update as we go."
-updated: 2026-12-06
+updated: 2026-12-07
 listType: steps
 listTitle: "New and changed mechanics"
 items:
@@ -248,6 +248,8 @@ items:
     detail: "A blue convertible for Randy on display in a Southside showroom; clone the key and drive out through the glass (press and player guides)."
   - title: "Pegassi Tempesta"
     detail: "A supercar for Randy reportedly kept at a guarded resort; clone the key and outrun the tracker. Locations disputed (player guides)."
+  - title: "Piccia Furia"
+    detail: "A supercar for Randy reported outside the NINE1NINE club in Downtown, with an easier keys-in-ignition one at the Y Hotel in Chapter 4. Locations disputed (press guides)."
   - title: "Finishing Randy's Wish List"
     detail: "Two final cars, a Delivery Day mission and a free Pegassi Tempesta reportedly wait at the end of the list (press guides, details disputed)."
 faq:
@@ -392,6 +394,7 @@ order: 0
 - [Where to find the Bravado Banshee](/gameplay/where-to-find-the-bravado-banshee-in-gta-6/)
 - [Where to find the Ocelot Bloodless Jugular](/gameplay/where-to-find-the-ocelot-bloodless-jugular-in-gta-6/)
 - [Where to find the Pegassi Tempesta](/gameplay/where-to-find-the-pegassi-tempesta-in-gta-6/)
+- [Where to find the Piccia Furia](/gameplay/where-to-find-the-piccia-furia-in-gta-6/)
 - [What you get for finishing Randy's Wish List](/gameplay/what-do-you-get-for-finishing-randys-wish-list-in-gta-6/)
 
 ## How we'll update this page

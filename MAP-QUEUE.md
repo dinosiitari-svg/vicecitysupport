@@ -26,7 +26,7 @@ Set `"status": "confirmed"` only once you've seen it in-game yourself.
 
 ### 2026-12-06 12:15 · Rare car spawn · "Piccia Furia mansion garage, Peacock Estates"
 - Sources: https://www.videogameschronicle.com/guide/gta-6-randys-wish-list-car-locations/ (3–4 Dec) and https://www.pushsquare.com/guides/gta-6-randys-wish-list-vehicle-locations (29 Nov); no coordinates
-- Both guides put this Randy's Wish List car in the garage of a mansion in Peacock Estates. No single landmark in the markers file to place it from.
+- Both guides put this Randy's Wish List car in the garage of a mansion in Peacock Estates. No single landmark in the markers file to place it from. Disputed: PC Gamer (3 Dec) found it outside NINE1NINE in Downtown instead (now pinned) and an alarm-free Chapter 4 Furia at the Y Hotel. Page: /gameplay/where-to-find-the-piccia-furia-in-gta-6/
 - Suggested category: `vehicle-spawns` (or rare cars). Page: /gameplay/what-do-you-get-for-finishing-randys-wish-list-in-gta-6/
 
 ### 2026-12-06 00:15 · Rare car spawn · "Ocelot Bloodless Jugular garage, north Belville"
