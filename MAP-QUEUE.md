@@ -32,7 +32,8 @@ Set `"status": "confirmed"` only once you've seen it in-game yourself.
 ### 2026-12-06 00:15 · Rare car spawn · "Bravado Banshee showroom, Southside (south Vice-Dale County)"
 - Source: https://insider-gaming.com/where-to-find-the-bravado-banshee-in-gta-6/ (guide with video; no coordinates, no date shown)
 - Large showroom building in the top-right of Southside, just left of Peacock Bay; the Banshee is inside. Drive out through the glass window.
-- Suggested category: `vehicle-spawns` (or rare cars). No page yet.
+- 2026-12-06 06:15 update: PC Gamer (26 Nov) + Magic Game World (30 Nov) name it Sunrise Premium Autos, north tip of Southside, NE of Hamlet, across the road (west) from Ron Gas - Southside, SW of Pay 'n' Spray - Salton. Neither Ron Gas nor the Salton Pay 'n' Spray is in the markers file, so still not placeable. Beebom (unconfirmed) also reports random Banshees outside Sweetbay Inn, East Buckley Drive, Capri (~3 am) and at a cream waterfront mansion in northern Capri.
+- Suggested category: `vehicle-spawns` (or rare cars). Page: /gameplay/where-to-find-the-bravado-banshee-in-gta-6/
 
 ### 2026-12-05 18:15 · Rare car spawn · "Buckingham Jubilee mansion, north-west Starfish Island"
 - Source: https://www.pcgamer.com/games/grand-theft-auto/gta-6-buckingham-jubilee-location/ (hands-on guide, 1 Dec; no coordinates)

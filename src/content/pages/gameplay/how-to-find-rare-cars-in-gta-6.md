@@ -68,6 +68,7 @@ order: 61
 - [Where to find the Buckingham Jubilee](/gameplay/where-to-find-the-buckingham-jubilee-in-gta-6/)
 - [Where to find the Benefactor Dubsta](/gameplay/where-to-find-the-benefactor-dubsta-in-gta-6/)
 - [Where to find the Ocelot Bloodless Jugular](/gameplay/where-to-find-the-ocelot-bloodless-jugular-in-gta-6/)
+- [Where to find the Bravado Banshee](/gameplay/where-to-find-the-bravado-banshee-in-gta-6/)
 - [How to get the key cloner](/gameplay/how-to-get-the-key-cloner-in-gta-6/)
 - [How to remove an advanced tracker](/gameplay/how-to-remove-advanced-trackers-in-gta-6/)
 - [How to steal and keep cars](/gameplay/how-to-steal-and-keep-cars-in-gta-6/)

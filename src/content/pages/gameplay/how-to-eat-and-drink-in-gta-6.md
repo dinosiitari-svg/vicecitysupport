@@ -4,7 +4,7 @@ answer: "Buy food and drinks at fast-food places, food trucks, street stalls, ca
 description: "How eating and drinking works in GTA 6: where to buy food, the controls, what food restores, hunger, weight gain and the Food & Drink map filter."
 status: verifying
 statusNote: "From launch-week guides (Gfinity, GamerTweak) and Kotaku's hands-on. They agree on the basics but some details, like hunger and weight gain, come from a single guide. We haven't tested these ourselves yet."
-updated: 2026-12-05
+updated: 2026-12-06
 listType: steps
 listTitle: "How to eat and drink"
 items:
@@ -19,6 +19,8 @@ items:
   - title: "Pick food for the effect you need"
     detail: "Look for the heart icon if you need health. A pink heart refills lost health, and an orange heart adds a temporary bonus above your normal maximum. Coffee and energy drinks are reported to refill stamina and Focus."
 faq:
+  - q: "Do you queue and pay at the till when buying food?"
+    a: "No. Rockstar's Rob Nelson told The Washington Post (reported by GamesRadar, 4 Dec) that walking up to the cashier to pay was cut as boring realism. Things like coffee stay because they give you something, such as a Focus boost."
   - q: "Do you have to eat in GTA 6?"
     a: "Reportedly, yes, in a light way. One guide says going without food for too long gives Jason or Lucia a hunger debuff that stops health from regenerating. You get an on-screen notice when it happens. No second source has confirmed this yet."
   - q: "Can you get fat in GTA 6?"
@@ -32,6 +34,8 @@ faq:
   - q: "Where is Burger Shot in GTA 6?"
     a: "One guide lists a single Burger Shot, in Ocean Beach. Other chains on the map include Pollo Diablo, Taco Bomb, Marbles, Peewees and Chacey's."
 sources:
+  - label: "GamesRadar: Rockstar's Rob Nelson on where GTA 6 drew the line with realism (4 Dec)"
+    url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-had-to-draw-the-line-with-realism-to-avoid-boring-features-says-rockstar-boss-were-not-going-to-go-up-to-the-cashier-and-pay/"
   - label: "Gfinity: how to eat and drink in GTA 6"
     url: "https://www.gfinityesports.com/article/how-to-eat-and-drink-in-gta-6-complete-diet-guide"
   - label: "GamerTweak: where to eat food in GTA 6"

@@ -244,6 +244,8 @@ items:
     detail: "A common luxury SUV for Randy's Wish List with no fixed spawn, plus three special versions in reported fixed spots (press guide)."
   - title: "Ocelot Bloodless Jugular"
     detail: "A white sports car for Randy kept in a Belville home garage; bring the key cloner and watch for the armed owner (press guide)."
+  - title: "Bravado Banshee"
+    detail: "A blue convertible for Randy on display in a Southside showroom; clone the key and drive out through the glass (press and player guides)."
 faq:
   - q: "Is GTA 6 more realistic than GTA 5?"
     a: "In several systems, yes: police need witnesses, driving and carjacking were rebuilt, and Jason and Lucia have needs like food and sleep."
@@ -383,6 +385,7 @@ order: 0
 - [How to get drunk](/gameplay/how-to-get-drunk-in-gta-6/)
 - [Where to find the Buckingham Jubilee](/gameplay/where-to-find-the-buckingham-jubilee-in-gta-6/)
 - [Where to find the Benefactor Dubsta](/gameplay/where-to-find-the-benefactor-dubsta-in-gta-6/)
+- [Where to find the Bravado Banshee](/gameplay/where-to-find-the-bravado-banshee-in-gta-6/)
 - [Where to find the Ocelot Bloodless Jugular](/gameplay/where-to-find-the-ocelot-bloodless-jugular-in-gta-6/)
 
 ## How we'll update this page
