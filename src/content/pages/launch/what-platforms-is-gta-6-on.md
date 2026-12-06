@@ -5,7 +5,7 @@ answer: "GTA 6 is on PlayStation 5 and Xbox Series X|S, released November 19, 20
 description: "GTA 6 platforms confirmed: PS5 and Xbox Series X|S. Is it on PC, PS4, Xbox One or Switch 2? Here's what Rockstar has actually announced."
 status: verified
 lastVerified: 2026-11-13
-updated: 2026-11-29
+updated: 2026-12-06
 listType: locations
 listTitle: "Platform status at launch"
 items:
@@ -27,7 +27,7 @@ faq:
   - q: "Can you mod GTA 6?"
     a: "Not on PS5 or Xbox. Rockstar's official Cfx Marketplace for mods currently covers GTA 5 and Red Dead Redemption 2 only. More in our Can you mod GTA 6? guide."
   - q: "Can you play GTA 6 on PC with a fan port or emulator?"
-    a: "Not properly. Unofficial projects that run the Xbox version on PC have reported anywhere from three to about 25 frames per second, and they keep disappearing: Take-Two had thousands of related GitHub repositories taken down, one project lead quit after its Discord server was removed, and another port's code vanished within an hour of going up. Avoid downloads that promise a playable PC version; none is official."
+    a: "Not properly. Unofficial projects that run the Xbox version on PC have reported anywhere from three to about 25 frames per second, and they keep disappearing: Take-Two has filed repeated GitHub takedowns (thousands of repositories, plus another notice on 3 December), one project lead quit after its Discord server was removed, and another port's code vanished within an hour of going up. Avoid downloads that promise a playable PC version; none is official."
 sources:
   - label: "Rockstar Newswire: Grand Theft Auto VI is now set to launch November 19, 2026"
     url: "https://www.rockstargames.com/newswire/article/ak3ak31a49a221/grand-theft-auto-vi-is-now-set-to-launch-november-19-2026"
@@ -35,6 +35,10 @@ sources:
     url: "https://www.pcgameshardware.de/GTA-6-Spiel-55239/News/GTA-6-on-PC-The-open-world-now-runs-too-1561102/"
   - label: "GamesRadar+: unofficial GTA 6 PC port scrapped after its Discord is taken down (24 Nov)"
     url: "https://www.gamesradar.com/games/grand-theft-auto/unofficial-gta-6-pc-port-scrapped-as-rockstar-allegedly-takes-down-discord-server-hours-after-devs-managed-to-get-the-game-booting/"
+  - label: "Dexerto: Take-Two targets another unofficial PC port (4 Dec)"
+    url: "https://www.dexerto.com/gta/gta-6-pc-release-gets-a-fresh-update-as-take-two-targets-unofficial-port-3433882/"
+  - label: "Gadget Review via Yahoo: Leonida Legacy port shuts down (3 Dec)"
+    url: "https://www.yahoo.com/news/us/articles/gta-6-pc-port-developer-181736500.html"
   - label: "PC Games Hardware: fan port reporting 25 fps was online for just an hour (26 Nov)"
     url: "https://www.pcgameshardware.de/GTA-6-Spiel-55239/News/GTA-6-PC-port-reports-25-fps-and-suddenly-goes-offline-1561150/"
 order: 3
@@ -53,6 +57,9 @@ Since then the projects have been shutting down one by one:
 - **24 November:** Take-Two filed a takedown against a fork network of about 3,007 repositories. The lead of one project, "Project Leonida", said he was stepping away and claimed Rockstar had the team's Discord server removed. GamesRadar+ reports that as his claim, not a confirmed fact.
 - **26 November:** a port tracker claimed another project was hitting around 20–25 fps on a high-end Nvidia card. The developer's own test logs showed closer to 17–18 fps. The code was public on GitHub for under an hour before it became inaccessible, and it's not known whether it was deleted, made private or blocked.
 
-Rockstar and Take-Two haven't commented on any of this. PC Games Hardware also warns that fake tracker sites and "finished port" downloads may carry malware.
+- **3 December:** Take-Two filed another GitHub takedown notice against a project building a PC version from the console releases. The notice says unauthorised parties got hold of PS5 and Xbox builds from around 20 November, and that people were turning them into a PC build "prior to Take-Two's commercial release". Dexerto reads that wording as a hint that an official PC version is planned, but it isn't an announcement and gives no date.
+- **Early December:** another unofficial port, "Leonida Legacy", shut down. Its organisers said it had nothing to do with Rockstar and posted claims about a damages demand and an arrest, but Gadget Review found no official confirmation of any of it.
+
+Apart from those legal notices, Rockstar and Take-Two haven't commented on any of this. PC Games Hardware also warns that fake tracker sites and "finished port" downloads may carry malware.
 
 We'll update this page immediately if Rockstar announces a PC version or any other platform.

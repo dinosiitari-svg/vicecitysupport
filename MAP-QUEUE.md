@@ -19,6 +19,11 @@ Set `"status": "confirmed"` only once you've seen it in-game yourself.
 
 ## Pending
 
+### 2026-12-06 18:15 · Rare car spawn · "Pegassi Tempesta, Tallaloko Resort (Randy's job car)"
+- Sources: https://vulkk.com/2026/12/04/gta-6-randys-wish-list-pegassi-tempesta-guide/ (4 Dec) and https://allthings.how/gta-6-pegassi-tempesta-location/ (updated 26 Nov); no coordinates
+- Resort mostly ringed by hills; car up a slope past the road / in the driveway beside cabin number two. Enter where the fence meets the water (SE corner), exit NE under a toll-style gate. Disputed: AltChar puts a guaranteed Tempesta on Ocean Beach Drive in front of the seafront buildings; Insider Gaming a towed one on NE 3rd St near a building with a helipad. AllThingsHow one-offs: Mojito (hotel, Tequesta Retreat), Gold Rush (restaurant, Ocean Beach), Valiant (VCPD recruitment drive, Vice Beach).
+- Suggested category: `vehicle-spawns` (or rare cars). Page: /gameplay/where-to-find-the-pegassi-tempesta-in-gta-6/
+
 ### 2026-12-06 12:15 · Rare car spawn · "Piccia Furia mansion garage, Peacock Estates"
 - Sources: https://www.videogameschronicle.com/guide/gta-6-randys-wish-list-car-locations/ (3–4 Dec) and https://www.pushsquare.com/guides/gta-6-randys-wish-list-vehicle-locations (29 Nov); no coordinates
 - Both guides put this Randy's Wish List car in the garage of a mansion in Peacock Estates. No single landmark in the markers file to place it from.

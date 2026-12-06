@@ -246,6 +246,8 @@ items:
     detail: "A white sports car for Randy kept in a Belville home garage; bring the key cloner and watch for the armed owner (press guide)."
   - title: "Bravado Banshee"
     detail: "A blue convertible for Randy on display in a Southside showroom; clone the key and drive out through the glass (press and player guides)."
+  - title: "Pegassi Tempesta"
+    detail: "A supercar for Randy reportedly kept at a guarded resort; clone the key and outrun the tracker. Locations disputed (player guides)."
   - title: "Finishing Randy's Wish List"
     detail: "Two final cars, a Delivery Day mission and a free Pegassi Tempesta reportedly wait at the end of the list (press guides, details disputed)."
 faq:
@@ -389,6 +391,7 @@ order: 0
 - [Where to find the Benefactor Dubsta](/gameplay/where-to-find-the-benefactor-dubsta-in-gta-6/)
 - [Where to find the Bravado Banshee](/gameplay/where-to-find-the-bravado-banshee-in-gta-6/)
 - [Where to find the Ocelot Bloodless Jugular](/gameplay/where-to-find-the-ocelot-bloodless-jugular-in-gta-6/)
+- [Where to find the Pegassi Tempesta](/gameplay/where-to-find-the-pegassi-tempesta-in-gta-6/)
 - [What you get for finishing Randy's Wish List](/gameplay/what-do-you-get-for-finishing-randys-wish-list-in-gta-6/)
 
 ## How we'll update this page

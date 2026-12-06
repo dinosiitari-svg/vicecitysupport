@@ -53,4 +53,5 @@ order: 106
 - [Where to find the Buckingham Jubilee](/gameplay/where-to-find-the-buckingham-jubilee-in-gta-6/)
 - [Where to find the Benefactor Dubsta](/gameplay/where-to-find-the-benefactor-dubsta-in-gta-6/)
 - [Where to find the Ocelot Bloodless Jugular](/gameplay/where-to-find-the-ocelot-bloodless-jugular-in-gta-6/)
+- [Where to find the Pegassi Tempesta](/gameplay/where-to-find-the-pegassi-tempesta-in-gta-6/)
 - [How to remove advanced trackers](/gameplay/how-to-remove-advanced-trackers-in-gta-6/)
