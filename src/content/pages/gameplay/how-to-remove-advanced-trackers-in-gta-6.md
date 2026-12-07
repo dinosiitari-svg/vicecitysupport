@@ -4,7 +4,7 @@ answer: "You can't remove an advanced tracker until you've finished Randy's rare
 description: "How to remove advanced (red) trackers from cars in GTA 6: unlocking it through Randy's Wish List, the Pay 'n' Spray steps, cost and how to drive a tracked car."
 status: verifying
 statusNote: "From launch-week guides (Beebom 23 Nov, TheGamer, TechWiser and Forbes 19–25 Nov, Destructoid). They agree on the steps but not on how many Wish List cars you need or exactly what triggers Randy's call. We haven't unlocked it ourselves yet."
-updated: 2026-11-28
+updated: 2026-12-08
 listType: steps
 listTitle: "How to remove an advanced tracker"
 items:
@@ -35,6 +35,8 @@ faq:
     a: "Only for a while. You can lose the police if you keep moving, but the car keeps reporting you whenever you slow down, and if you're busted you lose it."
   - q: "I delivered the Mamba GT but Randy hasn't called. What now?"
     a: "Keep playing and let time pass. Guides say the call comes anything from a few in-game hours to a day later, and Destructoid ties it to finishing the Chapter 4 mission Shoot a Promo."
+  - q: "Can your partner deliver a tracked car to Randy without the police showing up?"
+    a: "Players say yes, and it's the most talked-about trick of the past week. Clone the key, get in with your partner, then use the D-pad-right partner menu to tell them to wait in the car. Leave in another car (or a RydeMe) and order your partner to follow, and they drive the tracked car to Randy for you. Insider Gaming says the tracker didn't fire even when the car moved slowly, and suspects a bug. AltChar describes the same idea but says the tracker can still go off when the car slows, so you'd have to lose the police before delivering. It's player-found, not something Rockstar has explained, and a patch could remove it."
   - q: "Does it matter if I play as Jason or Lucia?"
     a: "No guide reports a difference. TheGamer says Lucia is the one who meets Randy in Chapter 3."
 sources:
@@ -48,6 +50,10 @@ sources:
     url: "https://www.destructoid.com/how-to-remove-advanced-trackers-from-cars-in-gta-6/"
   - label: "Forbes: where to get the car key cloner in GTA 6 (19 Nov)"
     url: "https://www.forbes.com/sites/paultassi/2026/11/19/where-to-get-the-car-key-cloner-in-gta-6/"
+  - label: "Insider Gaming: easy method for Randy's supercars with advanced trackers"
+    url: "https://insider-gaming.com/easy-method-randy-supercars-advanced-trackers/"
+  - label: "AltChar: how to beat advanced trackers and cash in on supercars (3 Dec)"
+    url: "https://www.altchar.com/guides/grand-theft-auto-6-how-to-beat-advanced-trackers-and-cash-in-on-supercars-aZ7Lg5P8h4l7"
 order: 77
 ---
 
@@ -57,6 +63,7 @@ order: 77
 - What exactly triggers Randy's call: the Mamba GT delivery, the Chapter 4 mission Shoot a Promo, or both.
 - How much the registration fee is for an advanced-tracker car.
 - Whether any other garage or contact can remove advanced trackers.
+- Whether the partner-drives-the-car trick always keeps the tracker quiet: Insider Gaming says it does, AltChar says the tracker can still fire if the car slows down.
 
 ## Related guides
 

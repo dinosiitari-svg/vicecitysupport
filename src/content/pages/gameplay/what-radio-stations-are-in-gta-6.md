@@ -4,7 +4,7 @@ answer: "GTA 6 has the biggest radio line-up in the series: launch guides count 
 description: "Every GTA 6 radio station with its genre and hosts, how many songs there are, how to change station, listen on foot and unlock the hidden playlists."
 status: verifying
 statusNote: "Based on launch-week guides (VGC, KeenGamer). The two guides list slightly different stations and genre labels, and the song total comes from one guide. We haven't counted the dial ourselves yet."
-updated: 2026-12-03
+updated: 2026-12-08
 listType: locations
 listTitle: "Every radio station in GTA 6"
 items:
@@ -39,7 +39,7 @@ items:
   - title: "Stockyard FM"
     detail: "Indie dance and party electronica, hosted by The Dare and PinkPantheress."
   - title: "CircoLoco Records Radio"
-    detail: "House and techno, hosted by Seth Troxler and Antonio Carbonaro."
+    detail: "House and techno, hosted by Seth Troxler and Antonio Carbonaro. An album of the station's music, Vice City Dreamin', is due in March 2027."
   - title: "Worldwide FM"
     detail: "Club music, house and jazz from around the world, hosted by Gilles Peterson."
   - title: "Kaleidoscope FM"
