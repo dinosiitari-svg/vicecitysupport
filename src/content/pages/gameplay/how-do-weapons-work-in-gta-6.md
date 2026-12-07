@@ -4,7 +4,7 @@ answer: "GTA 6 drops the bottomless arsenal of earlier games. You carry a small 
 description: "GTA 6 weapon loadout explained: how many guns you can carry, trunk storage, the weapon wheel, attachments and what Rockstar hasn't confirmed yet."
 status: verifying
 statusNote: "Now updated from launch-day guides. The exact slot count still varies between sources; we're checking it in-game."
-updated: 2026-11-20
+updated: 2026-12-07
 listType: steps
 listTitle: "How the weapon system works"
 items:
@@ -65,6 +65,7 @@ Rockstar moved GTA 6 closer to Red Dead Redemption 2, where your horse carried t
 
 ## Related guides
 
+- [How to switch weapons (controls)](/gameplay/how-to-switch-weapons-in-gta-6/)
 - [Where to buy guns in GTA 6](/gameplay/where-to-buy-guns-in-gta-6/)
 - [How the GTA 6 wanted system works](/gameplay/how-does-the-wanted-system-work-in-gta-6/)
 - [How safehouses work](/gameplay/how-do-safehouses-work-in-gta-6/)

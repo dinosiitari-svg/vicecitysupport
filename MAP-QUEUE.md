@@ -19,6 +19,16 @@ Set `"status": "confirmed"` only once you've seen it in-game yourself.
 
 ## Pending
 
+### 2026-12-07 06:15 · Rare car spawn · "Truffade Thrax: Andrew Node's garage (Starfish Island), Boone Speedway, Dalton Island Club"
+- Sources: https://www.pcgamer.com/games/grand-theft-auto/gta-6-truffade-thrax-andrew-node-no-flusher/ (26 Nov) and https://www.keengamer.com/articles/guides/gta-6-truffade-thrax-location-and-andrew-node-quest/ (25 Nov); no coordinates
+- Andrew Node's supercharged Thrax: white garage at his mansion on the southern side of Starfish Island (backwards-L house, reached by boat; garage on the right after going round the left of the house per PC Gamer). Guaranteed after the No Flusher graffiti hunt. Standard Thrax: random spawn on a transporter outside Boone Speedway, south-west Hamlet (KeenGamer). Randy's Thrax: behind the Dalton Island Club, ferry from Waxman Island (KeenGamer). None of these landmarks are in the markers file.
+- Suggested category: `vehicle-spawns` (or rare cars). Page: /gameplay/where-to-find-the-truffade-thrax-in-gta-6/
+
+### 2026-12-07 06:15 · Rare car spawn · "Declasse Mamba GT mansion, south Leaf Links (¡Dale Mamba!)"
+- Sources: https://powerpyx.com/gta-6-dale-mamba-steal-the-declasse-mamba-gt-walkthrough (25 Nov, upd. 3 Dec), https://insider-gaming.com/where-to-find-the-mamba-gt-in-gta-6/ , https://patchcrazy.co.uk/how-to-steal-the-declasse-mamba-gt-gta-6/ ; no coordinates
+- Guarded mansion at the south end of Leaf Links near the golf course; car in the driveway at the front, key behind the living-room sofa. Possibly the same mansion as the Red Queen Dubsta entry below (south Leaf Links) — unconfirmed.
+- Suggested category: `vehicle-spawns` (or rare cars). Page: /gameplay/where-to-find-the-declasse-mamba-gt-in-gta-6/
+
 ### 2026-12-06 18:15 · Rare car spawn · "Pegassi Tempesta, Tallaloko Resort (Randy's job car)"
 - Sources: https://vulkk.com/2026/12/04/gta-6-randys-wish-list-pegassi-tempesta-guide/ (4 Dec) and https://allthings.how/gta-6-pegassi-tempesta-location/ (updated 26 Nov); no coordinates
 - Resort mostly ringed by hills; car up a slope past the road / in the driveway beside cabin number two. Enter where the fence meets the water (SE corner), exit NE under a toll-style gate. Disputed: AltChar puts a guaranteed Tempesta on Ocean Beach Drive in front of the seafront buildings; Insider Gaming a towed one on NE 3rd St near a building with a helipad. AllThingsHow one-offs: Mojito (hotel, Tequesta Retreat), Gold Rush (restaurant, Ocean Beach), Valiant (VCPD recruitment drive, Vice Beach).

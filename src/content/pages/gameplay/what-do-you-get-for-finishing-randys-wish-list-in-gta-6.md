@@ -4,7 +4,7 @@ answer: "Once you've delivered the regular wish-list cars, Randy reportedly call
 description: "Randy's Wish List end rewards in GTA 6: the final two cars, the Delivery Day mission, the free Pegassi Tempesta, the trophy and what guides disagree on."
 status: verifying
 statusNote: "Based on two press guides (VGC, 3–4 Dec, and Push Square, updated 29 Nov) that don't fully agree. We haven't finished the list ourselves yet."
-updated: 2026-12-06
+updated: 2026-12-07
 listType: steps
 listTitle: "How to finish Randy's Wish List"
 items:
@@ -54,4 +54,6 @@ order: 106
 - [Where to find the Benefactor Dubsta](/gameplay/where-to-find-the-benefactor-dubsta-in-gta-6/)
 - [Where to find the Ocelot Bloodless Jugular](/gameplay/where-to-find-the-ocelot-bloodless-jugular-in-gta-6/)
 - [Where to find the Pegassi Tempesta](/gameplay/where-to-find-the-pegassi-tempesta-in-gta-6/)
+- [Where to find the Declasse Mamba GT](/gameplay/where-to-find-the-declasse-mamba-gt-in-gta-6/)
+- [Where to find the Truffade Thrax](/gameplay/where-to-find-the-truffade-thrax-in-gta-6/)
 - [How to remove advanced trackers](/gameplay/how-to-remove-advanced-trackers-in-gta-6/)
