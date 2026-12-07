@@ -19,6 +19,11 @@ Set `"status": "confirmed"` only once you've seen it in-game yourself.
 
 ## Pending
 
+### 2026-12-07 18:15 · Rare car spawn · "Pegassi Vitello: Waning Sands villa garage / Ocean Beach Drive car meet"
+- Sources: https://vulkk.com/2026/12/04/gta-6-randys-wish-list-pegassi-vitello-guide/ (4 Dec), https://www.altchar.com/guides/grand-theft-auto-6-how-to-find-the-pegassi-vitello-a2pnb9V8BCpz (3 Dec); no coordinates
+- Randy's Vitello (Vulkk): garage on the right side of a gated villa in Waning Sands, dog inside. Street spawn (AltChar): Ocean Beach Drive in front of the seafront buildings, or the NPC car meet at the end of Ocean Beach Drive; also NINE1NINE / Jack of Hearts areas. No villa or car-meet landmark in map-markers.json to derive from.
+- Suggested category: `vehicle-spawns` (or rare cars). Page: /gameplay/where-to-find-the-pegassi-vitello-in-gta-6/
+
 ### 2026-12-07 12:15 · Rare car spawn · "Pegassi Infernus: Crosstown police impound car park"
 - Sources: https://www.pcgamer.com/games/grand-theft-auto/gta-6-pegassi-infernus-location/ (25 Nov), https://vulkk.com/2026/12/04/gta-6-randys-wish-list-pegassi-infernus-guide/ (4 Dec), https://insider-gaming.com/where-to-find-the-pegassi-infernus-gta-6/ ; no coordinates
 - Police impound multi-storey car park in south-west Crosstown, just west of the Crosstown police station (NW 9th St per Insider Gaming; "not far from the hospital" per Vulkk). Purple Infernus on level 7 (PC Gamer) or 9 (Insider). Entry by yellow lift on the south side (PC Gamer) or keypad door in the south corner (Vulkk). No Crosstown police station marker exists in map-markers.json to derive from.

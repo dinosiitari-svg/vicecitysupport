@@ -54,6 +54,7 @@ The impound isn't on our map yet. It's in our map queue until someone places it 
 
 ## Related guides
 
+- [Where to find the Pegassi Vitello](/gameplay/where-to-find-the-pegassi-vitello-in-gta-6/)
 - [How to find rare cars](/gameplay/how-to-find-rare-cars-in-gta-6/)
 - [How to get the key cloner](/gameplay/how-to-get-the-key-cloner-in-gta-6/)
 - [What you get for finishing Randy's Wish List](/gameplay/what-do-you-get-for-finishing-randys-wish-list-in-gta-6/)
