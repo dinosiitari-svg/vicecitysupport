@@ -52,6 +52,7 @@ Our map has an unverified pin at NINE1NINE. The Peacock Estates garage is descri
 - [How to get the key cloner](/gameplay/how-to-get-the-key-cloner-in-gta-6/)
 - [What you get for finishing Randy's Wish List](/gameplay/what-do-you-get-for-finishing-randys-wish-list-in-gta-6/)
 - [Where to find the Pegassi Tempesta](/gameplay/where-to-find-the-pegassi-tempesta-in-gta-6/)
+- [Where to find the Pegassi Infernus](/gameplay/where-to-find-the-pegassi-infernus-in-gta-6/)
 - [Where to find the Bravado Banshee](/gameplay/where-to-find-the-bravado-banshee-in-gta-6/)
 - [Where to find the Benefactor Dubsta](/gameplay/where-to-find-the-benefactor-dubsta-in-gta-6/)
 - [All GTA 6 gameplay mechanics](/gameplay/gta-6-gameplay-mechanics-explained/)

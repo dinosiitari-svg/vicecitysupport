@@ -54,6 +54,7 @@ order: 106
 - [Where to find the Benefactor Dubsta](/gameplay/where-to-find-the-benefactor-dubsta-in-gta-6/)
 - [Where to find the Ocelot Bloodless Jugular](/gameplay/where-to-find-the-ocelot-bloodless-jugular-in-gta-6/)
 - [Where to find the Pegassi Tempesta](/gameplay/where-to-find-the-pegassi-tempesta-in-gta-6/)
+- [Where to find the Pegassi Infernus](/gameplay/where-to-find-the-pegassi-infernus-in-gta-6/)
 - [Where to find the Declasse Mamba GT](/gameplay/where-to-find-the-declasse-mamba-gt-in-gta-6/)
 - [Where to find the Truffade Thrax](/gameplay/where-to-find-the-truffade-thrax-in-gta-6/)
 - [How to remove advanced trackers](/gameplay/how-to-remove-advanced-trackers-in-gta-6/)

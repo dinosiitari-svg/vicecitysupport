@@ -256,6 +256,8 @@ items:
     detail: "A Chapter 4 Randy job at a guarded Leaf Links mansion; the key can't be cloned, so you take it from inside the house (player guides)."
   - title: "Truffade Thrax"
     detail: "Randy's Thrax waits on Dalton Island, and a supercharged one sits in Andrew Node's Starfish Island garage at the end of the No Flusher graffiti hunt (press and player guides)."
+  - title: "Pegassi Infernus"
+    detail: "Randy's purple supercar sits in the Crosstown police impound car park; sneak in, clone the key and outrun the tracker. Floor and entrance disputed (press and player guides)."
   - title: "Switching weapons"
     detail: "Hold L1/LB for the weapon wheel, R1/RB to change tabs; the rest of your guns wait in the trunk or an Ammu-Nation locker (player guides)."
 faq:
@@ -405,6 +407,7 @@ order: 0
 - [Where to find the Declasse Mamba GT](/gameplay/where-to-find-the-declasse-mamba-gt-in-gta-6/)
 - [Where to find the Truffade Thrax](/gameplay/where-to-find-the-truffade-thrax-in-gta-6/)
 - [How to switch weapons](/gameplay/how-to-switch-weapons-in-gta-6/)
+- [Where to find the Pegassi Infernus](/gameplay/where-to-find-the-pegassi-infernus-in-gta-6/)
 
 ## How we'll update this page
 

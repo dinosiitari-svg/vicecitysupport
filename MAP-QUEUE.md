@@ -19,6 +19,11 @@ Set `"status": "confirmed"` only once you've seen it in-game yourself.
 
 ## Pending
 
+### 2026-12-07 12:15 · Rare car spawn · "Pegassi Infernus: Crosstown police impound car park"
+- Sources: https://www.pcgamer.com/games/grand-theft-auto/gta-6-pegassi-infernus-location/ (25 Nov), https://vulkk.com/2026/12/04/gta-6-randys-wish-list-pegassi-infernus-guide/ (4 Dec), https://insider-gaming.com/where-to-find-the-pegassi-infernus-gta-6/ ; no coordinates
+- Police impound multi-storey car park in south-west Crosstown, just west of the Crosstown police station (NW 9th St per Insider Gaming; "not far from the hospital" per Vulkk). Purple Infernus on level 7 (PC Gamer) or 9 (Insider). Entry by yellow lift on the south side (PC Gamer) or keypad door in the south corner (Vulkk). No Crosstown police station marker exists in map-markers.json to derive from.
+- Suggested category: `vehicle-spawns` (or rare cars). Page: /gameplay/where-to-find-the-pegassi-infernus-in-gta-6/
+
 ### 2026-12-07 06:15 · Rare car spawn · "Truffade Thrax: Andrew Node's garage (Starfish Island), Boone Speedway, Dalton Island Club"
 - Sources: https://www.pcgamer.com/games/grand-theft-auto/gta-6-truffade-thrax-andrew-node-no-flusher/ (26 Nov) and https://www.keengamer.com/articles/guides/gta-6-truffade-thrax-location-and-andrew-node-quest/ (25 Nov); no coordinates
 - Andrew Node's supercharged Thrax: white garage at his mansion on the southern side of Starfish Island (backwards-L house, reached by boat; garage on the right after going round the left of the house per PC Gamer). Guaranteed after the No Flusher graffiti hunt. Standard Thrax: random spawn on a transporter outside Boone Speedway, south-west Hamlet (KeenGamer). Randy's Thrax: behind the Dalton Island Club, ferry from Waxman Island (KeenGamer). None of these landmarks are in the markers file.
