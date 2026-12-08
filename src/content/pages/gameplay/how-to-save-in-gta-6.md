@@ -4,7 +4,7 @@ answer: "Open the pause menu, go to the Game tab and pick Save Game, then choose
 description: "How to save in GTA 6: manual save slots, how autosave works, when saving is blocked, cheats, cloud saves and why you should keep a save per chapter."
 status: verifying
 statusNote: "Based on launch-day guides from players' first hours. We're double-checking the mission and prologue limits in-game."
-updated: 2026-11-19
+updated: 2026-12-08
 listType: steps
 listTitle: "How to save your game"
 items:
@@ -21,6 +21,8 @@ items:
 faq:
   - q: "Does GTA 6 have autosave?"
     a: "Yes. It autosaves after missions and after events like getting wasted or busted. Autosaves go into one dedicated slot, separate from your 15 manual ones, and each new autosave replaces the last."
+  - q: "Why isn't GTA 6 autosaving?"
+    a: "Autosaves not working as expected was a known bug. The November 23 patch fixed broken autosaves, and update 1.003.001 on December 8 improved autosave reliability again, so install the latest update first. Rockstar hasn't said whether saves already lost can be recovered, so keep making manual saves as well."
   - q: "Why can't I save in GTA 6?"
     a: "Guides point to three reasons: you're still in the prologue (manual saving opens once it ends), you're in an active mission, or you've used a cheat. Sources disagree on the mission limit, so if the option is greyed out, finish or leave the mission first."
   - q: "Do you need a safehouse or bed to save?"
@@ -36,6 +38,8 @@ sources:
     url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-save-game/"
   - label: "GamesRadar+: how to save in GTA 6"
     url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-how-to-save/"
+  - label: "Player.One: GTA 6 December 8 update improves autosave reliability (Dec 8, 2026)"
+    url: "https://player.one/gta-6-december-8-update-fixes-three-broken-story-missions-improves-autosave-reliability-164729"
   - label: "KeenGamer: manual saves, autosave and safehouses"
     url: "https://www.keengamer.com/articles/guides/how-to-save-in-gta-6-manual-saves-autosave-and-safehouses/"
 order: 16
