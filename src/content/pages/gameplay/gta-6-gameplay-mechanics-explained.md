@@ -4,7 +4,7 @@ answer: "GTA 6's biggest changes are a reworked wanted system that depends on wi
 description: "Every new GTA 6 gameplay mechanic in one list: wanted system, character switching, driving, carjacking, respawns, money, robberies and more."
 status: verifying
 statusNote: "Collected from Rockstar's interviews and press previews. We're testing each one in-game and will update as we go."
-updated: 2026-12-08
+updated: 2026-12-09
 listType: steps
 listTitle: "New and changed mechanics"
 items:
@@ -264,6 +264,10 @@ items:
     detail: "Hold L1/LB for the weapon wheel, R1/RB to change tabs; the rest of your guns wait in the trunk or an Ammu-Nation locker (player guides)."
   - title: "Waypoints and GPS"
     detail: "Open the map (touchpad / Menu), pick Set Destination and follow the pink minimap line; hold D-pad Down then R3 for a quick nearby route (player guides)."
+  - title: "Enterable buildings"
+    detail: "A player count puts it at 1,563 of 5,588 buildings (about 28%), many only garages or rooftops; Rockstar reportedly says over 1,000 (player count, press)."
+  - title: "Scoop containers and the Cut-Off Tool"
+    detail: "Meet the Heders (Chapter 3) gives you the Cut-Off Tool for yellow Scoop containers; players also raid containers on cargo ships (press and player reports)."
 faq:
   - q: "Is GTA 6 more realistic than GTA 5?"
     a: "In several systems, yes: police need witnesses, driving and carjacking were rebuilt, and Jason and Lucia have needs like food and sleep."
@@ -414,6 +418,8 @@ order: 0
 - [Where to find the Pegassi Infernus](/gameplay/where-to-find-the-pegassi-infernus-in-gta-6/)
 - [Where to find the Pegassi Vitello](/gameplay/where-to-find-the-pegassi-vitello-in-gta-6/)
 - [How to set a waypoint](/gameplay/how-to-set-a-waypoint-in-gta-6/)
+- [How many buildings can you enter](/gameplay/how-many-buildings-can-you-enter-in-gta-6/)
+- [How to open Scoop containers](/gameplay/how-to-open-scoop-containers-in-gta-6/)
 
 ## How we'll update this page
 
