@@ -4,7 +4,7 @@ answer: "GTA 6's biggest changes are a reworked wanted system that depends on wi
 description: "Every new GTA 6 gameplay mechanic in one list: wanted system, character switching, driving, carjacking, respawns, money, robberies and more."
 status: verifying
 statusNote: "Collected from Rockstar's interviews and press previews. We're testing each one in-game and will update as we go."
-updated: 2026-12-07
+updated: 2026-12-08
 listType: steps
 listTitle: "New and changed mechanics"
 items:
@@ -262,6 +262,8 @@ items:
     detail: "Randy texts its location with the Infernus; one guide puts it in a Waning Sands villa garage, another at Ocean Beach car meets. Any Vitello counts (player guides)."
   - title: "Switching weapons"
     detail: "Hold L1/LB for the weapon wheel, R1/RB to change tabs; the rest of your guns wait in the trunk or an Ammu-Nation locker (player guides)."
+  - title: "Waypoints and GPS"
+    detail: "Open the map (touchpad / Menu), pick Set Destination and follow the pink minimap line; hold D-pad Down then R3 for a quick nearby route (player guides)."
 faq:
   - q: "Is GTA 6 more realistic than GTA 5?"
     a: "In several systems, yes: police need witnesses, driving and carjacking were rebuilt, and Jason and Lucia have needs like food and sleep."
@@ -411,6 +413,7 @@ order: 0
 - [How to switch weapons](/gameplay/how-to-switch-weapons-in-gta-6/)
 - [Where to find the Pegassi Infernus](/gameplay/where-to-find-the-pegassi-infernus-in-gta-6/)
 - [Where to find the Pegassi Vitello](/gameplay/where-to-find-the-pegassi-vitello-in-gta-6/)
+- [How to set a waypoint](/gameplay/how-to-set-a-waypoint-in-gta-6/)
 
 ## How we'll update this page
 

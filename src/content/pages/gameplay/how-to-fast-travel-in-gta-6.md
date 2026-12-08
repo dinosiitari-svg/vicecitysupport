@@ -54,4 +54,5 @@ order: 53
 - [How to open a bank account](/gameplay/how-to-open-a-bank-account-in-gta-6/)
 - [What apps are on the GTA 6 phone?](/gameplay/what-apps-are-on-the-gta-6-phone/)
 - [How to unlock the full map](/gameplay/how-to-unlock-the-full-map-in-gta-6/)
+- [How to set a waypoint](/gameplay/how-to-set-a-waypoint-in-gta-6/)
 - [How safehouses work](/gameplay/how-do-safehouses-work-in-gta-6/)
