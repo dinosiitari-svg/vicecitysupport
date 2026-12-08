@@ -1,11 +1,11 @@
 ---
 question: "How do you solve the Leonidan Supremacy mystery in GTA 6?"
 seoTitle: "GTA 6 Leonidan Supremacy Mystery: Evergreen Cabin Code 7304 and the Hidden Room"
-answer: "The four-horse statue in Manifest Canyon is the start of a puzzle, not just a decoration. Players report that symbols on the horses match symbols at three other landmarks, an email on a shop computer turns those symbols into numbers, and together they give the code 7304. Enter it on the locked room in Evergreen Cabin, on the west side of Lake Tallaloko, after Chapter 2. Inside is a ritual room with a projector and a summoning circle, a unique melee weapon called the Tallaloko Knife and a lockbox of jewellery reported to be worth more than $60,000."
+answer: "The four-horse statue in Manifest Canyon is the start of a puzzle, not just a decoration. Players report that symbols on the horses match symbols at three other landmarks, an email on a shop computer turns those symbols into numbers, and together they give the code 7304. Enter it on the locked room in Evergreen Cabin, on the west side of Lake Tallaloko, after Chapter 2. The keypad is by the upstairs door, and three press guides now agree the code is the same in every playthrough. Inside is a ritual room with a projector and a summoning circle, a unique melee weapon called the Tallaloko Knife and a lockbox of jewellery valued at somewhere between $60,000 and $67,200 depending on the guide."
 description: "How to solve GTA 6's Leonidan Supremacy statue mystery: the four symbol locations, the two emails to photograph, the 7304 code and the Evergreen Cabin reward."
 status: verifying
-statusNote: "Solved by players on Reddit (u/akspree in r/GTA6) and reported by RockstarINTEL on 30 November 2026. One press write-up so far, and we haven't tried it in-game yet."
-updated: 2026-12-02
+statusNote: "Solved by players on Reddit (u/akspree in r/GTA6) and written up by RockstarINTEL, VGC (30 November), PC Games and Beebom (3 December). The guides agree on the code but differ on a few steps, and we haven't tried it in-game yet."
+updated: 2026-12-08
 listType: steps
 listTitle: "How to open the Evergreen Cabin room"
 items:
@@ -22,18 +22,20 @@ items:
   - title: "Read Marcus Fielding's email at Poppers Convenience (Watson Bay)"
     detail: "The computer in the shop's back office has an email with a table that turns each symbol into a number."
   - title: "Photograph both emails with your phone after Chapter 2"
-    detail: "Reading them isn't enough, according to the report. Take a phone photo of Marcus Fielding's email at Poppers Convenience and of Zanda Burg's email, which is inside an underwater BURG research facility."
+    detail: "Reading them isn't enough. Take a phone photo of Marcus Fielding's email at Poppers Convenience and of Zanda Burg's email inside the underwater BURG research facility, west of Mile Zero Air Station under a yellow buoy. You need scuba gear for the BURG dive, which comes from Kenton's boat in Key Lento. VGC and PC Games say both photos are needed; Beebom only mentions the Poppers email."
   - title: "Enter 7304 at Evergreen Cabin"
-    detail: "The cabin is on the western side of Lake Tallaloko. Use the code on the locked room inside to open it."
+    detail: "The cabin is on the western side of Lake Tallaloko in East Lummox County, inside a guarded, gated lakeside community near the Tallaloko Amphitheater. Guards call the police if they spot you, so go at night (VGC) or swim round the end of the perimeter wall instead of using the main gate (Beebom). The keypad is next to the upstairs door."
   - title: "Take the rewards"
-    detail: "Inside: a projector showing strange images, candles, a summoning circle, the Tallaloko Knife (a unique melee weapon) and a lockbox of jewellery reported at over $60,000. Sell the jewellery to a fence."
+    detail: "Inside: a projector showing strange images, candles, a summoning circle, the Tallaloko Knife (a unique melee weapon, lying in the middle of the candle circle) and a lockbox of jewellery. Beebom values the jewellery at $67,200, PC Games at over $60,000. Sell it to a fence. Beebom also reports a Vice City Club Football collectible card on the shelf next to the TV downstairs."
 faq:
   - q: "What is the code for Evergreen Cabin in GTA 6?"
     a: "Players report 7304. Blanco Memorial gives 7, Big Entrance 3, the Tallaloko Amphitheater bell 0 and the Manifest Canyon monument 4."
   - q: "Can I just type in 7304 without doing the puzzle?"
-    a: "Nobody has said. The report says the code only works after Chapter 2 once you've photographed both emails, so do those steps first if the door won't open."
+    a: "Yes, you can skip the monuments. VGC says visiting the four monuments is optional once you know the code, and PC Games says the code doesn't change between playthroughs. The keypad still only works after Chapter 2 and after you've photographed the email(s), so do that first if the door won't open."
   - q: "What do you get for solving it?"
-    a: "The Tallaloko Knife, a unique melee weapon, and a lockbox of jewellery reported to be worth more than $60,000. No trophy has been reported."
+    a: "The Tallaloko Knife, a unique melee weapon, and a lockbox of jewellery worth $60,000 to $67,200 depending on the guide. Beebom also found a collectible card downstairs, which is why some headlines say about $70,000 in total. No trophy has been reported."
+  - q: "Where is Evergreen Cabin in GTA 6?"
+    a: "On the western side of Lake Tallaloko in East Lummox County, in a gated lakeside community near the Tallaloko Amphitheater. It's guarded, so go at night or swim round the wall."
   - q: "What do the symbols and the ritual room mean?"
     a: "Nobody knows yet. Players compare it to GTA 5's Mount Chiliad mystery, and some think the room is the start of something bigger. Rockstar hasn't commented."
   - q: "Why does the controller buzz at the horse statue?"
@@ -41,14 +43,22 @@ faq:
 sources:
   - label: "RockstarINTEL: GTA VI players discover a hidden mystery across Leonida (30 Nov 2026)"
     url: "https://rockstarintel.com/gta-vi-players-discover-a-hidden-mystery-across-leonida-how-to-access-hidden-locations/"
+  - label: "VGC: How to open the Evergreen Cabin and get the Tallaloko Knife (30 Nov 2026)"
+    url: "https://www.videogameschronicle.com/guide/how-to-open-the-evergreen-cabin-and-get-the-tallaloko-knife-in-gta-6/"
+  - label: "PC Games: Evergreen Cabin guide, Tallaloko Knife and door code"
+    url: "https://www.pcgames.de/GTA-6-Spiel-55239/Tipps/Evergreen-Cabin-Guide-Money-Tallaloko-Knife-Door-Code-1561496/"
+  - label: "Beebom: This secret GTA 6 cabin holds $70,000 and a legendary knife (3 Dec 2026)"
+    url: "https://beebom.com/gta-6-secret-cabin-location-70k-loot-tallaloko-knife/"
 order: 29
 ---
 
 ## What isn't confirmed yet
 
-- The steps come from one Reddit thread and one press write-up. We haven't checked them in-game.
+- The steps come from a Reddit thread and four press write-ups. We haven't checked them in-game.
+- Whether both emails are needed. VGC and PC Games say photograph both; Beebom only mentions Marcus Fielding's email at Poppers.
+- The exact jewellery value: $67,200 (Beebom, and VGC's headline) or "over $60,000" (PC Games, and VGC's article text).
 - Exact spots for Evergreen Cabin, Blanco Memorial, the Tallaloko Amphitheater bell, Poppers Convenience and the BURG underwater facility. They're described in words only, so they're in our map queue rather than on the map. The monument and Big Entrance pins above come from a guide's description and may be slightly off.
-- Whether photographing the emails is really required, or whether any order of steps works.
+- Whether the steps can be done in any order.
 - Whether the ritual room leads to a further quest.
 
 ## Related guides

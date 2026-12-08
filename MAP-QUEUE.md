@@ -92,6 +92,7 @@ Set `"status": "confirmed"` only once you've seen it in-game yourself.
 - Source: https://rockstarintel.com/gta-vi-players-discover-a-hidden-mystery-across-leonida-how-to-access-hidden-locations/ (news, 30 Nov; credits u/akspree on r/GTA6; no coordinates)
 - Evergreen Cabin, western side of Lake Tallaloko: locked room, code 7304 → Tallaloko Knife + jewellery lockbox (>$60k). This is the main pin.
 - Clue spots, also unplaced: Blanco Memorial (Salton Memorial Island), bell at Tallaloko Amphitheater, Poppers Convenience back office (Watson Bay), underwater BURG research facility. Monument (Manifest Canyon) and Big Entrance (Dalton Island) already have guide-placed WAiNK pins.
+- 2026-12-08 update: VGC (30 Nov) puts the cabin in a guarded gated lakeside community in the Tallaloko Lakeside Resort area, near the Tallaloko Amphitheater, East Lummox County; BURG facility is west of Mile Zero Air Station under a yellow buoy (VGC, PC Games). Still no coordinates and no matching landmark in map-markers.json (only a best-guess Millport drone-race pin).
 - Suggested category: `other` (easter egg). Page: /gameplay/how-to-solve-the-leonidan-supremacy-mystery-in-gta-6/
 
 ### 2026-12-02 06:15 · Easter egg · "Undead Nightmare painting garage, Rialto Islands"
