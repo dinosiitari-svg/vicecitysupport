@@ -4,7 +4,7 @@ answer: "The biggest find so far is a hidden puzzle that opens a portal back to 
 description: "GTA 6 easter eggs players have found so far: the Vice City portal, the UFO, the Fast and Furious car, the giant crab, the 'Red Hulk' farmer, the simulation house, the merman and the 'Little Sam' cameo."
 status: verifying
 statusNote: "All player reports picked up by the press in launch week. Rockstar hasn't commented, and we haven't checked them in-game yet."
-updated: 2026-12-09
+updated: 2026-12-10
 listType: steps
 listTitle: "Easter eggs found so far"
 items:
@@ -60,6 +60,8 @@ items:
     detail: "Football fans spotted a collectible card of 'León Correo', a long-haired forward with a headband who plays for Vice City Club de Fútbol and looks a lot like a young Lionel Messi. Players report three versions: gold in a villa on the south-east of Capri (top floor, a couple of houses north of the helipad along the southern road), dusty pink in the Waterfront Suites complex on Washington Island, and silver in a residential complex near Peacock Bay. Shared on X from 27 November; Rockstar hasn't said who it's based on."
   - title: "A hidden voice on the radio"
     detail: "About 1:48 into Michael Bibi's 'Rhythm of the Night' on CircoLoco Records, a distorted voice describes marshes, broken signs, a vanishing lighthouse and a town under the grass. Players started hunting for it on 7 December and nobody has solved it yet. More in our radio message guide, linked in the FAQ."
+  - title: "A Liberty City ship in Millport"
+    detail: "A cargo ship called the Platypus IV is docked in Millport with 'Liberty City' and the number 290428 on its stern. Players on Reddit read it as 29 April 2028, the 20th anniversary of GTA 4, and as a hint at a remake or DLC. Rockstar hasn't announced anything, and it may just be a nod to the old game (Dexerto, 9 Dec)."
 faq:
   - q: "Is there a UFO in GTA 6?"
     a: "Yes, according to player reports. It's a random encounter in Kelly County after Chapter 1, best tried after 2 AM in-game."
@@ -76,6 +78,8 @@ faq:
   - q: "What is the hidden radio message in GTA 6?"
     a: "A creepy voice hidden in a song on the CircoLoco Records station that seems to describe a secret town. It's unsolved. See our [hidden radio message guide](/gameplay/what-is-the-hidden-radio-message-in-gta-6/)."
 sources:
+  - label: "Dexerto: mysterious GTA 6 Liberty City discovery sparks DLC and GTA 4 remake theories (9 Dec)"
+    url: "https://www.dexerto.com/gta/mysterious-gta-6-liberty-city-discovery-sparks-dlc-and-gta-4-remake-theories-3435428"
   - label: "ScreenRant: creepy radio message leads players on a hunt for a hidden town (9 Dec)"
     url: "https://screenrant.com/gta-6-hidden-message-town-easter-egg"
   - label: "Khel Now: GTA 6 Lionel Messi parody card, León Correo (2 Dec)"

@@ -19,6 +19,11 @@ Set `"status": "confirmed"` only once you've seen it in-game yourself.
 
 ## Pending
 
+### 2026-12-10 00:15 · Landmark / item · "Crashed drug plane (Pelican Valley) and Undaunted cocaine yacht (west of Bobcat Key)"
+- Source: https://www.altchar.com/guides/grand-theft-auto-6-how-to-find-the-crashed-drug-plane-and-its-hidden-cocaine-yacht-auOLF1R05PeV (4 Dec); no coordinates
+- Plane: on a bank on the west side of Pelican Valley (Grassrivers swamp between Gullet Marsh and Wetman Bay, north-west of Key Lento), 2 cocaine bricks + pilot's notepad. Yacht "Undaunted": open water due west of Bobcat Key (small airstrip near Tola Bay, north-west of Watson Bay), cash + 3 bricks. No placeable landmark in map-markers.json.
+- Suggested category: a landmark/secret category. Page: /gameplay/where-is-the-crashed-drug-plane-in-gta-6/
+
 ### 2026-12-09 12:15 · Weapon / landmark · "Dawson Dam control room and Patriarch DRX wreck (Kalaga Reservoir)"
 - Sources: https://holdtoreset.com/how-to-drain-the-kalaga-reservoir-in-gta-6/ (5 Dec), https://www.mmoso.com/news/gta-6-kalaga-reservoir-patriarch-drx-guide (7 Dec); no coordinates
 - Dawson Dam at the north end of Kalaga Reservoir (long narrow lake west of Lake Tallaloko, south of Moreau, Mount Kalaga National Park, Lummox County), near the highway bridge; control building with roof hatch. Patriarch DRX pistol beside an old station wagon in the south-west part of the lake bed, south of the dam. No dam or reservoir landmark in map-markers.json to derive from.

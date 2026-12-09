@@ -4,7 +4,7 @@ answer: "GTA 6's biggest changes are a reworked wanted system that depends on wi
 description: "Every new GTA 6 gameplay mechanic in one list: wanted system, character switching, driving, carjacking, respawns, money, robberies and more."
 status: verifying
 statusNote: "Collected from Rockstar's interviews and press previews. We're testing each one in-game and will update as we go."
-updated: 2026-12-09
+updated: 2026-12-10
 listType: steps
 listTitle: "New and changed mechanics"
 items:
@@ -282,6 +282,12 @@ items:
     detail: "Tyrone's Chapter 3 Take Out Kitty Litter hunt: destroy drug labs for about $2,000-$2,500 each; 15 labs unlock Spin On This (guides say 20 labs in total)."
   - title: "Christmas house"
     detail: "A decorated stilt house in Key Lento with a festive poodle and a holiday speedboat to log for WAiNK collections (guides)."
+  - title: "The Cellerica questline"
+    detail: "Lucia's Chapter 3 side story with Andy: deliveries, a $5,000 BuckMe fee you get back, and a showdown at Cecilia's mansion for a trophy (guide)."
+  - title: "The crashed drug plane"
+    detail: "An unmarked wreck in the Grassrivers whose pilot's note leads to a yacht out at sea, with five cocaine bricks in total (guide)."
+  - title: "Corrupt cops in Capri"
+    detail: "A hidden event where crooked officers cage you at a remote compound. Escape for a unique police shotgun (one player clip)."
 faq:
   - q: "Is GTA 6 more realistic than GTA 5?"
     a: "In several systems, yes: police need witnesses, driving and carjacking were rebuilt, and Jason and Lucia have needs like food and sleep."
@@ -441,6 +447,9 @@ order: 0
 - [How to drain the Kalaga Reservoir (Patriarch DRX)](/gameplay/how-to-drain-the-kalaga-reservoir-in-gta-6/)
 - [How golden cars work (Blinged Up)](/gameplay/how-do-golden-cars-work-in-gta-6/)
 - [The hidden radio message and the missing town](/gameplay/what-is-the-hidden-radio-message-in-gta-6/)
+- [The Cellerica questline](/gameplay/how-to-complete-the-cellerica-questline-in-gta-6/)
+- [Where is the crashed drug plane?](/gameplay/where-is-the-crashed-drug-plane-in-gta-6/)
+- [The corrupt cops kidnapping in Capri](/gameplay/how-to-trigger-the-corrupt-cops-kidnapping-in-gta-6/)
 
 ## How we'll update this page
 
