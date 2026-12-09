@@ -5,7 +5,7 @@ answer: "Strangers and Freaks are GTA 6's optional side questlines, each run by 
 description: "How GTA 6 Strangers and Freaks side missions work: when each questline unlocks, Jason vs Lucia, which count toward the trophy, rewards and missable ones."
 status: verifying
 statusNote: "Based on launch-week guides (PowerPyx, KeenGamer). They disagree on which questlines count toward the trophy, and we haven't played every strand ourselves yet."
-updated: 2026-11-28
+updated: 2026-12-09
 listType: steps
 listTitle: "How to find and finish Strangers and Freaks missions"
 items:
@@ -14,7 +14,7 @@ items:
   - title: "Start the ones open from the beginning"
     detail: "Dr. Merle, Freddie and Dodos Rising can reportedly be started in any chapter (one guide puts Dodos Rising in Chapter 3). In Chapter 1 you also meet Shirley, Kenton (dive sites), Cal (fishing) and Kirk (the Skunk Ape)."
   - title: "Pick up the Chapter 2 strands after Coffee Break"
-    detail: "Kyle's farm jobs, Alvan's missing tourists, Moses's vehicle thefts, Bret Vogel's hunting (Jason only) and Billy's Thrillbillies mud club open in Chapter 2."
+    detail: "Kyle's farm jobs, Alvan's missing tourists (see our serial killer guide), Moses's vehicle thefts, Bret Vogel's hunting (Jason only) and Billy's Thrillbillies mud club open in Chapter 2."
   - title: "Keep playing the story for Chapter 3 and 4 strands"
     detail: "Chapter 3 adds Yago (street racing), Andy (Lucia only), Yasmani and Dunk (robbery jobs), Randy (car deliveries), Tyrone and Papa Audacity (stunts). Chapter 4 adds Eddie Acosta, Pilot Pete (Jason only) and Shayna (Lucia only)."
   - title: "Wait for the follow-up call"
@@ -55,6 +55,10 @@ order: 63
 ## Trophies tied to side missions
 
 Besides Strangers & Freaks itself, both guides name Fair Game (Bret Vogel), The Lone Rider (Billy), Road to Rehabilitation (Andy), Spin On This! (Tyrone) and Supply & Demand (Randy). KeenGamer also links This Was No Boat Accident to Kenton's dive sites, Baited My Tackle to Cal's fishing, and The Truth Is Out There to the UFO questline.
+
+## Walkthroughs
+
+- [How to find the serial killer in GTA 6 (Alvan's Missing Tourists)](/gameplay/how-to-find-the-serial-killer-in-gta-6/)
 
 ## What isn't confirmed yet
 

@@ -268,6 +268,12 @@ items:
     detail: "A player count puts it at 1,563 of 5,588 buildings (about 28%), many only garages or rooftops; Rockstar reportedly says over 1,000 (player count, press)."
   - title: "Scoop containers and the Cut-Off Tool"
     detail: "Meet the Heders (Chapter 3) gives you the Cut-Off Tool for yellow Scoop containers; players also raid containers on cargo ships (press and player reports)."
+  - title: "Missing Tourists and the serial killer"
+    detail: "A Chapter 2 Port Gellhorn side quest: find three bodies from locker photos, report them to the tip line, then face Alvan West alone or as a couple (guides, unconfirmed by us)."
+  - title: "Kitty Litter labs"
+    detail: "Tyrone's Chapter 3 Take Out Kitty Litter hunt: destroy drug labs for about $2,000-$2,500 each; 15 labs unlock Spin On This (guides say 20 labs in total)."
+  - title: "Christmas house"
+    detail: "A decorated stilt house in Key Lento with a festive poodle and a holiday speedboat to log for WAiNK collections (guides)."
 faq:
   - q: "Is GTA 6 more realistic than GTA 5?"
     a: "In several systems, yes: police need witnesses, driving and carjacking were rebuilt, and Jason and Lucia have needs like food and sleep."
@@ -420,6 +426,9 @@ order: 0
 - [How to set a waypoint](/gameplay/how-to-set-a-waypoint-in-gta-6/)
 - [How many buildings can you enter](/gameplay/how-many-buildings-can-you-enter-in-gta-6/)
 - [How to open Scoop containers](/gameplay/how-to-open-scoop-containers-in-gta-6/)
+- [How to find the serial killer (Missing Tourists)](/gameplay/how-to-find-the-serial-killer-in-gta-6/)
+- [How to find and destroy Kitty Litter labs](/gameplay/how-to-destroy-kitty-litter-labs-in-gta-6/)
+- [Where is the Christmas house?](/gameplay/where-is-the-christmas-house-in-gta-6/)
 
 ## How we'll update this page
 

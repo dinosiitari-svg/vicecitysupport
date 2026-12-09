@@ -19,6 +19,11 @@ Set `"status": "confirmed"` only once you've seen it in-game yourself.
 
 ## Pending
 
+### 2026-12-09 06:15 · Curiosity / landmark · "Christmas house (Key Lento stilt house, festive poodle, Rudolph Tao boat)"
+- Sources: https://www.gfinityesports.com/article/gta-6-christmas-house-location-all-collectibles (upd. 8 Dec), https://xboxplay.games/gta-6/gta-6-christmas-house-location-key-lento-poodle-guide-77761 (3 Dec); no coordinates
+- Decorated stilt house on Key Lento's north coast, waterfront side of Sunset Drive, about half a mile south-west of Jason's House (marker "Jason's House", x 57.69 / y 86.06) beyond the Badger R&D tower; near Key Lento Fleeca and Plunge Masters. "About half a mile" is not exact enough to derive x/y, and the two guides place it slightly differently.
+- Suggested category: `waink` (Curiosities) or `landmarks`. Page: /gameplay/where-is-the-christmas-house-in-gta-6/
+
 ### 2026-12-07 18:15 · Rare car spawn · "Pegassi Vitello: Waning Sands villa garage / Ocean Beach Drive car meet"
 - Sources: https://vulkk.com/2026/12/04/gta-6-randys-wish-list-pegassi-vitello-guide/ (4 Dec), https://www.altchar.com/guides/grand-theft-auto-6-how-to-find-the-pegassi-vitello-a2pnb9V8BCpz (3 Dec); no coordinates
 - Randy's Vitello (Vulkk): garage on the right side of a gated villa in Waning Sands, dog inside. Street spawn (AltChar): Ocean Beach Drive in front of the seafront buildings, or the NPC car meet at the end of Ocean Beach Drive; also NINE1NINE / Jack of Hearts areas. No villa or car-meet landmark in map-markers.json to derive from.
