@@ -4,7 +4,7 @@ answer: "Garages go on sale once a Chapter 2 story mission gives you the Vice Ci
 description: "How GTA 6 garages work: when you can buy them, every reported garage with its area and price, free story garages and the pre-order garages."
 status: verifying
 statusNote: "Based on launch-week guides that don't fully agree on prices. Prices, names and unlock missions may change as we test them in-game."
-updated: 2026-11-26
+updated: 2026-12-09
 listType: steps
 listTitle: "How to get more garage space"
 items:
@@ -37,6 +37,8 @@ faq:
     a: "One trophy guide lists Little Boxes for buying all eight garages that are for sale."
   - q: "What else can you keep in a garage?"
     a: "Besides cars, guides say a garage holds your weapon loadout and can store illegal goods that contacts sell for you. Garages don't earn money."
+  - q: "Why don't my bought garages show on the map?"
+    a: "It's a reported bug. A player workaround collected by GTA6BUGS (29 Nov) is to open each garage once from the Vice City Real Estate app, which brought the icons back for most people who tried it. It isn't an official fix."
   - q: "Can you buy a garage without the app?"
     a: "One report says you can also buy a garage by going to it in person. The app is the usual way."
 sources:
@@ -48,6 +50,8 @@ sources:
     url: "https://vicesplat.com/guides/gta-6-properties-and-businesses/"
   - label: "GTA Boss: GTA 6 businesses"
     url: "https://www.gtaboss.gg/gta-6/guides/gta-6-businesses"
+  - label: "GTA6BUGS: player-found fixes, week 2 (29 Nov)"
+    url: "https://gta6bugs.com/news/gta-6-player-found-fixes-week-2"
   - label: "Red Bull: GTA 6 beginner's guide"
     url: "https://www.redbull.com/int-en/gta-6-beginners-guide"
 order: 26

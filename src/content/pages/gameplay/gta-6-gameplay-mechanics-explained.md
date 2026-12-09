@@ -218,6 +218,10 @@ items:
     detail: "Wait at a station, sit down with Triangle/Y, pick a stop on that line and pay by distance; you can skip the ride. Trains brake for things on the tracks (player reports)."
   - title: "Draining the Kalaga Reservoir"
     detail: "A control panel inside Dawson Dam lowers the lake over several in-game days, exposing a wreck with the unique Patriarch DRX pistol (player reports)."
+  - title: "Golden cars (Blinged Up)"
+    detail: "Seven gold-painted standout vehicles form their own collection; four can be registered, most need the Key Cloner (one guide's report)."
+  - title: "The hidden radio message"
+    detail: "A distorted voice on the CircoLoco Records station describes a hidden town; it's an unsolved community mystery with no word from Rockstar."
   - title: "Photo Studio and a phone camera"
     detail: "A full photo mode in the pause menu with lighting, depth of field and filters, plus a phone camera for selfies with poses."
   - title: "Keeping a Sheriff pickup"
@@ -435,6 +439,8 @@ order: 0
 - [Where is the Christmas house?](/gameplay/where-is-the-christmas-house-in-gta-6/)
 - [How to ride a train](/gameplay/how-to-ride-a-train-in-gta-6/)
 - [How to drain the Kalaga Reservoir (Patriarch DRX)](/gameplay/how-to-drain-the-kalaga-reservoir-in-gta-6/)
+- [How golden cars work (Blinged Up)](/gameplay/how-do-golden-cars-work-in-gta-6/)
+- [The hidden radio message and the missing town](/gameplay/what-is-the-hidden-radio-message-in-gta-6/)
 
 ## How we'll update this page
 

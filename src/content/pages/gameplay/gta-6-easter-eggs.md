@@ -4,7 +4,7 @@ answer: "The biggest find so far is a hidden puzzle that opens a portal back to 
 description: "GTA 6 easter eggs players have found so far: the Vice City portal, the UFO, the Fast and Furious car, the giant crab, the 'Red Hulk' farmer, the simulation house, the merman and the 'Little Sam' cameo."
 status: verifying
 statusNote: "All player reports picked up by the press in launch week. Rockstar hasn't commented, and we haven't checked them in-game yet."
-updated: 2026-12-02
+updated: 2026-12-09
 listType: steps
 listTitle: "Easter eggs found so far"
 items:
@@ -58,6 +58,8 @@ items:
     detail: "A Teenage Mutant Ninja Turtles nod: follow a storm drain to its end and you reportedly find four turtles sitting next to a stack of pizza boxes. A clip shared by DiscussingFilm on X on 24 November spread widely, but nobody has said which drain it is or how to get in."
   - title: "A Messi parody card: León Correo (Capri and Vice City)"
     detail: "Football fans spotted a collectible card of 'León Correo', a long-haired forward with a headband who plays for Vice City Club de Fútbol and looks a lot like a young Lionel Messi. Players report three versions: gold in a villa on the south-east of Capri (top floor, a couple of houses north of the helipad along the southern road), dusty pink in the Waterfront Suites complex on Washington Island, and silver in a residential complex near Peacock Bay. Shared on X from 27 November; Rockstar hasn't said who it's based on."
+  - title: "A hidden voice on the radio"
+    detail: "About 1:48 into Michael Bibi's 'Rhythm of the Night' on CircoLoco Records, a distorted voice describes marshes, broken signs, a vanishing lighthouse and a town under the grass. Players started hunting for it on 7 December and nobody has solved it yet. More in our radio message guide, linked in the FAQ."
 faq:
   - q: "Is there a UFO in GTA 6?"
     a: "Yes, according to player reports. It's a random encounter in Kelly County after Chapter 1, best tried after 2 AM in-game."
@@ -71,7 +73,11 @@ faq:
     a: "It's the start of a puzzle. Players report its symbols, plus three other landmarks and two emails, give the code 7304 for a locked room in Evergreen Cabin. See our [Leonidan Supremacy guide](/gameplay/how-to-solve-the-leonidan-supremacy-mystery-in-gta-6/)."
   - q: "Do easter eggs give trophies in GTA 6?"
     a: "Some do. The UFO unlocks The Truth Is Out There. No reward has been reported for the car, the tower egg or the cameo."
+  - q: "What is the hidden radio message in GTA 6?"
+    a: "A creepy voice hidden in a song on the CircoLoco Records station that seems to describe a secret town. It's unsolved. See our [hidden radio message guide](/gameplay/what-is-the-hidden-radio-message-in-gta-6/)."
 sources:
+  - label: "ScreenRant: creepy radio message leads players on a hunt for a hidden town (9 Dec)"
+    url: "https://screenrant.com/gta-6-hidden-message-town-easter-egg"
   - label: "Khel Now: GTA 6 Lionel Messi parody card, León Correo (2 Dec)"
     url: "https://khelnow.com/gaming/gta-6-lionel-messi-leon-corre-card-202612"
   - label: "RockstarINTEL: players discover a hidden mystery across Leonida (30 Nov)"
