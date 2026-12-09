@@ -213,7 +213,11 @@ items:
   - title: "Bank robberies: 14 branches and 8 vaults"
     detail: "Small banks open after Chapter 3's Credit Check, vaults after an optional Chapter 4 mission; a vault is only open while a security van is delivering (guides: about $65,000–$205,000 a vault)."
   - title: "Stash bag money glitch"
-    detail: "Dropping and picking up a stash bag while crouched raises its value each time; reported to still work after Update 1.003 (unintended, may be patched)."
+    detail: "Dropping and picking up a stash bag while crouched used to raise its value; players report update 1.003.001 (8 Dec) stopped it, though Rockstar's notes don't mention it."
+  - title: "Trains and the metro"
+    detail: "Wait at a station, sit down with Triangle/Y, pick a stop on that line and pay by distance; you can skip the ride. Trains brake for things on the tracks (player reports)."
+  - title: "Draining the Kalaga Reservoir"
+    detail: "A control panel inside Dawson Dam lowers the lake over several in-game days, exposing a wreck with the unique Patriarch DRX pistol (player reports)."
   - title: "Photo Studio and a phone camera"
     detail: "A full photo mode in the pause menu with lighting, depth of field and filters, plus a phone camera for selfies with poses."
   - title: "Keeping a Sheriff pickup"
@@ -429,6 +433,8 @@ order: 0
 - [How to find the serial killer (Missing Tourists)](/gameplay/how-to-find-the-serial-killer-in-gta-6/)
 - [How to find and destroy Kitty Litter labs](/gameplay/how-to-destroy-kitty-litter-labs-in-gta-6/)
 - [Where is the Christmas house?](/gameplay/where-is-the-christmas-house-in-gta-6/)
+- [How to ride a train](/gameplay/how-to-ride-a-train-in-gta-6/)
+- [How to drain the Kalaga Reservoir (Patriarch DRX)](/gameplay/how-to-drain-the-kalaga-reservoir-in-gta-6/)
 
 ## How we'll update this page
 

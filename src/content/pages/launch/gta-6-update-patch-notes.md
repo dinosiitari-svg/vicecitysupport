@@ -4,7 +4,7 @@ answer: "The latest GTA 6 update is 1.003.001 (1.0.3.1 on Xbox), released on Dec
 description: "GTA 6 update 1.003.001 patch notes (December 8, 2026): the mission and autosave fixes, download size on PS5 and Xbox, what it doesn't fix, and the earlier 1.003 and November 23 updates."
 status: verifying
 statusNote: "Vice, Player.One, IBTimes and other outlets quote these notes from Rockstar Support, and Vice links Rockstar's page. We couldn't open Rockstar's page ourselves yet, so it's marked as checking until we do. Download sizes come from press reports and differ slightly."
-updated: 2026-12-08
+updated: 2026-12-09
 listType: steps
 listTitle: "Update 1.003.001 (December 8, 2026): what it fixes"
 items:
@@ -35,6 +35,8 @@ faq:
     a: "Not according to the notes most outlets quote. One site (Beebom) says it also fixes weather, crashes, NPC behaviour and the unlimited Zombix bug, but those were in the November 30 notes, and other outlets say the December 8 notes list no new weather fixes."
   - q: "What doesn't it fix?"
     a: "Player-reported bugs not in the notes include Ultimate Edition outfits disappearing, a Chapter 5 wardrobe softlock, Jason's body armor colours all showing as owned, Raul not calling after some missions, and Raul's Plan in Chapter 4 still breaking for some players. These come from a fan bug tracker and Reddit, not Rockstar."
+  - q: "Did update 1.003.001 fix the money glitch?"
+    a: "Players and press say yes. Since December 8 a dropped stash bag keeps its value when you pick it back up, so the duplication glitch no longer works. Rockstar's notes don't mention this change. See [is there a money glitch in GTA 6?](/gameplay/is-there-a-money-glitch-in-gta-6/)"
   - q: "Is there a PC version of the update?"
     a: "No. GTA 6 is only on PS5 and Xbox Series X|S, and this update is for those two consoles."
   - q: "When is the next GTA 6 update?"

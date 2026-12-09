@@ -19,6 +19,11 @@ Set `"status": "confirmed"` only once you've seen it in-game yourself.
 
 ## Pending
 
+### 2026-12-09 12:15 · Weapon / landmark · "Dawson Dam control room and Patriarch DRX wreck (Kalaga Reservoir)"
+- Sources: https://holdtoreset.com/how-to-drain-the-kalaga-reservoir-in-gta-6/ (5 Dec), https://www.mmoso.com/news/gta-6-kalaga-reservoir-patriarch-drx-guide (7 Dec); no coordinates
+- Dawson Dam at the north end of Kalaga Reservoir (long narrow lake west of Lake Tallaloko, south of Moreau, Mount Kalaga National Park, Lummox County), near the highway bridge; control building with roof hatch. Patriarch DRX pistol beside an old station wagon in the south-west part of the lake bed, south of the dam. No dam or reservoir landmark in map-markers.json to derive from.
+- Suggested category: `weapons` (pistol) plus a landmark for the dam. Page: /gameplay/how-to-drain-the-kalaga-reservoir-in-gta-6/
+
 ### 2026-12-09 06:15 · Curiosity / landmark · "Christmas house (Key Lento stilt house, festive poodle, Rudolph Tao boat)"
 - Sources: https://www.gfinityesports.com/article/gta-6-christmas-house-location-all-collectibles (upd. 8 Dec), https://xboxplay.games/gta-6/gta-6-christmas-house-location-key-lento-poodle-guide-77761 (3 Dec); no coordinates
 - Decorated stilt house on Key Lento's north coast, waterfront side of Sunset Drive, about half a mile south-west of Jason's House (marker "Jason's House", x 57.69 / y 86.06) beyond the Badger R&D tower; near Key Lento Fleeca and Plunge Masters. "About half a mile" is not exact enough to derive x/y, and the two guides place it slightly differently.

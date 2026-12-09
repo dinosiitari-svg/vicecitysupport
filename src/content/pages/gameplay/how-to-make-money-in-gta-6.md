@@ -78,7 +78,7 @@ GTA 6 separates your money into three pots, and knowing the difference saves you
 - [Where are the ATMs?](/gameplay/where-are-the-atms-in-gta-6/)
 - [How robberies work in GTA 6](/gameplay/how-do-robberies-work-in-gta-6/)
 - [How to rob an armored truck](/gameplay/how-to-rob-an-armored-truck-in-gta-6/)
-- [Is there a money glitch? (stash bag duplication)](/gameplay/is-there-a-money-glitch-in-gta-6/)
+- [Is there a money glitch? (stash bag glitch patched Dec 8)](/gameplay/is-there-a-money-glitch-in-gta-6/)
 - [How collectible cards work (and what they sell for)](/collectibles/how-do-collectible-cards-work-in-gta-6/)
 - [How the wanted system works](/gameplay/how-does-the-wanted-system-work-in-gta-6/)
 
