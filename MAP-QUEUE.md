@@ -19,6 +19,11 @@ Set `"status": "confirmed"` only once you've seen it in-game yourself.
 
 ## Pending
 
+### 2026-12-10 12:15 · Rare car spawn · "Annis Drifter Elegy (Gellhorn International Raceway workshop)"
+- Sources: https://www.magicgameworld.com/gta-6-drifter-elegy-location-enter-the-gellhorn-raceway-workshop/ (upd. 7 Dec), https://gamesfuze.com/guides/how-to-get-a-drift-car-in-gta-6/ (24 Nov); no coordinates
+- Inside a workshop at Gellhorn International Raceway (marker "Gellhorn International Raceway", x 25.49 / y 41.66). Magic Game World: Qwick-Fix workshop near the bottom loop of the smaller winding circuit, behind the grandstand bend, two roller shutters + grey side door. GamesFuze: paddock area behind the drag strip, near the long straight. The two disagree on which building, so not placed.
+- Suggested category: `vehicle-spawns` (or rare cars). Page: /gameplay/how-to-drift-in-gta-6/
+
 ### 2026-12-10 00:15 · Landmark / item · "Crashed drug plane (Pelican Valley) and Undaunted cocaine yacht (west of Bobcat Key)"
 - Source: https://www.altchar.com/guides/grand-theft-auto-6-how-to-find-the-crashed-drug-plane-and-its-hidden-cocaine-yacht-auOLF1R05PeV (4 Dec); no coordinates
 - Plane: on a bank on the west side of Pelican Valley (Grassrivers swamp between Gullet Marsh and Wetman Bay, north-west of Key Lento), 2 cocaine bricks + pilot's notepad. Yacht "Undaunted": open water due west of Bobcat Key (small airstrip near Tola Bay, north-west of Watson Bay), cash + 3 bricks. No placeable landmark in map-markers.json.
