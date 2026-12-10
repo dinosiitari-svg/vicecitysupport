@@ -19,6 +19,11 @@ Set `"status": "confirmed"` only once you've seen it in-game yourself.
 
 ## Pending
 
+### 2026-12-10 18:15 · Landmark / weapon · "St. Lucia Lighthouse ghost ship and Cursed Knife wreck (Little Hardin Island)"
+- Sources: https://www.keengamer.com/articles/guides/gta-6-ghost-ship-walkthrough-and-cursed-knife-location/ (7 Dec), https://gtaculture.com/guides/gta-6-ghosts-paranormal (upd. 7 Dec); no coordinates
+- Lighthouse on the northern tip of Little Hardin Island, north-east Leonida, across the basin south-east of Millport (near Richard Barebone State Park per GTA Culture). Ruined keeper's cottage north-west of it. Cursed Knife in a sunken rowboat somewhere east of the lighthouse (find with metal detector). No Little Hardin or St. Lucia marker in map-markers.json; the existing "Lighthouse" pins are Catalan Key and Lummox County, not this one.
+- Suggested category: `landmarks` (lighthouse) plus `weapons` for the knife. Page: /gameplay/where-is-the-ghost-ship-in-gta-6/
+
 ### 2026-12-10 12:15 · Rare car spawn · "Annis Drifter Elegy (Gellhorn International Raceway workshop)"
 - Sources: https://www.magicgameworld.com/gta-6-drifter-elegy-location-enter-the-gellhorn-raceway-workshop/ (upd. 7 Dec), https://gamesfuze.com/guides/how-to-get-a-drift-car-in-gta-6/ (24 Nov); no coordinates
 - Inside a workshop at Gellhorn International Raceway (marker "Gellhorn International Raceway", x 25.49 / y 41.66). Magic Game World: Qwick-Fix workshop near the bottom loop of the smaller winding circuit, behind the grandstand bend, two roller shutters + grey side door. GamesFuze: paddock area behind the drag strip, near the long straight. The two disagree on which building, so not placed.
