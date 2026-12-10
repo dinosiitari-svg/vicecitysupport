@@ -1,6 +1,6 @@
 ---
 question: "What are the best easter eggs in GTA 6?"
-answer: "The biggest find so far is a hidden puzzle that opens a portal back to the 2002 Vice City and unlocks Tommy Vercetti's shirt, followed by a secret night-time mission in Port Gellhorn that sends you to Hell to fight Satan. Players also found a UFO abduction in Kelly County, a green street-racer car in a garage on Vespucci Island that nods to The Fast and the Furious, a bird's nest on a tall tower whose eggs you can throw for a short cutscene, a possible cameo by Rockstar co-founder Sam Houser in a Chapter 3 mission, a boat near Jason's house whose GPS shows Los Santos, a skunk ape sighting in the Keys, a giant mutant crab in Gullet Marsh, a farmer who turns into a red-skinned monster in a strawberry side quest, a 'simulation' conspiracy hideout in a Belville garage, a merman on an island in the Keys, a four-horse statue puzzle that opens a ritual room at Lake Tallaloko, a massacre mystery on Belpoint Island, and smaller finds like a Mount Chiliad conversation, a jet-ski rescue dog, a Dexter-style apartment, Arthur Morgan's cowboy hat at a Port Gellhorn yard sale, a haunted hotel for sale in Crosstown, an Undead Nightmare painting on the Rialto Islands and four Ninja Turtles at the end of a storm drain."
+answer: "The biggest find so far is a hidden puzzle that opens a portal back to the 2002 Vice City and unlocks Tommy Vercetti's shirt, followed by a secret night-time mission in Port Gellhorn that sends you to Hell to fight Satan. Players also found a UFO abduction in Kelly County, a green street-racer car in a garage on Vespucci Island that nods to The Fast and the Furious, a bird's nest on a tall tower whose eggs you can throw for a short cutscene, a possible cameo by Rockstar co-founder Sam Houser in a Chapter 3 mission, a boat near Jason's house whose GPS shows Los Santos, a skunk ape sighting in the Keys, a giant mutant crab in Gullet Marsh, a farmer who turns into a red-skinned monster in a strawberry side quest, a 'simulation' conspiracy hideout in a Belville garage, a merman on an island in the Keys, a four-horse statue puzzle that opens a ritual room at Lake Tallaloko, a massacre mystery on Belpoint Island, and smaller finds like a Mount Chiliad conversation, a possible South Park bar in Hamlet, a jet-ski rescue dog, a Dexter-style apartment, Arthur Morgan's cowboy hat at a Port Gellhorn yard sale, a haunted hotel for sale in Crosstown, an Undead Nightmare painting on the Rialto Islands and four Ninja Turtles at the end of a storm drain."
 description: "GTA 6 easter eggs players have found so far: the Vice City portal, the UFO, the Fast and Furious car, the giant crab, the 'Red Hulk' farmer, the simulation house, the merman and the 'Little Sam' cameo."
 status: verifying
 statusNote: "All player reports picked up by the press in launch week. Rockstar hasn't commented, and we haven't checked them in-game yet."
@@ -62,6 +62,8 @@ items:
     detail: "About 1:48 into Michael Bibi's 'Rhythm of the Night' on CircoLoco Records, a distorted voice describes marshes, broken signs, a vanishing lighthouse and a town under the grass. Players started hunting for it on 7 December and nobody has solved it yet. More in our radio message guide, linked in the FAQ."
   - title: "A Liberty City ship in Millport"
     detail: "A cargo ship called the Platypus IV is docked in Millport with 'Liberty City' and the number 290428 on its stern. Players on Reddit read it as 29 April 2028, the 20th anniversary of GTA 4, and as a hint at a remake or DLC. Rockstar hasn't announced anything, and it may just be a nod to the old game (Dexerto, 9 Dec)."
+  - title: "A South Park bar? Skeeter's (Hamlet)"
+    detail: "A waterside bar called Skeeter's in the southern part of Hamlet has players thinking of Skeeter's, the bar in South Park. Its in-game blurb only calls it a relaxed waterside bar for beer and cocktails. Reddit user Distance_Regular spotted it, and Rockstar hasn't said whether it's a nod (Game Rant, 21 Nov)."
 faq:
   - q: "Is there a UFO in GTA 6?"
     a: "Yes, according to player reports. It's a random encounter in Kelly County after Chapter 1, best tried after 2 AM in-game."
@@ -128,12 +130,15 @@ sources:
     url: "https://showgamer.com/en/guides/8122-gde-nayti-maksa-menhauersa-v-gta-6-tayna-ostrova-belpoynt"
   - label: "GamesRadar+: fans find 'Little Sam' easter egg in GTA 6"
     url: "https://www.gamesradar.com/games/grand-theft-auto/it-sure-looks-like-rockstar-co-founder-sam-houser-is-hiding-in-gta-6-as-fans-find-little-sam-easter-egg-that-calls-back-to-gta-3/"
+  - label: "Game Rant: GTA 6 players think they've found a South Park easter egg (21 Nov)"
+    url: "https://gamerant.com/gta-6-south-park-easter-egg/"
 order: 28
 ---
 
 ## What isn't confirmed yet
 
 - Exact spots for the car, the tower and the parrots' liquor store. They're described in words only, so they're waiting in our map queue rather than on the map.
+- Whether Skeeter's in Hamlet is meant as a South Park nod. It's one player's reading of a bar name. The bar is already on our map as a pool-table spot, but that pin is a best guess, not checked in-game.
 - Exact spots for the crab building, the Belville house, the merman's island and Max Manhours' cabin.
 - Whether Max Manhours' story leads anywhere. One guide says it has no reward and no confirmed ending.
 - Clips of a giant kraken and an NPC who can't be killed are going around, but nobody has said where or how to find them. We're leaving them off this list until someone does.
