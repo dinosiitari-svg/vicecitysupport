@@ -19,6 +19,11 @@ Set `"status": "confirmed"` only once you've seen it in-game yourself.
 
 ## Pending
 
+### 2026-12-11 00:15 · Easter egg / landmark · "Ghost lady (La Llorona) road, north of Bret's Killtelligence Provisions (Lummox County)"
+- Sources: https://www.gtaboom.com/how-to-trigger-the-gta-6-ghost-lady-in-lummox-county-9d7f (30 Nov), https://holdtoreset.com/where-to-find-the-la-llorona-ghost-in-gta-6/ (upd. 9 Dec); no coordinates
+- Road running north from Bret's Killtelligence Provisions marker near Mount Kalaga; right fork at the railroad crossing north-east of that marker (GTA BOOM). Other reported spots: back roads around Grayson, Sassafras Road near a tunnel (east Lummox County). Hold To Reset says no fixed spot. No Bret's marker in map-markers.json.
+- Suggested category: a landmark/secret category. Page: /gameplay/where-is-the-ghost-lady-in-gta-6/
+
 ### 2026-12-10 18:15 · Landmark / weapon · "St. Lucia Lighthouse ghost ship and Cursed Knife wreck (Little Hardin Island)"
 - Sources: https://www.keengamer.com/articles/guides/gta-6-ghost-ship-walkthrough-and-cursed-knife-location/ (7 Dec), https://gtaculture.com/guides/gta-6-ghosts-paranormal (upd. 7 Dec); no coordinates
 - Lighthouse on the northern tip of Little Hardin Island, north-east Leonida, across the basin south-east of Millport (near Richard Barebone State Park per GTA Culture). Ruined keeper's cottage north-west of it. Cursed Knife in a sunken rowboat somewhere east of the lighthouse (find with metal detector). No Little Hardin or St. Lucia marker in map-markers.json; the existing "Lighthouse" pins are Catalan Key and Lummox County, not this one.

@@ -61,6 +61,7 @@ order: 126
 ## Related guides
 
 - [GTA 6 easter eggs](/gameplay/gta-6-easter-eggs/)
+- [Where is the ghost lady (La Llorona) in GTA 6?](/gameplay/where-is-the-ghost-lady-in-gta-6/)
 - [What is the hidden radio message in GTA 6?](/gameplay/what-is-the-hidden-radio-message-in-gta-6/)
 - [How to swim and dive underwater in GTA 6](/gameplay/how-to-swim-and-dive-underwater-in-gta-6/)
 - [How to find sunken treasure in GTA 6](/gameplay/how-to-find-sunken-treasure-in-gta-6/)

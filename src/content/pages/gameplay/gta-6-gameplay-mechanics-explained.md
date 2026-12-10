@@ -4,7 +4,7 @@ answer: "GTA 6's biggest changes are a reworked wanted system that depends on wi
 description: "Every new GTA 6 gameplay mechanic in one list: wanted system, character switching, driving, carjacking, respawns, money, robberies and more."
 status: verifying
 statusNote: "Collected from Rockstar's interviews and press previews. We're testing each one in-game and will update as we go."
-updated: 2026-12-10
+updated: 2026-12-11
 listType: steps
 listTitle: "New and changed mechanics"
 items:
@@ -292,6 +292,8 @@ items:
     detail: "No drift button: hold the handbrake while turning at speed and counter-steer. The Drifter Elegy at Gellhorn Raceway is the go-to drift car (guides)."
   - title: "The ghost ship"
     detail: "A night-time haunting at St. Lucia Lighthouse on Little Hardin Island: ghostly keepers, a dive for the Cursed Knife and a ghost ship on the horizon (guides)."
+  - title: "The ghost lady"
+    detail: "Drive alone and slowly on Lummox County's back roads between about 1 and 4 AM and a ghostly woman (La Llorona) stalls your car, then haunts it for good (guides)."
 faq:
   - q: "Is GTA 6 more realistic than GTA 5?"
     a: "In several systems, yes: police need witnesses, driving and carjacking were rebuilt, and Jason and Lucia have needs like food and sleep."
@@ -456,6 +458,7 @@ order: 0
 - [The corrupt cops kidnapping in Capri](/gameplay/how-to-trigger-the-corrupt-cops-kidnapping-in-gta-6/)
 - [How to drift](/gameplay/how-to-drift-in-gta-6/)
 - [Where is the ghost ship?](/gameplay/where-is-the-ghost-ship-in-gta-6/)
+- [Where is the ghost lady (La Llorona)?](/gameplay/where-is-the-ghost-lady-in-gta-6/)
 
 ## How we'll update this page
 
