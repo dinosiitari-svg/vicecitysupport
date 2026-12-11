@@ -5,7 +5,7 @@ answer: "GTA 6 is on PlayStation 5 and Xbox Series X|S, released November 19, 20
 description: "GTA 6 platforms confirmed: PS5 and Xbox Series X|S. Is it on PC, PS4, Xbox One or Switch 2? Here's what Rockstar has actually announced."
 status: verified
 lastVerified: 2026-11-13
-updated: 2026-12-06
+updated: 2026-12-11
 listType: locations
 listTitle: "Platform status at launch"
 items:
@@ -20,6 +20,8 @@ faq:
     a: "PlayStation 5 and Xbox Series X|S. No PC, PS4, Xbox One or Switch 2 version has been announced."
   - q: "Is GTA 6 on PC?"
     a: "Not at launch. Rockstar has announced GTA 6 for PS5 and Xbox Series X|S only, with no PC release date."
+  - q: "Do the new Rockstar entries on Steam mean GTA 6 is coming to PC?"
+    a: "No. The blank test apps that appeared on 8–9 December belong to a routine Steam back-end change and point to older Rockstar games, not GTA 6, according to GTA BOOM and Dexerto."
   - q: "Is GTA 6 on PS4 or Xbox One?"
     a: "No. GTA 6 has only been announced for PS5 and Xbox Series X|S."
   - q: "When does GTA 6 come out?"
@@ -41,12 +43,20 @@ sources:
     url: "https://www.yahoo.com/news/us/articles/gta-6-pc-port-developer-181736500.html"
   - label: "PC Games Hardware: fan port reporting 25 fps was online for just an hour (26 Nov)"
     url: "https://www.pcgameshardware.de/GTA-6-Spiel-55239/News/GTA-6-PC-port-reports-25-fps-and-suddenly-goes-offline-1561150/"
+  - label: "GTA BOOM: do the new Rockstar Steam entries mean GTA 6 is coming to PC? (9 Dec)"
+    url: "https://www.gtaboom.com/do-the-new-steam-entries-by-rockstar-mean-gta-6-is-coming-to-pc-soon-not-yet-2285"
+  - label: "Dexerto: GTA 6 PC reveal rumour falls apart after SteamDB listings point to GTA 5 (9 Dec)"
+    url: "https://www.dexerto.com/gta/gta-6-pc-speculation-picks-up-after-rockstar-test-apps-appear-on-steam-3435338/"
 order: 3
 ---
 
 ## PC version rumours
 
 On 22 November 2026 reports picked up a GamesBeat post citing unnamed inside sources, which says Rockstar plans to release GTA 6 on PC in the first three months of 2027. Rockstar and Take-Two have not confirmed this, so treat it as a rumour. Some headlines called it an "official" update; it isn't.
+
+## The Rockstar Steam test apps (8–9 December)
+
+On 8 and 9 December around 45 blank "ValveTestApp" entries showed up in Steam's back end, two of them crediting Rockstar North and Rockstar Toronto. That set off talk of a GTA 6 PC reveal at The Game Awards. It didn't happen: GTA BOOM and Dexerto both found the entries were part of one huge Steam change touching tens of thousands of apps, and they point to older games (one uses GTA IV artwork from 2012 and an old GTA 5 store link). Nothing in them mentions GTA 6. Rockstar still hasn't announced a PC version, date or system requirements.
 
 ## Unofficial PC ports
 

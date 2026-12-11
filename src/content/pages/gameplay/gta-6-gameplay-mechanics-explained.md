@@ -213,7 +213,7 @@ items:
   - title: "Bank robberies: 14 branches and 8 vaults"
     detail: "Small banks open after Chapter 3's Credit Check, vaults after an optional Chapter 4 mission; a vault is only open while a security van is delivering (guides: about $65,000–$205,000 a vault)."
   - title: "Stash bag money glitch"
-    detail: "Dropping and picking up a stash bag while crouched used to raise its value; players report update 1.003.001 (8 Dec) stopped it, though Rockstar's notes don't mention it."
+    detail: "The crouch-drop stash bag glitch stopped working in update 1.003.001 (8 Dec), but a new Hand Over Bag trick between Jason and Lucia reportedly still doubles a bag's value (press reports)."
   - title: "Trains and the metro"
     detail: "Wait at a station, sit down with Triangle/Y, pick a stop on that line and pay by distance; you can skip the ride. Trains brake for things on the tracks (player reports)."
   - title: "Draining the Kalaga Reservoir"
@@ -300,6 +300,8 @@ items:
     detail: "A veteran at the Downtown Vice City memorial starts a two-part clue trail to a bunker on Sharktooth Island and an IAA blacksite, ending in a permanent Focus boost (one press guide)."
   - title: "The Tenebrae Lux secret ending"
     detail: "The JoySystem puzzle game has a hidden ending behind ten notes, two phone codes and a timed final run (fan guide citing Kotaku)."
+  - title: "Bulletproof cars"
+    detail: "A few cars resist gunfire, led by the barbed-wire Devil's Rope Gauntlet in an Ambrosia biker garage; guides disagree on whether tyres are protected too."
 faq:
   - q: "Is GTA 6 more realistic than GTA 5?"
     a: "In several systems, yes: police need witnesses, driving and carjacking were rebuilt, and Jason and Lucia have needs like food and sleep."
@@ -468,6 +470,7 @@ order: 0
 - [Where is the pet cemetery?](/gameplay/where-is-the-pet-cemetery-in-gta-6/)
 - [The Presidential Bunker secret mission](/gameplay/how-to-do-the-presidential-bunker-secret-mission-in-gta-6/)
 - [The Tenebrae Lux secret ending](/gameplay/how-to-get-the-tenebrae-lux-secret-ending-in-gta-6/)
+- [Where to find bulletproof cars](/gameplay/where-to-find-bulletproof-cars-in-gta-6/)
 
 ## How we'll update this page
 

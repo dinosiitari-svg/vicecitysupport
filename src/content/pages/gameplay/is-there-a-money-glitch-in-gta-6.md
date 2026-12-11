@@ -1,13 +1,25 @@
 ---
 question: "Is there a money glitch in GTA 6?"
-answer: "Not one that works right now, going by player and press reports. The stash bag duplication glitch (drop a bag while crouched, pick it up, and its value rises) stopped working with update 1.003.001 on December 8, 2026: the bag now keeps its original value when you pick it back up. The older red barn glitch near Hamlet reportedly stopped working after the November 30 update. Rockstar's patch notes don't mention either fix."
-description: "GTA 6 money glitches: the stash bag duplication glitch was patched in update 1.003.001 (Dec 8), the red barn glitch near Hamlet, and what still works."
+answer: "Yes, reportedly: a new 'Hand Over Bag' glitch is said to work after update 1.003.001. You pass a stash bag between Jason and Lucia from cover and cancel the handover within a second, and the bag's value reportedly doubles each time. The original drop-and-pick-up stash bag glitch stopped working on December 8, 2026, and the red barn glitch near Hamlet stopped after November 30. Rockstar hasn't commented on any of them."
+description: "GTA 6 money glitch after the patch: the Hand Over Bag trick reported to work on 1.003.001, plus the patched stash bag and red barn glitches."
 status: verifying
-statusNote: "From player reports and news articles (20 November – 8 December 2026). Rockstar never mentioned these glitches in its patch notes, and we haven't tested them ourselves."
-updated: 2026-12-09
+statusNote: "From player reports and news articles (20 November – 10 December 2026). Rockstar never mentioned these glitches in its patch notes, and we haven't tested them ourselves."
+updated: 2026-12-11
 listType: steps
-listTitle: "How the stash bag glitch worked (before December 8)"
+listTitle: "How the Hand Over Bag glitch reportedly works (after December 8)"
 items:
+  - title: "Fill a stash bag and get both characters together"
+    detail: "Load a stash bag with marked bills, drugs or jewelry (topping up to the stash limit first gives the biggest return). Stand Jason and Lucia next to the same car, close enough that the bag carrier can take cover against it."
+  - title: "Choose Hand Over Bag"
+    detail: "Hold Right on the D-pad to open the partner menu and pick Hand Over Bag."
+  - title: "Take cover straight away"
+    detail: "Immediately press the cover button (R1 on PS5) so your character ducks against the car."
+  - title: "Pick Hand Over Bag again mid-animation"
+    detail: "As the bag starts coming off the shoulder, open the menu again and choose Hand Over Bag a second time. VICE says the window is only a second or two; if the option has gone, you were too slow. If it worked, the bag's value doubles."
+  - title: "Repeat, then sell at a fence"
+    detail: "Repeat for more doublings, then sell it. See [where the fences are](/gameplay/where-are-the-fences-in-gta-6/). No cap has been reported yet."
+  - title: "Old method: patched on December 8"
+    detail: "Since update 1.003.001, dropping a stash bag while crouched and picking it back up no longer raises its value. The steps below are kept for reference."
   - title: "Patched on December 8: what happens now"
     detail: "Since update 1.003.001 you can still drop a stash bag and pick it back up, but the cash, drugs or jewelry inside stays at the same value. Players and outlets including VICE and ComicBook reported this on December 8."
   - title: "Get a stash bag with loot in it"
@@ -24,13 +36,15 @@ items:
     detail: "Take it to a fence. See [where the fences are](/gameplay/where-are-the-fences-in-gta-6/)."
 faq:
   - q: "Does the GTA 6 money glitch still work?"
-    a: "No, according to reports from December 8. The stash bag glitch survived the November 30 update but stopped working after update 1.003.001 on December 8. One aggregator says Insider Gaming retested it on Xbox Series X and it no longer duplicated. A few players still claim it works, but most tests say it doesn't."
+    a: "The original one doesn't: the crouch-drop stash bag glitch survived the November 30 update but stopped working after update 1.003.001 on December 8. A different method, the Hand Over Bag trick, was reported working on December 9 and 10 by VICE, Power Up Gaming and VGTimes. It's timing-based, so expect a few failed tries."
+  - q: "Are there other money glitches after the patch?"
+    a: "Power Up Gaming (December 9) describes two more, which we haven't seen confirmed elsewhere: a trunk trick where saving and reloading with a cash bag in your car's trunk reportedly leaves two bags, and a car duplication using two garages and the Scooter Bros delivery app to copy an expensive registered car, then selling the copy at a Pay 'n' Spray. Treat both as unconfirmed."
   - q: "Did Rockstar say it fixed the glitch?"
     a: "No. Rockstar's December 8 patch notes list mission, autosave and graphics fixes, but don't mention the stash bag glitch. The fix was found by players after installing the update."
   - q: "Do I lose the money I made with the glitch?"
     a: "No reports say so. The patch stops new duplication; nobody has reported cash being taken from existing saves."
   - q: "Is there a new money glitch?"
-    a: "Players are looking for one, but no replacement had been widely confirmed as of December 9. For legit ways to earn, see [how to make money in GTA 6](/gameplay/how-to-make-money-in-gta-6/)."
+    a: "Yes, the Hand Over Bag trick above, reported from December 9. Rockstar hasn't said anything about it, and it could be patched in the next update. For legit ways to earn, see [how to make money in GTA 6](/gameplay/how-to-make-money-in-gta-6/)."
   - q: "Does the red barn money glitch near Hamlet still work?"
     a: "Probably not. In the first week players looted a red barn north-east of Hamlet (South Vice-Dale County): cocaine from the office and a cash bag from the van inside, put the bags in the car trunk, made a manual save, reloaded and went back, because the loot came back after every reload. Guides put it at roughly $8,000–$11,000 a trip. Since Update 1.003 (November 30), Reddit players report the loot no longer comes back. Rockstar's patch notes don't mention it."
   - q: "How much money could you make with the glitch?"
@@ -40,6 +54,10 @@ faq:
   - q: "Is the BuckMe bank capped?"
     a: "One report says the BuckMe app has a $2 million limit later in the story, so you can't bank unlimited cash. See [how to open a bank account](/gameplay/how-to-open-a-bank-account-in-gta-6/)."
 sources:
+  - label: "VICE: GTA 6 money glitch after patch, how to duplicate money (Dec 9, 2026)"
+    url: "https://www.vice.com/en/article/gta-6-money-glitch-after-patch/"
+  - label: "Power Up Gaming: GTA 6 new money glitch that still works after patch (Dec 9, 2026)"
+    url: "https://powerupgaming.co.uk/2026/12/09/gta-6-new-money-glitch-that-still-works-after-patch/"
   - label: "VICE: GTA 6 money glitch removed in update 1.003.001 (Dec 8, 2026)"
     url: "https://www.vice.com/en/article/gta-6-update-1-003-001-money-glitch/"
   - label: "ComicBook: new GTA 6 update removed the infinite money glitch (Dec 8, 2026)"
@@ -62,7 +80,9 @@ order: 88
 - Whether the stash bag glitch is gone on every platform and every kind of loot. Most reports say yes; a few players still claim it works.
 - Whether Rockstar will ever comment. The fix isn't in the December 8 patch notes.
 - Whether the red barn glitch is really gone for everyone. Only player reports say so.
-- Whether any new money glitch works after 1.003.001. We'll add one here only once several sources report it.
+- Whether the Hand Over Bag trick works on Xbox as well as PS5. VICE only gives PS5 buttons.
+- Whether the Hand Over Bag trick has a cap, like the old glitch did at roughly $270,000–$330,000 a bag.
+- The trunk reload and Scooter Bros car duplication tricks. Only one outlet describes them.
 
 ## Related guides
 

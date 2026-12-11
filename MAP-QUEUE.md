@@ -19,6 +19,12 @@ Set `"status": "confirmed"` only once you've seen it in-game yourself.
 
 ## Pending
 
+### 2026-12-11 18:15 · Vehicle spawn · "Bulletproof cars: Devil's Rope Gauntlet (Hog Stars Garage, Ambrosia) and Bourbon Windsor (Sound4Sound Studio, Stockyard)"
+- Sources: https://www.vice.com/en/article/gta-6-bulletproof-car-location/ (7 Dec), https://www.keengamer.com/articles/guides/gta-6-all-bulletproof-car-locations-and-how-to-get-them/ (7 Dec), https://alcasthq.com/gta-6-bulletproof-cars/ (10 Dec); no coordinates
+- Gauntlet: Hog Stars Garage (Final Chapter biker hideout) on Acacia Street, Ambrosia, directly behind Big Joe's Car Wash, just north of Ambrosia's Pay 'n' Spray. No Hog Stars, Big Joe's or Ambrosia Pay 'n' Spray marker in map-markers.json.
+- Windsor: Sound4Sound Studio (San4San hideout), Stockyard, north Vice City. No studio marker; Stockyard shop markers are nearby but don't pin the building.
+- Suggested category: a vehicle-spawn category. Page: /gameplay/where-to-find-bulletproof-cars-in-gta-6/
+
 ### 2026-12-11 12:15 · Secret / landmark · "Presidential bunker (Sharktooth Island) and IAA blacksite hatch (Grassrivers)"
 - Source: https://www.windowscentral.com/gaming/how-to-start-and-complete-the-gta-6-presidential-bunker-and-brainwashing-secret-mission-to-get-a-permanent-max-focus-boost (10 Dec); no coordinates
 - Start: veteran Jose Bermudez at the memorial in Downtown Vice City; his apartment is in Little Cuba (second floor, Cuban flag outside).
