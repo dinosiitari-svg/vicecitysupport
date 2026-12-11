@@ -4,7 +4,7 @@ answer: "GTA 6's biggest changes are a reworked wanted system that depends on wi
 description: "Every new GTA 6 gameplay mechanic in one list: wanted system, character switching, driving, carjacking, respawns, money, robberies and more."
 status: verifying
 statusNote: "Collected from Rockstar's interviews and press previews. We're testing each one in-game and will update as we go."
-updated: 2026-12-11
+updated: 2026-12-12
 listType: steps
 listTitle: "New and changed mechanics"
 items:
@@ -302,6 +302,8 @@ items:
     detail: "The JoySystem puzzle game has a hidden ending behind ten notes, two phone codes and a timed final run (fan guide citing Kotaku)."
   - title: "Bulletproof cars"
     detail: "A few cars resist gunfire, led by the barbed-wire Devil's Rope Gauntlet in an Ambrosia biker garage; guides disagree on whether tyres are protected too."
+  - title: "The secret prison tunnel"
+    detail: "A shed north of Leonida State Prison hides an escape tunnel with the unique Convict Katalinga .50 pistol and clues to a coded garage holding a Stallion (guides)."
 faq:
   - q: "Is GTA 6 more realistic than GTA 5?"
     a: "In several systems, yes: police need witnesses, driving and carjacking were rebuilt, and Jason and Lucia have needs like food and sleep."
@@ -471,6 +473,7 @@ order: 0
 - [The Presidential Bunker secret mission](/gameplay/how-to-do-the-presidential-bunker-secret-mission-in-gta-6/)
 - [The Tenebrae Lux secret ending](/gameplay/how-to-get-the-tenebrae-lux-secret-ending-in-gta-6/)
 - [Where to find bulletproof cars](/gameplay/where-to-find-bulletproof-cars-in-gta-6/)
+- [How to find the secret prison tunnel](/gameplay/how-to-find-the-secret-prison-tunnel-in-gta-6/)
 
 ## How we'll update this page
 

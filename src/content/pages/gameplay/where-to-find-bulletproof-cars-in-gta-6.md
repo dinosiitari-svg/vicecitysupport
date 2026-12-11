@@ -54,6 +54,7 @@ order: 131
 
 ## Related guides
 
+- [How to find the secret prison tunnel (Stallion garage code)](/gameplay/how-to-find-the-secret-prison-tunnel-in-gta-6/)
 - [How to steal and keep cars](/gameplay/how-to-steal-and-keep-cars-in-gta-6/)
 - [How to find rare cars](/gameplay/how-to-find-rare-cars-in-gta-6/)
 - [How golden cars work](/gameplay/how-do-golden-cars-work-in-gta-6/)

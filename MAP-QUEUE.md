@@ -19,6 +19,11 @@ Set `"status": "confirmed"` only once you've seen it in-game yourself.
 
 ## Pending
 
+### 2026-12-12 00:15 · Secret / vehicle spawn · "Secret prison tunnel shed and Anthony's Auto Repair (Stallion garage)"
+- Sources: https://www.gfinityesports.com/article/gta-6-how-to-find-the-secret-prison-tunnel-safe-code-rewards (2 Dec, upd. 8 Dec), https://www.gamingdeputy.com/france/gta-6-tunnel-secret-prison-code-coffre/ (2 Dec); no coordinates
+- Shed: small shed just north of Leonida State Prison, northeast of Capri, next to the Emerald River. A gtadb "Prison" marker (L527, Kelly County) exists but "just north" is not precise enough to pin the shed.
+- Garage: Anthony's Auto Repair, a small house just west of Ambrosia; keypad 120113, Classique Emancipator Stallion inside. No Anthony's marker in map-markers.json.
+
 ### 2026-12-11 18:15 · Vehicle spawn · "Bulletproof cars: Devil's Rope Gauntlet (Hog Stars Garage, Ambrosia) and Bourbon Windsor (Sound4Sound Studio, Stockyard)"
 - Sources: https://www.vice.com/en/article/gta-6-bulletproof-car-location/ (7 Dec), https://www.keengamer.com/articles/guides/gta-6-all-bulletproof-car-locations-and-how-to-get-them/ (7 Dec), https://alcasthq.com/gta-6-bulletproof-cars/ (10 Dec); no coordinates
 - Gauntlet: Hog Stars Garage (Final Chapter biker hideout) on Acacia Street, Ambrosia, directly behind Big Joe's Car Wash, just north of Ambrosia's Pay 'n' Spray. No Hog Stars, Big Joe's or Ambrosia Pay 'n' Spray marker in map-markers.json.
