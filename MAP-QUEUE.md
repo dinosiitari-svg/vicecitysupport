@@ -19,6 +19,13 @@ Set `"status": "confirmed"` only once you've seen it in-game yourself.
 
 ## Pending
 
+### 2026-12-11 12:15 · Secret / landmark · "Presidential bunker (Sharktooth Island) and IAA blacksite hatch (Grassrivers)"
+- Source: https://www.windowscentral.com/gaming/how-to-start-and-complete-the-gta-6-presidential-bunker-and-brainwashing-secret-mission-to-get-a-permanent-max-focus-boost (10 Dec); no coordinates
+- Start: veteran Jose Bermudez at the memorial in Downtown Vice City; his apartment is in Little Cuba (second floor, Cuban flag outside).
+- Bunker: Sharktooth Island, just north of Waning Sands (swim from Waning Sands' northernmost point); door on the island's north side over the mound. No Sharktooth Island marker in map-markers.json.
+- Blacksite: hatch in the trees in Grassrivers, south of the gun shop (not the main entrance). Gun shop not identified.
+- Suggested category: a landmark/secret category. Page: /gameplay/how-to-do-the-presidential-bunker-secret-mission-in-gta-6/
+
 ### 2026-12-11 06:15 · Easter egg / landmark · "Pet cemetery and Benson Real Estate office (Grayson, Lummox County)"
 - Sources: https://holdtoreset.com/where-to-find-the-pet-cemetery-easter-egg-in-gta-6/ (upd. 9 Dec), https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-black-cat-pet-cemetery-mystery-solution/ (8 Dec); no coordinates
 - Cemetery: clearing in the woods on the south edge of Grayson, near State Road/Route 73, reached by a trail from the Benson Real Estate office on Grayson's main road. Grayson is on San Malo Bay (north-west vs south-west Lummox County disputed). No Grayson or Benson marker in map-markers.json.

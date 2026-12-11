@@ -4,7 +4,7 @@ answer: "GTA 6 has 4 playable video games: Tenebrae Lux, Street Trash III and Ti
 description: "All 4 playable video games in GTA 6: the 3 JoySystem console games, the Bang For Your Buck arcade machine, 100% requirements and the Stick Fiddler trophy."
 status: verifying
 statusNote: "From a launch-week guide that's unclear on the exact 100% and trophy requirements. We're checking in-game."
-updated: 2026-11-20
+updated: 2026-12-11
 listType: locations
 listTitle: "All playable video games"
 checklist: true
@@ -36,3 +36,4 @@ order: 15
 - [How many collectibles are in GTA 6?](/collectibles/how-many-collectibles-are-in-gta-6/)
 - [All magazines, books and comics](/collectibles/all-magazines-books-comics-locations/)
 - [Best order to collect everything](/collectibles/best-order-to-collect-everything/)
+- [How to get the Tenebrae Lux secret ending](/gameplay/how-to-get-the-tenebrae-lux-secret-ending-in-gta-6/)

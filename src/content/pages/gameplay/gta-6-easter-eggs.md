@@ -165,6 +165,8 @@ order: 28
 
 ## Related guides
 
+- [The Presidential Bunker secret mission](/gameplay/how-to-do-the-presidential-bunker-secret-mission-in-gta-6/)
+- [The Tenebrae Lux secret ending](/gameplay/how-to-get-the-tenebrae-lux-secret-ending-in-gta-6/)
 - [Secret missions that boost your stats](/gameplay/which-missions-increase-stats-in-gta-6/)
 - [Where is the UFO in GTA 6?](/gameplay/where-is-the-ufo-in-gta-6/)
 - [Where is the ghost ship in GTA 6?](/gameplay/where-is-the-ghost-ship-in-gta-6/)

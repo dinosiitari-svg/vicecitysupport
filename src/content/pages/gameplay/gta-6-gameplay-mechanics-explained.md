@@ -296,6 +296,10 @@ items:
     detail: "Drive alone and slowly on Lummox County's back roads between about 1 and 4 AM and a ghostly woman (La Llorona) stalls your car, then haunts it for good (guides)."
   - title: "The pet cemetery"
     detail: "A black ghost cat in Grayson leads you, after 9 PM, from the Benson Real Estate office to a hidden pet cemetery where you bring it back to life (guides)."
+  - title: "The Presidential Bunker secret"
+    detail: "A veteran at the Downtown Vice City memorial starts a two-part clue trail to a bunker on Sharktooth Island and an IAA blacksite, ending in a permanent Focus boost (one press guide)."
+  - title: "The Tenebrae Lux secret ending"
+    detail: "The JoySystem puzzle game has a hidden ending behind ten notes, two phone codes and a timed final run (fan guide citing Kotaku)."
 faq:
   - q: "Is GTA 6 more realistic than GTA 5?"
     a: "In several systems, yes: police need witnesses, driving and carjacking were rebuilt, and Jason and Lucia have needs like food and sleep."
@@ -462,6 +466,8 @@ order: 0
 - [Where is the ghost ship?](/gameplay/where-is-the-ghost-ship-in-gta-6/)
 - [Where is the ghost lady (La Llorona)?](/gameplay/where-is-the-ghost-lady-in-gta-6/)
 - [Where is the pet cemetery?](/gameplay/where-is-the-pet-cemetery-in-gta-6/)
+- [The Presidential Bunker secret mission](/gameplay/how-to-do-the-presidential-bunker-secret-mission-in-gta-6/)
+- [The Tenebrae Lux secret ending](/gameplay/how-to-get-the-tenebrae-lux-secret-ending-in-gta-6/)
 
 ## How we'll update this page
 
