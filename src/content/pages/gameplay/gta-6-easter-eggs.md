@@ -1,10 +1,10 @@
 ---
 question: "What are the best easter eggs in GTA 6?"
-answer: "The biggest find so far is a hidden puzzle that opens a portal back to the 2002 Vice City and unlocks Tommy Vercetti's shirt, followed by a secret night-time mission in Port Gellhorn that sends you to Hell to fight Satan. Players also found a UFO abduction in Kelly County, a green street-racer car in a garage on Vespucci Island that nods to The Fast and the Furious, a bird's nest on a tall tower whose eggs you can throw for a short cutscene, a possible cameo by Rockstar co-founder Sam Houser in a Chapter 3 mission, a boat near Jason's house whose GPS shows Los Santos, a skunk ape sighting in the Keys, a giant mutant crab in Gullet Marsh, a farmer who turns into a red-skinned monster in a strawberry side quest, a 'simulation' conspiracy hideout in a Belville garage, a merman on an island in the Keys, a four-horse statue puzzle that opens a ritual room at Lake Tallaloko, a massacre mystery on Belpoint Island, and smaller finds like a Mount Chiliad conversation, a possible South Park bar in Hamlet, a jet-ski rescue dog, a Dexter-style apartment, Arthur Morgan's cowboy hat at a Port Gellhorn yard sale, a haunted hotel for sale in Crosstown, a ghost ship off a haunted lighthouse on Little Hardin Island, an Undead Nightmare painting on the Rialto Islands and four Ninja Turtles at the end of a storm drain."
+answer: "The biggest find so far is a hidden puzzle that opens a portal back to the 2002 Vice City and unlocks Tommy Vercetti's shirt, followed by a secret night-time mission in Port Gellhorn that sends you to Hell to fight Satan. Players also found a UFO abduction in Kelly County, a green street-racer car in a garage on Vespucci Island that nods to The Fast and the Furious, a bird's nest on a tall tower whose eggs you can throw for a short cutscene, a possible cameo by Rockstar co-founder Sam Houser in a Chapter 3 mission, a boat near Jason's house whose GPS shows Los Santos, a skunk ape sighting in the Keys, a giant mutant crab in Gullet Marsh, a farmer who turns into a red-skinned monster in a strawberry side quest, a 'simulation' conspiracy hideout in a Belville garage, a merman on an island in the Keys, a four-horse statue puzzle that opens a ritual room at Lake Tallaloko, a massacre mystery on Belpoint Island, and smaller finds like a Mount Chiliad conversation, a possible South Park bar in Hamlet, a jet-ski rescue dog, a Dexter-style apartment, Arthur Morgan's cowboy hat at a Port Gellhorn yard sale, a haunted hotel for sale in Crosstown, a ghost ship off a haunted lighthouse on Little Hardin Island, a black ghost cat in Grayson that leads to a hidden pet cemetery, an Undead Nightmare painting on the Rialto Islands and four Ninja Turtles at the end of a storm drain."
 description: "GTA 6 easter eggs players have found so far: the Vice City portal, the UFO, the Fast and Furious car, the giant crab, the 'Red Hulk' farmer, the simulation house, the merman and the 'Little Sam' cameo."
 status: verifying
 statusNote: "All player reports picked up by the press in launch week. Rockstar hasn't commented, and we haven't checked them in-game yet."
-updated: 2026-12-10
+updated: 2026-12-11
 listType: steps
 listTitle: "Easter eggs found so far"
 items:
@@ -60,6 +60,8 @@ items:
     detail: "Football fans spotted a collectible card of 'León Correo', a long-haired forward with a headband who plays for Vice City Club de Fútbol and looks a lot like a young Lionel Messi. Players report three versions: gold in a villa on the south-east of Capri (top floor, a couple of houses north of the helipad along the southern road), dusty pink in the Waterfront Suites complex on Washington Island, and silver in a residential complex near Peacock Bay. Shared on X from 27 November; Rockstar hasn't said who it's based on."
   - title: "A ghost ship (St. Lucia Lighthouse, Little Hardin Island)"
     detail: "At night, two ghostly lighthouse keepers replay a deadly fight at the top of St. Lucia Lighthouse. Follow the clues they leave, dive east of the island at about 1:30 AM for the glowing Cursed Knife, then look out to sea before dawn to spot a green ghost ship. Steps are in our ghost ship guide, linked below."
+  - title: "A ghost cat and a pet cemetery (Grayson)"
+    detail: "Spot a black cat twice in Grayson, Lummox County, and it vanishes in a puff of smoke. After 9 PM the Benson Real Estate office opens; follow the cat from there to a hidden pet cemetery in the woods south of town and light the last candle to bring it back to life. Rewards are a WAiNK entry and a Zombie Deer tattoo. Steps are in our pet cemetery guide, linked below."
   - title: "A hidden voice on the radio"
     detail: "About 1:48 into Michael Bibi's 'Rhythm of the Night' on CircoLoco Records, a distorted voice describes marshes, broken signs, a vanishing lighthouse and a town under the grass. Players started hunting for it on 7 December and nobody has solved it yet. More in our radio message guide, linked in the FAQ."
   - title: "A Liberty City ship in Millport"
@@ -83,7 +85,11 @@ faq:
     a: "A creepy voice hidden in a song on the CircoLoco Records station that seems to describe a secret town. It's unsolved. See our [hidden radio message guide](/gameplay/what-is-the-hidden-radio-message-in-gta-6/)."
   - q: "Is there a ghost ship in GTA 6?"
     a: "Yes, according to player guides. It appears off St. Lucia Lighthouse on Little Hardin Island after a night-time ghost scene and a dive for the Cursed Knife. See our [ghost ship guide](/gameplay/where-is-the-ghost-ship-in-gta-6/)."
+  - q: "Is there a pet cemetery in GTA 6?"
+    a: "Yes, according to player guides. It's hidden in the woods south of Grayson in Lummox County, and a black ghost cat leads you there. See our [pet cemetery guide](/gameplay/where-is-the-pet-cemetery-in-gta-6/)."
 sources:
+  - label: "Hold To Reset: where to find the pet cemetery easter egg in GTA 6 (upd. 9 Dec)"
+    url: "https://holdtoreset.com/where-to-find-the-pet-cemetery-easter-egg-in-gta-6/"
   - label: "KeenGamer: GTA 6 ghost ship walkthrough and Cursed Knife location (7 Dec)"
     url: "https://www.keengamer.com/articles/guides/gta-6-ghost-ship-walkthrough-and-cursed-knife-location/"
   - label: "Dexerto: mysterious GTA 6 Liberty City discovery sparks DLC and GTA 4 remake theories (9 Dec)"
@@ -162,6 +168,7 @@ order: 28
 - [Secret missions that boost your stats](/gameplay/which-missions-increase-stats-in-gta-6/)
 - [Where is the UFO in GTA 6?](/gameplay/where-is-the-ufo-in-gta-6/)
 - [Where is the ghost ship in GTA 6?](/gameplay/where-is-the-ghost-ship-in-gta-6/)
+- [Where is the pet cemetery in GTA 6?](/gameplay/where-is-the-pet-cemetery-in-gta-6/)
 - [Where is Bigfoot in GTA 6?](/gameplay/where-is-bigfoot-in-gta-6/)
 - [How to find the secret Hell mission](/gameplay/how-to-find-the-hell-mission-in-gta-6/)
 - [How to start the secret Capri Cops mission](/gameplay/how-to-start-the-secret-capri-cops-mission-in-gta-6/)

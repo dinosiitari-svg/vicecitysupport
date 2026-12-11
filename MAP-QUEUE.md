@@ -19,6 +19,11 @@ Set `"status": "confirmed"` only once you've seen it in-game yourself.
 
 ## Pending
 
+### 2026-12-11 06:15 · Easter egg / landmark · "Pet cemetery and Benson Real Estate office (Grayson, Lummox County)"
+- Sources: https://holdtoreset.com/where-to-find-the-pet-cemetery-easter-egg-in-gta-6/ (upd. 9 Dec), https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-black-cat-pet-cemetery-mystery-solution/ (8 Dec); no coordinates
+- Cemetery: clearing in the woods on the south edge of Grayson, near State Road/Route 73, reached by a trail from the Benson Real Estate office on Grayson's main road. Grayson is on San Malo Bay (north-west vs south-west Lummox County disputed). No Grayson or Benson marker in map-markers.json.
+- Suggested category: a landmark/secret category. Page: /gameplay/where-is-the-pet-cemetery-in-gta-6/
+
 ### 2026-12-11 00:15 · Easter egg / landmark · "Ghost lady (La Llorona) road, north of Bret's Killtelligence Provisions (Lummox County)"
 - Sources: https://www.gtaboom.com/how-to-trigger-the-gta-6-ghost-lady-in-lummox-county-9d7f (30 Nov), https://holdtoreset.com/where-to-find-the-la-llorona-ghost-in-gta-6/ (upd. 9 Dec); no coordinates
 - Road running north from Bret's Killtelligence Provisions marker near Mount Kalaga; right fork at the railroad crossing north-east of that marker (GTA BOOM). Other reported spots: back roads around Grayson, Sassafras Road near a tunnel (east Lummox County). Hold To Reset says no fixed spot. No Bret's marker in map-markers.json.

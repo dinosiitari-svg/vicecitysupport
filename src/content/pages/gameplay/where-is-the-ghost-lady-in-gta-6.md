@@ -36,7 +36,7 @@ faq:
   - q: "Is the ghost lady always on the same road?"
     a: "Guides disagree. GTA BOOM and NoobFeed give a most reliable road north of Bret's marker. Hold To Reset says there's no fixed spot, and games.gg says no exact location has been confirmed."
   - q: "Are there other ghosts in Lummox County?"
-    a: "Guides also mention a black ghost cat in Grayson that leads to a hidden pet cemetery. Separately, a ghost ship appears off St. Lucia Lighthouse in north-east Leonida."
+    a: "Guides also mention a black ghost cat in Grayson that leads to a hidden pet cemetery (see our [pet cemetery guide](/gameplay/where-is-the-pet-cemetery-in-gta-6/)). Separately, a ghost ship appears off St. Lucia Lighthouse in north-east Leonida."
 sources:
   - label: "GTA BOOM: how to trigger the GTA 6 ghost lady in Lummox County (30 Nov)"
     url: "https://www.gtaboom.com/how-to-trigger-the-gta-6-ghost-lady-in-lummox-county-9d7f"
@@ -61,6 +61,7 @@ order: 127
 ## Related guides
 
 - [Where is the ghost ship in GTA 6?](/gameplay/where-is-the-ghost-ship-in-gta-6/)
+- [Where is the pet cemetery in GTA 6?](/gameplay/where-is-the-pet-cemetery-in-gta-6/)
 - [GTA 6 easter eggs](/gameplay/gta-6-easter-eggs/)
 - [Where is Bigfoot in GTA 6?](/gameplay/where-is-bigfoot-in-gta-6/)
 - [Where is the UFO in GTA 6?](/gameplay/where-is-the-ufo-in-gta-6/)

@@ -4,7 +4,7 @@ answer: "Yes, jointly. GTA 6 launched with a Metacritic score of 99, which ties 
 description: "GTA 6 scored 99 on Metacritic, tying Ocarina of Time as the highest-rated game ever and beating GTA IV. Every major review score in one place."
 status: verifying
 statusNote: "Review aggregate scores can still move as more reviews are added. Figures are from launch-day reporting on 18 November 2026; we'll update if the score changes."
-updated: 2026-11-18
+updated: 2026-12-11
 listType: locations
 listTitle: "Records GTA 6 set or matched at launch"
 items:
@@ -14,6 +14,8 @@ items:
     detail: "Ahead of GTA IV (98) and GTA V, GTA III and Red Dead Redemption 2 (all 97)."
   - title: "Highest-rated game of 2026"
     detail: "The top Metacritic score of the year so far."
+  - title: "Game of the Year at The Game Awards 2026"
+    detail: "On 10 December it won Game of the Year and seven other awards, losing only Best Art Direction (press winners lists). Full results are on our Game of the Year page, linked below."
   - title: "No mixed or negative reviews"
     detail: "Every review counted at launch was positive, giving it Metacritic's Universal Acclaim label."
   - title: "Perfect scores from most major outlets"
@@ -47,5 +49,6 @@ Only one game had ever reached 99 on Metacritic before, and it did so in 1998. P
 
 ## Related guides
 
+- [Did GTA 6 win Game of the Year?](/launch/did-gta-6-win-game-of-the-year/)
 - [New gameplay mechanics in GTA 6](/gameplay/gta-6-gameplay-mechanics-explained/)
 - [Beginner tips for your first hours](/gameplay/gta-6-tips-for-beginners/)
