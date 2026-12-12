@@ -3,8 +3,8 @@ question: "How do you lose the cops in GTA 6?"
 answer: "Get out of the officers' sight, then make the description they have of you wrong: switch cars, change your outfit or put on a mask, stash the weapon they saw and split Jason and Lucia up. Then leave the search zone on the map and stay out of it. Shooting back usually makes it worse."
 description: "How to lose the cops in GTA 6: break line of sight, hide, change car and clothes, leave the search zone, and what makes a chase harder to escape."
 status: verifying
-statusNote: "From launch-week guides (Beebom, KeenGamer, Gfinity, Dexerto, 19–23 November 2026). We're checking each tip in-game."
-updated: 2026-12-04
+statusNote: "From launch-week guides (Beebom, KeenGamer, Gfinity, Dexerto, 19–23 November 2026) plus player tricks reported in December. We're checking each tip in-game."
+updated: 2026-12-12
 listType: steps
 listTitle: "How to lose a wanted level"
 items:
@@ -12,6 +12,8 @@ items:
     detail: "Turn into alleys and narrow streets, or put buildings between you and the officers. In the countryside, woods and bushes work. Once they lose sight of you, the stars start flashing."
   - title: "Hide instead of running if you can"
     detail: "In a parked car you can duck down (hold Circle on PS5, B on Xbox). On foot, ladders and unlocked doors get you out of view fast. Gfinity says the player arrow changes colour to show when you're hidden."
+  - title: "Try the back of a parked van"
+    detail: "A trick spread on X and YouTube (1-UPGaming, @GTAVI_Countdown) on 8–9 December: climb into the rear of a parked van, shut the doors and wait. Officers reportedly walk past without checking. It doesn't work for everyone, and police who see you get in may shoot the van, so break line of sight first."
   - title: "Check where the officers are"
     detail: "Police don't show on the minimap any more. Use Focus to spot nearby officers before you leave cover."
   - title: "Ditch or respray the car"
@@ -27,6 +29,10 @@ items:
 faq:
   - q: "What do the circles around the minimap arrow mean when you're wanted?"
     a: "GamesFuze (30 November) breaks it down: a white circle with a black pointer means police can see you and are chasing; a grey circle with a white pointer means they're searching but can't see you; a grey circle with a black pointer means you're hidden, for example in a vehicle or a bush. Outside a chase, white rings show how much noise you're making. One source so far, so treat the colours as unconfirmed."
+  - q: "Can you hide underwater or on a motorbike?"
+    a: "The Tab (8 December) suggests diving to the bottom of the sea or a swamp to stay out of sight, or using a fast motorbike on small back roads to break line of sight, with the warning that you're exposed to gunfire on a bike. Both are unconfirmed tips."
+  - q: "Is there a glitch that stops police reporting crimes?"
+    a: "A reported [god mode glitch](/gameplay/is-there-a-god-mode-glitch-in-gta-6/) makes you invincible and reportedly stops NPCs reporting robberies, but it disables your phone, missions and saving until you turn it off."
   - q: "Does shooting give away your position during a search?"
     a: "Reportedly yes. Firing an unsuppressed gun inside the search area pulls the search towards you. Hold fire, or use a suppressor, until you're clear. See [how stealth works](/gameplay/how-does-stealth-work-in-gta-6/)."
   - q: "Does killing cops make it harder to lose them?"
@@ -42,6 +48,10 @@ faq:
   - q: "Can you bribe the police in GTA 6?"
     a: "None of the guides we read mention bribes. At one star, aiming at an officer who hasn't drawn yet can give you an option to defuse things."
 sources:
+  - label: "Power Up Gaming: players discover they can evade police by hiding inside vans (9 December 2026)"
+    url: "https://powerupgaming.co.uk/2026/12/09/gta-6-players-discover-they-can-evade-police-by-hiding-inside-vans/"
+  - label: "The Tab: six ways to lose the police in GTA 6 with a high wanted level (8 December 2026)"
+    url: "https://thetab.com/2026/12/08/six-foolproof-ways-to-lose-the-police-in-gta-6-when-you-have-a-high-wanted-level"
   - label: "GamesFuze: GTA 6 best secret mechanics to improve your gameplay (30 November 2026)"
     url: "https://gamesfuze.com/guides/gta-6-best-secret-mechanics-to-improve-your-gameplay/"
   - label: "Beebom: how to lose cops in GTA 6 and avoid getting busted"
@@ -58,6 +68,7 @@ order: 84
 ## What isn't confirmed yet
 
 - Whether a respray is done at Pay 'n' Spray, a mod shop or both. Guides disagree.
+- The van hiding trick: some players couldn't reproduce it.
 - Ducking in a parked car, the hidden-arrow colour change and the police dog tracking each come from one guide.
 - How long a search zone lasts before it clears.
 
@@ -67,4 +78,5 @@ order: 84
 - [How to get a mask](/gameplay/how-to-get-a-mask-in-gta-6/)
 - [How to lower your criminal profile](/gameplay/how-to-lower-your-criminal-profile-in-gta-6/)
 - [How robberies work](/gameplay/how-do-robberies-work-in-gta-6/)
+- [Is there a god mode glitch?](/gameplay/is-there-a-god-mode-glitch-in-gta-6/)
 - [All GTA 6 gameplay mechanics](/gameplay/gta-6-gameplay-mechanics-explained/)

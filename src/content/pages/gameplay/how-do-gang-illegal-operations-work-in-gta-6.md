@@ -4,7 +4,7 @@ answer: "Illegal Operations are gang-run sites you can rob over and over. Launch
 description: "GTA 6 gang Illegal Operations explained: all 9 gang groups, how to find and rob 39 sites, selling drugs to fences, heat, and the Pest Control trophy."
 status: verifying
 statusNote: "Based on launch-day player guides. Counts and trophy rules not yet checked by us in-game."
-updated: 2026-11-23
+updated: 2026-12-12
 listType: steps
 listTitle: "How to rob a gang Illegal Operation"
 items:
@@ -31,9 +31,13 @@ faq:
     a: "Rob one Illegal Operation from each gang. One guide says Other Criminals counts as one of the gangs; another doesn't say. To be safe, do at least one from all nine groups."
   - q: "How much money do Illegal Operations pay?"
     a: "No dollar figures are published yet. The map shows a take value for each site, and one 100% checklist reportedly needs $100,000 of drugs sold to fences."
+  - q: "Can you get the police to clear a gang hideout for you?"
+    a: "A trick reported by GamePro (8 December, from a post on X): throw a grenade or sticky bomb onto an empty part of the yellow hideout area, away from the gang members. Police come to check the bang, spot the armed gang and chase them off, and you can then walk in and loot the site. GamePro says the explosion itself gives no wanted stars. Results are mixed: some players say police seal the area off instead, and officers will tell you to leave if you stand too close."
   - q: "Do gangs come after you for robbing them?"
     a: "None of the guides we read mention gang revenge. If players report it, we'll add it here."
 sources:
+  - label: "GamePro: use the police as accomplices to rob gang hideouts (German, 8 December 2026)"
+    url: "https://www.gamepro.de/artikel/wie-die-cops-in-gta-6-euch-beim-ausrauben-helfen,3464592.html"
   - label: "KeenGamer: how to rob Illegal Operations, all 9 gangs and Pest Control"
     url: "https://www.keengamer.com/articles/guides/how-to-rob-illegal-operations-in-gta-6-all-9-gangs-and-the-pest-control-trophy/"
   - label: "EGamers: GTA 6 gang operations guide"
@@ -47,6 +51,7 @@ order: 24
 
 ## What isn't confirmed yet
 
+- Whether the grenade trick to get police to clear a hideout still works reliably; reports are mixed.
 - How long a site takes to restock after you rob it.
 - Whether Other Criminals definitely counts toward Pest Control.
 - Real payouts per site, and when Illegal Operations first appear in the story.
