@@ -304,6 +304,8 @@ items:
     detail: "A few cars resist gunfire, led by the barbed-wire Devil's Rope Gauntlet in an Ambrosia biker garage; guides disagree on whether tyres are protected too."
   - title: "The secret prison tunnel"
     detail: "A shed north of Leonida State Prison hides an escape tunnel with the unique Convict Katalinga .50 pistol and clues to a coded garage holding a Stallion (guides)."
+  - title: "Going back to Jason's house"
+    detail: "Jason's burned Key Lento house can be revisited after Chapter 1 for a one-time stash of photos and cash, once the police guarding it leave (guides)."
 faq:
   - q: "Is GTA 6 more realistic than GTA 5?"
     a: "In several systems, yes: police need witnesses, driving and carjacking were rebuilt, and Jason and Lucia have needs like food and sleep."
@@ -474,6 +476,7 @@ order: 0
 - [The Tenebrae Lux secret ending](/gameplay/how-to-get-the-tenebrae-lux-secret-ending-in-gta-6/)
 - [Where to find bulletproof cars](/gameplay/where-to-find-bulletproof-cars-in-gta-6/)
 - [How to find the secret prison tunnel](/gameplay/how-to-find-the-secret-prison-tunnel-in-gta-6/)
+- [Can you go back to Jason's house after Chapter 1?](/gameplay/can-you-go-back-to-jasons-house-after-chapter-1-in-gta-6/)
 
 ## How we'll update this page
 

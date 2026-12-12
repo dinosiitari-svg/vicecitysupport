@@ -4,7 +4,7 @@ answer: "At the end of Chapter 1 you lose your pocket cash, your BuckMe checking
 description: "GTA 6 Chapter 1 point of no return: what you lose (cash, bank balance, house, cars), what you keep, and what to do before Tourist Trap."
 status: verifying
 statusNote: "Based on several post-launch guides that mostly agree. They differ on exactly which moment locks you in, and we're checking the details in-game."
-updated: 2026-11-25
+updated: 2026-12-12
 listType: steps
 listTitle: "What to do before you finish Chapter 1"
 items:
@@ -33,6 +33,8 @@ faq:
     a: "Yes. Clothes stay in your wardrobe, and tattoos and haircuts carry over too."
   - q: "Does the relationship level reset?"
     a: "One guide says no: your relationship level with Lucia carries over. Jason's fitness does drop at the start of Chapter 2, because of what happens in the story."
+  - q: "Can you go back to Jason's house later?"
+    a: "Yes. The burned house stays on the map. Once the police guarding it leave (around the middle of Chapter 3, guides say), a lockbox under the bedroom floor still holds Jason's photos and cash, most guides say a fixed $5,000. See our Jason's house guide, linked below."
   - q: "Where does Chapter 2 start?"
     a: "In Port Gellhorn, with a mission at a motel. Free roam comes back at that point."
   - q: "What happens to the necklace I bought Lucia?"
@@ -57,6 +59,7 @@ order: 57
 
 ## Related guides
 
+- [Can you go back to Jason's house after Chapter 1?](/gameplay/can-you-go-back-to-jasons-house-after-chapter-1-in-gta-6/)
 - [How to open a bank account and use Family Savings](/gameplay/how-to-open-a-bank-account-in-gta-6/)
 - [How to make money in GTA 6](/gameplay/how-to-make-money-in-gta-6/)
 - [How safehouses work](/gameplay/how-do-safehouses-work-in-gta-6/)

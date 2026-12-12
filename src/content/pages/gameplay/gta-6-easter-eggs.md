@@ -4,7 +4,7 @@ answer: "The biggest find so far is a hidden puzzle that opens a portal back to 
 description: "GTA 6 easter eggs players have found so far: the Vice City portal, the UFO, the Fast and Furious car, the giant crab, the 'Red Hulk' farmer, the simulation house, the merman and the 'Little Sam' cameo."
 status: verifying
 statusNote: "All player reports picked up by the press in launch week. Rockstar hasn't commented, and we haven't checked them in-game yet."
-updated: 2026-12-11
+updated: 2026-12-12
 listType: steps
 listTitle: "Easter eggs found so far"
 items:
@@ -66,6 +66,8 @@ items:
     detail: "About 1:48 into Michael Bibi's 'Rhythm of the Night' on CircoLoco Records, a distorted voice describes marshes, broken signs, a vanishing lighthouse and a town under the grass. Players started hunting for it on 7 December and nobody has solved it yet. More in our radio message guide, linked in the FAQ."
   - title: "A Liberty City ship in Millport"
     detail: "A cargo ship called the Platypus IV is docked in Millport with 'Liberty City' and the number 290428 on its stern. Players on Reddit read it as 29 April 2028, the 20th anniversary of GTA 4, and as a hint at a remake or DLC. Rockstar hasn't announced anything, and it may just be a nod to the old game (Dexerto, 9 Dec)."
+  - title: "Red Dead 2's Spider Dream mystery, continued?"
+    detail: "Fans of Red Dead Redemption 2's unsolved spider web mystery think it carries on in GTA 6. In the back room of Brian's lockup, where Jason leaves a car, a sign says the spider infestation problem is mostly resolved, with 'Bullshit!' scrawled underneath, next to an empty guitar holder and a dreamcatcher. A house in Capri has a garden hedge cut into a giant question mark. Players on X and r/reddeadmysteries found them, and Rockstar hasn't linked the two games (Dexerto, 7 Dec)."
   - title: "A South Park bar? Skeeter's (Hamlet)"
     detail: "A waterside bar called Skeeter's in the southern part of Hamlet has players thinking of Skeeter's, the bar in South Park. Its in-game blurb only calls it a relaxed waterside bar for beer and cocktails. Reddit user Distance_Regular spotted it, and Rockstar hasn't said whether it's a nod (Game Rant, 21 Nov)."
 faq:
@@ -88,6 +90,8 @@ faq:
   - q: "Is there a pet cemetery in GTA 6?"
     a: "Yes, according to player guides. It's hidden in the woods south of Grayson in Lummox County, and a black ghost cat leads you there. See our [pet cemetery guide](/gameplay/where-is-the-pet-cemetery-in-gta-6/)."
 sources:
+  - label: "Dexerto: Red Dead Redemption 2's biggest mystery continues in GTA 6 (7 Dec)"
+    url: "https://www.dexerto.com/gta/red-dead-redemption-2s-biggest-mystery-continues-in-gta-6-as-new-clues-discovered-3434473/"
   - label: "Hold To Reset: where to find the pet cemetery easter egg in GTA 6 (upd. 9 Dec)"
     url: "https://holdtoreset.com/where-to-find-the-pet-cemetery-easter-egg-in-gta-6/"
   - label: "KeenGamer: GTA 6 ghost ship walkthrough and Cursed Knife location (7 Dec)"
