@@ -19,6 +19,13 @@ Set `"status": "confirmed"` only once you've seen it in-game yourself.
 
 ## Pending
 
+### 2026-12-12 18:15 · Weapons · "Unique weapon spots: Outlaw's Cabin (Martha's 1922 Pistol), shed south of Bonanza (Lyle's revolver), Payday Loans Little Cuba (Nipper .38)"
+- Source: https://www.gamespot.com/articles/gta-6-standout-weapons-legendary-missable-unique/ (1 Dec); no coordinates
+- Martha's 1922 Pistol: Outlaw's Cabin, northern Lummox County; visit the cellar, take the card, check the fireplace.
+- Lyle's H&L .38 Revolver: rundown shed south of Bonanza, trunk of a vintage Vamos.
+- Low Point Nipper .38: Payday Loans store, Little Cuba, Vice City (Lucia only).
+- None of these buildings has a marker in map-markers.json. Suggested category: a weapons category. Page: /gameplay/which-unique-weapons-are-missable-in-gta-6/
+
 ### 2026-12-12 00:15 · Secret / vehicle spawn · "Secret prison tunnel shed and Anthony's Auto Repair (Stallion garage)"
 - Sources: https://www.gfinityesports.com/article/gta-6-how-to-find-the-secret-prison-tunnel-safe-code-rewards (2 Dec, upd. 8 Dec), https://www.gamingdeputy.com/france/gta-6-tunnel-secret-prison-code-coffre/ (2 Dec); no coordinates
 - Shed: small shed just north of Leonida State Prison, northeast of Capri, next to the Emerald River. A gtadb "Prison" marker (L527, Kelly County) exists but "just north" is not precise enough to pin the shed.

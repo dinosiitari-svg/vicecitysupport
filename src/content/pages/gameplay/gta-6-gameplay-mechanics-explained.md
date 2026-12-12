@@ -308,6 +308,8 @@ items:
     detail: "Jason's burned Key Lento house can be revisited after Chapter 1 for a one-time stash of photos and cash, once the police guarding it leave (guides)."
   - title: "God mode glitch"
     detail: "Interrupting the start of a Top Fun drone race with a shove from an angry NPC reportedly makes you invincible, but disables the phone, missions and saving until you clear it (one press write-up)."
+  - title: "Missable unique weapons"
+    detail: "A few gold-icon story guns, like Monty's 1922 Pistol and Francisco's LMG 6, are lost for good if you don't pick them up before the mission moves on (GameSpot guide)."
 faq:
   - q: "Is GTA 6 more realistic than GTA 5?"
     a: "In several systems, yes: police need witnesses, driving and carjacking were rebuilt, and Jason and Lucia have needs like food and sleep."
@@ -480,6 +482,7 @@ order: 0
 - [How to find the secret prison tunnel](/gameplay/how-to-find-the-secret-prison-tunnel-in-gta-6/)
 - [Can you go back to Jason's house after Chapter 1?](/gameplay/can-you-go-back-to-jasons-house-after-chapter-1-in-gta-6/)
 - [Is there a god mode glitch?](/gameplay/is-there-a-god-mode-glitch-in-gta-6/)
+- [Which unique weapons are missable?](/gameplay/which-unique-weapons-are-missable-in-gta-6/)
 
 ## How we'll update this page
 

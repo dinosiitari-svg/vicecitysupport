@@ -4,7 +4,7 @@ answer: "Launch-week guides report several guns you can pick up for free in the 
 description: "Free GTA 6 weapons you can grab early: where to find the Kingfisher rifle, Laird 350 sniper, hidden shotguns and the South Vice-Dale warehouse guns."
 status: verifying
 statusNote: "From three launch-week guides plus one press article, not checked in-game yet. Guides disagree on small details, noted below."
-updated: 2026-11-27
+updated: 2026-12-12
 listType: locations
 listTitle: "Free weapons reported so far"
 checklist: true
@@ -36,6 +36,8 @@ faq:
     a: "Reportedly not. One guide says their attachments are fixed, but that Jason and Lucia share them."
   - q: "Where do you buy the rest of the guns?"
     a: "At gun stores. Only the Expanded stores sell sniper rifles, LMGs and launchers. See [where to buy guns](/gameplay/where-to-buy-guns-in-gta-6/)."
+  - q: "Can you miss any unique weapons?"
+    a: "Yes. A few story guns, Donnie's revolver among them, are gone for good if you leave without them. See [which unique weapons are missable](/gameplay/which-unique-weapons-are-missable-in-gta-6/)."
 sources:
   - label: "NoobFeed: GTA 6 early game guns guide"
     url: "https://www.noobfeed.com/articles/gta-6-early-game-guns"

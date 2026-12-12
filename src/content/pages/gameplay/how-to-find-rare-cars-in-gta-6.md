@@ -4,7 +4,7 @@ answer: "Rare cars come in two kinds. Randy's Wish List opens in Chapter 3 after
 description: "How rare cars work in GTA 6: unlocking Randy's Wish List, spotting standout vehicles, trackers, timed spawns, payouts and how to keep a rare car."
 status: verifying
 statusNote: "Based on launch-week guides (Macetes GTA 6, Leonida Players, GTA Bay) that mostly gather what players and YouTubers report. Counts and payouts differ between them, and we haven't delivered every car ourselves."
-updated: 2026-12-06
+updated: 2026-12-12
 listType: steps
 listTitle: "How to find and deliver rare cars"
 items:
@@ -39,7 +39,11 @@ faq:
     a: "Push Square says Supply & Demand unlocks after Delivery Day, the final wish-list mission. VGC and others say Capital Offense unlocks when you drive the Bravado Banshee out through a showroom window."
   - q: "What happens when you finish the list?"
     a: "Two final cars, a Delivery Day mission and a free Pegassi Tempesta, according to VGC and Push Square. See [what you get for finishing Randy's Wish List](/gameplay/what-do-you-get-for-finishing-randys-wish-list-in-gta-6/)."
+  - q: "Which rare cars are in the Vice Beach area?"
+    a: "The Tab (10 Dec) lists seven special versions around Vice Beach: a Diamond Jubilee in a mansion garage in northern Leaf Links (push the crates away with another car), the Red Queen Dubsta in a locked garage on the south side of Leaf Links, the gold Gold Rush Tempesta round the back of Crimson Palms Condominiums in North Washington Beach, the Royal Ruby Emerus at the guarded Vespucci Mansion robbery on Vespucci Island, the leopard-print Big Cat Furia outside a house on north-east Starfish Island, the Valiant Tempesta at a police recruitment stand outside the Museum of Art, and the Dragon Gate Furia outside the Y Hotel from Chapter 4. Not checked by us yet."
 sources:
+  - label: "The Tab: rare and hidden cars in the Vice Beach area (10 Dec)"
+    url: "https://thetab.com/2026/12/10/the-best-rare-and-hidden-cars-you-can-find-in-the-vice-beach-area-in-gta-6"
   - label: "Macetes GTA 6: rare cars on Randy's Wish List (updated 23 Nov)"
     url: "https://macetesgta6.com.br/en/tip/gta-6-rare-car-locations-randy/"
   - label: "Leonida Players: standout vehicles list (22 Nov)"
