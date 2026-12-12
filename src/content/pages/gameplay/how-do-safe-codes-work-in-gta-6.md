@@ -4,7 +4,7 @@ answer: "In robberies, GTA 6 safe codes are random, so there's no fixed list to 
 description: "GTA 6 safe codes explained: why robbery codes are random, how to find or force them out of staff, using Focus to spot them, and blowing safes instead."
 status: verifying
 statusNote: "Based on a launch-day guide from players with 100+ hours and earlier previews. We're testing it in-game."
-updated: 2026-11-23
+updated: 2026-12-13
 listType: steps
 listTitle: "How to get into a safe during a robbery"
 items:
@@ -23,6 +23,8 @@ faq:
     a: "Not for robberies. Robbery codes are reported to change each time, so a list wouldn't work. Codes in story missions are handed to you."
   - q: "Can you blow a safe open instead?"
     a: "Yes. Previews showed explosives working, faster than finding the code but at the cost of damaging some of the contents. A reviewer's tips guide adds that any explosion does it, not just sticky bombs: a grenade, a rocket or a propane tank set off next to the safe will open it. Hunting for the code keeps more loot but gives police longer to arrive."
+  - q: "Are there safes with fixed codes outside robberies?"
+    a: "Yes, a few hidden safes use the same code for everyone, with the clue written nearby. Players report one in the wrecked yacht at the southern tip of Belpoint (code 731997), which holds a luxury watch for Jason. See our Belpoint yacht safe guide for the steps."
   - q: "Can a fence give you the safe code?"
     a: "A pre-launch demo showed a fence texting a safe code before a robbery. We haven't confirmed how often this happens."
 sources:
@@ -32,11 +34,14 @@ sources:
     url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-safe-codes-combinations/"
   - label: "GTA BOOM: GTA 6 robberies, loot and money"
     url: "https://www.gtaboom.com/gta-6-robberies-loot-and-money-0e4e"
+  - label: "KeenGamer: Belpoint yacht safe code and location"
+    url: "https://www.keengamer.com/articles/guides/gta-6-belpoint-yacht-safe-code-and-location/"
 order: 21
 ---
 
 ## Related guides
 
+- [Where is the Belpoint yacht safe?](/gameplay/where-is-the-belpoint-yacht-safe-in-gta-6/)
 - [How robberies work](/gameplay/how-do-robberies-work-in-gta-6/)
 - [How to make money](/gameplay/how-to-make-money-in-gta-6/)
 - [How the wanted system works](/gameplay/how-does-the-wanted-system-work-in-gta-6/)

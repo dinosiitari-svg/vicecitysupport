@@ -19,6 +19,11 @@ Set `"status": "confirmed"` only once you've seen it in-game yourself.
 
 ## Pending
 
+### 2026-12-13 00:15 · Secret / safe · "Belpoint wrecked yacht safe (code 731997)"
+- Sources: https://www.keengamer.com/articles/guides/gta-6-belpoint-yacht-safe-code-and-location/ (8 Dec), https://rarethief.com/gta-vi-belpoint-yacht-safe-code-and-bg-ark-royal-ashore-watch/ (5 Dec); no coordinates
+- Yacht run aground on its side in a lagoon at the southern tip of Belpoint island (SW of Capri), north shore of the lagoon by a small wooded point, pink flamingo floats around it. How To GTA 6 says grid G3 on the official map.
+- Our Belpoint markers (lighthouse scan, flamingo pins at the SE docks/beach) are nearby but none marks this spot. Suggested category: a secrets/easter-egg category. Page: /gameplay/where-is-the-belpoint-yacht-safe-in-gta-6/
+
 ### 2026-12-12 18:15 · Weapons · "Unique weapon spots: Outlaw's Cabin (Martha's 1922 Pistol), shed south of Bonanza (Lyle's revolver), Payday Loans Little Cuba (Nipper .38)"
 - Source: https://www.gamespot.com/articles/gta-6-standout-weapons-legendary-missable-unique/ (1 Dec); no coordinates
 - Martha's 1922 Pistol: Outlaw's Cabin, northern Lummox County; visit the cellar, take the card, check the fireplace.

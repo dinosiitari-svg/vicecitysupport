@@ -4,7 +4,7 @@ answer: "GTA 6's biggest changes are a reworked wanted system that depends on wi
 description: "Every new GTA 6 gameplay mechanic in one list: wanted system, character switching, driving, carjacking, respawns, money, robberies and more."
 status: verifying
 statusNote: "Collected from Rockstar's interviews and press previews. We're testing each one in-game and will update as we go."
-updated: 2026-12-12
+updated: 2026-12-13
 listType: steps
 listTitle: "New and changed mechanics"
 items:
@@ -310,6 +310,8 @@ items:
     detail: "Interrupting the start of a Top Fun drone race with a shove from an angry NPC reportedly makes you invincible, but disables the phone, missions and saving until you clear it (one press write-up)."
   - title: "Missable unique weapons"
     detail: "A few gold-icon story guns, like Monty's 1922 Pistol and Francisco's LMG 6, are lost for good if you don't pick them up before the mission moves on (GameSpot guide)."
+  - title: "The Belpoint yacht safe"
+    detail: "A yacht wrecked in a lagoon at the southern tip of Belpoint hides a safe with about $150 and a luxury watch for Jason; the code is on the wall (guides)."
 faq:
   - q: "Is GTA 6 more realistic than GTA 5?"
     a: "In several systems, yes: police need witnesses, driving and carjacking were rebuilt, and Jason and Lucia have needs like food and sleep."
@@ -483,6 +485,7 @@ order: 0
 - [Can you go back to Jason's house after Chapter 1?](/gameplay/can-you-go-back-to-jasons-house-after-chapter-1-in-gta-6/)
 - [Is there a god mode glitch?](/gameplay/is-there-a-god-mode-glitch-in-gta-6/)
 - [Which unique weapons are missable?](/gameplay/which-unique-weapons-are-missable-in-gta-6/)
+- [Where is the Belpoint yacht safe?](/gameplay/where-is-the-belpoint-yacht-safe-in-gta-6/)
 
 ## How we'll update this page
 
