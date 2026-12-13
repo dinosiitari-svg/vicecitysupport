@@ -28,7 +28,7 @@ faq:
   - q: "When can you rob jewelry stores in GTA 6?"
     a: "In Chapter 3, through Yasmani's jewelry jobs, which also give you the Snap Gun. See [how to rob a jewelry store](/gameplay/how-to-rob-a-jewelry-store-in-gta-6/)."
   - q: "How do you get the snap gun in GTA 6?"
-    a: "Yasmani gives it to you in Chapter 3, after the jewelry job in the mission Dubious Provenance. Use it on a locked door, find the lock's sweet spot with the left stick, then hold the right trigger until the meter fills. It's quieter than kicking the door in, but the alarm can still go off from other doors, smashed display cases or staff. Open the back door to reach the office, where you can switch the alarm off."
+    a: "Yasmani gives it to you in Chapter 3, after the jewelry job in the mission Dubious Provenance. Use it on a locked door, find the lock's sweet spot with the left stick, then hold the right trigger until the meter fills. It's quieter than kicking the door in, but the alarm can still go off from other doors, smashed display cases or staff. Open the back door to reach the office, where you can switch the alarm off. See [how to get the Snap Gun](/gameplay/how-to-get-the-snap-gun-in-gta-6/)."
   - q: "Can you rob banks in GTA 6?"
     a: "Yes. Guides count 22 bank jobs: small branches open after the Chapter 3 mission Credit Check, and the 8 vaults after the optional Chapter 4 mission That's Where The Money Is. Guides disagree on whether free-roam armored trucks need that mission too. See our bank and armored truck guides."
   - q: "How much money do robberies pay in GTA 6?"

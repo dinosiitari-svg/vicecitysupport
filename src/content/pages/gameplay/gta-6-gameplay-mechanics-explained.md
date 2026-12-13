@@ -194,6 +194,8 @@ items:
     detail: "Leaf Links and Mount Hailes for full golf; only mini golf counts toward 100%, and you need 2 of the 3 courses."
   - title: "Key cloner: Chapter 3, from Randy"
     detail: "Keyless cars need the key cloner, installed on your phone during the Chapter 3 Zorrusso mission for Randy."
+  - title: "Snap Gun: Chapter 3, from Yasmani"
+    detail: "Picks locked doors quietly (Triangle/Y, left stick, pump right trigger); guides disagree on the exact mission and on whether the store alarm stays live."
   - title: "Advanced trackers come off only after Randy's Wish List"
     detail: "Red trackers alert police when you slow down; Pay 'n' Spray removes them only once you've delivered Randy's rare cars and he calls."
   - title: "Weather is local and moves across the map"
@@ -495,6 +497,7 @@ order: 0
 - [How to rob Hog Stars Garage](/gameplay/how-to-rob-hog-stars-garage-in-gta-6/)
 - [How to rob Janjak's Garage](/gameplay/how-to-rob-janjaks-garage-in-gta-6/)
 - [Where are the Burg Industries underwater labs?](/gameplay/where-are-the-burg-industries-underwater-labs-in-gta-6/)
+- [How to get the Snap Gun](/gameplay/how-to-get-the-snap-gun-in-gta-6/)
 
 ## How we'll update this page
 
