@@ -4,7 +4,7 @@ answer: "GTA 6 has two ways to take pictures. For the full photo mode, pause the
 description: "How to open and use GTA 6 photo mode (Photo Studio) and the phone camera: buttons, lighting, filters, selfies, poses and how to save your shots."
 status: verifying
 statusNote: "Pieced together from launch-week guides and player reports (Beebom, Gfinity, Roonby, TechRadar and Insider Gaming, 18–23 November 2026). They agree on how to open it but differ on some details, such as the filter count. We haven't tested it ourselves yet."
-updated: 2026-12-01
+updated: 2026-12-13
 listType: steps
 listTitle: "How to take a photo in GTA 6"
 items:
@@ -35,9 +35,13 @@ faq:
     a: "Guides say it opens during cutscenes, but some options are greyed out as 'Currently Unavailable'. No guide has listed rules for missions or a wanted level yet."
   - q: "Can you post photos to Snapmatic in GTA 6?"
     a: "No. Snapmatic is a phone app for browsing other people's posts; Jason and Lucia don't post to it. Save photos to your console and share them from there. See [what apps are on the GTA 6 phone](/gameplay/what-apps-are-on-the-gta-6-phone/)."
+  - q: "Is there a real camera item in GTA 6?"
+    a: "Sort of. A GIGA writer shot a camera out of a photographer's hands at a Grass River viewpoint and picked it up. It goes in the equipment slot with the binoculars and flashlight and stays in your inventory. It zooms further than binoculars and works for WAINK scans, but it can't take pictures, so use the phone or Photo Studio for photos. Some Reddit players say one turned up after a zoo visit."
   - q: "How do you use photo mode on PC?"
     a: "GTA 6 is only out on PS5 and Xbox Series X|S, so there's no PC version or PC controls yet."
 sources:
+  - label: "GIGA: secret camera gadget in GTA 6 (German, 4 Dec)"
+    url: "https://www.giga.de/games/dieses-geheime-gadget-in-gta-6-habt-ihr-bestimmt-noch-nicht-im-inventar--01M90TZB17N5ZJ25NVR9J0PSVT"
   - label: "Beebom: how to use photo mode in GTA 6"
     url: "https://beebom.com/gta-6-photo-mode/"
   - label: "Gfinity: GTA 6 how to access and use photo mode"

@@ -5,7 +5,7 @@ answer: "The easiest bulletproof car in GTA 6 is the Bravado Devil's Rope Gauntl
 description: "GTA 6 bulletproof cars: where the Devil's Rope Gauntlet, Bourbon Windsor and Zorrusso are, how to get in, register costs and what's actually bulletproof."
 status: verifying
 statusNote: "From press and fan guides published 7–10 December 2026. Guides disagree on exactly which parts are bulletproof, and we haven't tested them in-game yet."
-updated: 2026-12-11
+updated: 2026-12-13
 listType: steps
 listTitle: "How to get the Devil's Rope Gauntlet"
 items:
@@ -54,6 +54,7 @@ order: 131
 
 ## Related guides
 
+- [How to rob Hog Stars Garage (where the Gauntlet is)](/gameplay/how-to-rob-hog-stars-garage-in-gta-6/)
 - [How to find the secret prison tunnel (Stallion garage code)](/gameplay/how-to-find-the-secret-prison-tunnel-in-gta-6/)
 - [How to steal and keep cars](/gameplay/how-to-steal-and-keep-cars-in-gta-6/)
 - [How to find rare cars](/gameplay/how-to-find-rare-cars-in-gta-6/)

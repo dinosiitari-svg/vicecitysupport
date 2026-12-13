@@ -4,7 +4,7 @@ answer: "Yes. GTA 6 has both, but they work differently: fishing is catch-and-re
 description: "How fishing and hunting work in GTA 6: catch-and-release fishing, selling hunting finds, Mount Kalaga, and the other side activities in Leonida."
 status: verifying
 statusNote: "Fishing controls and the hunting unlock come from launch-week player guides; only a few hunting prices have been reported so far. We're checking both in-game."
-updated: 2026-11-25
+updated: 2026-12-13
 listType: steps
 listTitle: "How fishing and hunting work"
 items:
@@ -57,9 +57,15 @@ faq:
     a: "Side activities reportedly count toward 100%, and fishing is tied into challenges. The exact requirement isn't confirmed yet."
   - q: "What other side activities are in GTA 6?"
     a: "Reported so far: basketball, gym workouts, boxing or MMA-style fights, backyard wrestling, street, dirt-bike and arena racing, electric scooters, swimming, scuba diving, kayaking, jet-skis, airboats, skydiving, base-jumping, pool, mini-golf, gambling, shooting ranges, bars and clubs."
+  - q: "Why is the fishing rod missing in GTA 6?"
+    a: "Players on r/GTA6 report the rod sits in the same equipment slot as the binoculars and flashlight, and a couple say Jason's slot was empty while Lucia had one. There's no confirmed fix. Rods reportedly lie around docks and boats for free, and one unconfirmed suggestion is to pass a rod over through a vehicle's loadout."
+  - q: "Can you fish from a moving boat (trolling) in GTA 6?"
+    a: "Mixed reports. Players say you get the boat going, hold R2 / RT and double-tap Triangle / Y so you step away from the controls while it keeps moving, then fish, or have your partner drive while you fish from the back. About half the comments in one big thread say it works; others say the boat just stops or the game says you can't fish from a moving boat. Nobody has shown it catches more fish."
   - q: "Do you need a gym membership in GTA 6?"
     a: "Yes, gyms reportedly charge for membership. Jason and Lucia can train together, which Nelson described as a kind of date."
 sources:
+  - label: "GameBrief: fishing rod missing and trolling mode, what players report (11 Dec)"
+    url: "https://www.gamebrief.net/gta-6/gta-6-fishing-rod-missing-trolling-mode-what-players-report"
   - label: "Shacknews: how to start fishing in GTA 6"
     url: "https://www.shacknews.com/article/151389/how-to-go-fishing-gta6"
   - label: "VGC: GTA 6 Gone Fishing mission walkthrough"

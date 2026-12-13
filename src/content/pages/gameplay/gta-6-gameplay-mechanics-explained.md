@@ -312,6 +312,10 @@ items:
     detail: "A few gold-icon story guns, like Monty's 1922 Pistol and Francisco's LMG 6, are lost for good if you don't pick them up before the mission moves on (GameSpot guide)."
   - title: "The Belpoint yacht safe"
     detail: "A yacht wrecked in a lagoon at the southern tip of Belpoint hides a safe with about $150 and a luxury watch for Jason; the code is on the wall (guides)."
+  - title: "Hog Stars Garage robbery"
+    detail: "A Final Chapter biker hideout in Ambrosia you enter through the roof; it holds a Shortstraw shotgun, office safe cash and a bulletproof Gauntlet (guides)."
+  - title: "Janjak's Garage robbery"
+    detail: "A San4San hideout in Vice City that one guide clears unseen at night for about $13,000, a KZ-59 rifle and the Pink Gin Tulip."
 faq:
   - q: "Is GTA 6 more realistic than GTA 5?"
     a: "In several systems, yes: police need witnesses, driving and carjacking were rebuilt, and Jason and Lucia have needs like food and sleep."
@@ -486,6 +490,8 @@ order: 0
 - [Is there a god mode glitch?](/gameplay/is-there-a-god-mode-glitch-in-gta-6/)
 - [Which unique weapons are missable?](/gameplay/which-unique-weapons-are-missable-in-gta-6/)
 - [Where is the Belpoint yacht safe?](/gameplay/where-is-the-belpoint-yacht-safe-in-gta-6/)
+- [How to rob Hog Stars Garage](/gameplay/how-to-rob-hog-stars-garage-in-gta-6/)
+- [How to rob Janjak's Garage](/gameplay/how-to-rob-janjaks-garage-in-gta-6/)
 
 ## How we'll update this page
 

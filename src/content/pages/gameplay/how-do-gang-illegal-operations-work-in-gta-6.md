@@ -4,7 +4,7 @@ answer: "Illegal Operations are gang-run sites you can rob over and over. Launch
 description: "GTA 6 gang Illegal Operations explained: all 9 gang groups, how to find and rob 39 sites, selling drugs to fences, heat, and the Pest Control trophy."
 status: verifying
 statusNote: "Based on launch-day player guides. Counts and trophy rules not yet checked by us in-game."
-updated: 2026-12-12
+updated: 2026-12-13
 listType: steps
 listTitle: "How to rob a gang Illegal Operation"
 items:
@@ -61,6 +61,8 @@ We're not putting individual operation sites on the [interactive map](/map/inter
 
 ## Related
 
+- [How to rob Hog Stars Garage (Final Chapter)](/gameplay/how-to-rob-hog-stars-garage-in-gta-6/)
+- [How to rob Janjak's Garage (San4San)](/gameplay/how-to-rob-janjaks-garage-in-gta-6/)
 - [How robberies work](/gameplay/how-do-robberies-work-in-gta-6/)
 - [How safe codes work](/gameplay/how-do-safe-codes-work-in-gta-6/)
 - [How the criminal profile works](/gameplay/how-does-the-criminal-profile-work-in-gta-6/)
