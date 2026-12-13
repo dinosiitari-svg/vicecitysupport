@@ -19,6 +19,11 @@ Set `"status": "confirmed"` only once you've seen it in-game yourself.
 
 ## Pending
 
+### 2026-12-13 12:15 · Secret / underwater · "Burg Industries underwater labs (five, east of Little Hardin Island)"
+- Source: https://comingsoon.net/games/news/2244205-gta-6-underwater-easter-egg-burg-industries (11 Dec, PlayStation LifeStyle crosspost of an Enigma Gaming clip on X); no coordinates
+- Five sunken research stations in the sea east of Little Hardin Island (eastern Leonida), each marked by large yellow buoys or metal frames above the water; hatch underneath. Separate earlier report: a BURG station west of Mile Zero Air Station under a yellow buoy.
+- No marker for these in map-markers.json. Suggested category: a secrets/easter-egg category. Page: /gameplay/where-are-the-burg-industries-underwater-labs-in-gta-6/
+
 ### 2026-12-13 00:15 · Secret / safe · "Belpoint wrecked yacht safe (code 731997)"
 - Sources: https://www.keengamer.com/articles/guides/gta-6-belpoint-yacht-safe-code-and-location/ (8 Dec), https://rarethief.com/gta-vi-belpoint-yacht-safe-code-and-bg-ark-royal-ashore-watch/ (5 Dec); no coordinates
 - Yacht run aground on its side in a lagoon at the southern tip of Belpoint island (SW of Capri), north shore of the lagoon by a small wooded point, pink flamingo floats around it. How To GTA 6 says grid G3 on the official map.

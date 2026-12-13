@@ -316,6 +316,8 @@ items:
     detail: "A Final Chapter biker hideout in Ambrosia you enter through the roof; it holds a Shortstraw shotgun, office safe cash and a bulletproof Gauntlet (guides)."
   - title: "Janjak's Garage robbery"
     detail: "A San4San hideout in Vice City that one guide clears unseen at night for about $13,000, a KZ-59 rifle and the Pink Gin Tulip."
+  - title: "Burg Industries underwater labs"
+    detail: "Sunken research stations off eastern Leonida, marked by yellow buoys and entered through a hatch, hold lore emails, cocaine and the Zanda Burg clue for the Evergreen Cabin code (one press write-up)."
 faq:
   - q: "Is GTA 6 more realistic than GTA 5?"
     a: "In several systems, yes: police need witnesses, driving and carjacking were rebuilt, and Jason and Lucia have needs like food and sleep."
@@ -492,6 +494,7 @@ order: 0
 - [Where is the Belpoint yacht safe?](/gameplay/where-is-the-belpoint-yacht-safe-in-gta-6/)
 - [How to rob Hog Stars Garage](/gameplay/how-to-rob-hog-stars-garage-in-gta-6/)
 - [How to rob Janjak's Garage](/gameplay/how-to-rob-janjaks-garage-in-gta-6/)
+- [Where are the Burg Industries underwater labs?](/gameplay/where-are-the-burg-industries-underwater-labs-in-gta-6/)
 
 ## How we'll update this page
 

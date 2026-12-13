@@ -5,7 +5,7 @@ answer: "The four-horse statue in Manifest Canyon is the start of a puzzle, not 
 description: "How to solve GTA 6's Leonidan Supremacy statue mystery: the four symbol locations, the two emails to photograph, the 7304 code and the Evergreen Cabin reward."
 status: verifying
 statusNote: "Solved by players on Reddit (u/akspree in r/GTA6) and written up by RockstarINTEL, VGC (30 November), PC Games and Beebom (3 December). The guides agree on the code but differ on a few steps, and we haven't tried it in-game yet."
-updated: 2026-12-08
+updated: 2026-12-13
 listType: steps
 listTitle: "How to open the Evergreen Cabin room"
 items:
@@ -38,6 +38,8 @@ faq:
     a: "On the western side of Lake Tallaloko in East Lummox County, in a gated lakeside community near the Tallaloko Amphitheater. It's guarded, so go at night or swim round the wall."
   - q: "What do the symbols and the ritual room mean?"
     a: "Nobody knows yet. Players compare it to GTA 5's Mount Chiliad mystery, and some think the room is the start of something bigger. Rockstar hasn't commented."
+  - q: "Where is the Burg Industries underwater lab with Zanda Burg's email?"
+    a: "Earlier guides put a BURG station west of Mile Zero Air Station under a yellow buoy. A clip shared on 10 December (written up by PlayStation LifeStyle) says there are five Burg labs east of Little Hardin Island, each marked by yellow buoys or metal frames, entered through a hatch underneath, and that Zanda Burg's poem email is at one of them. See our Burg Industries labs guide, linked below."
   - q: "Why does the controller buzz at the horse statue?"
     a: "Players noticed the controller vibrates and beeps when you get close. That was the first hint the statue was part of a puzzle."
 sources:
@@ -49,6 +51,8 @@ sources:
     url: "https://www.pcgames.de/GTA-6-Spiel-55239/Tipps/Evergreen-Cabin-Guide-Money-Tallaloko-Knife-Door-Code-1561496/"
   - label: "Beebom: This secret GTA 6 cabin holds $70,000 and a legendary knife (3 Dec 2026)"
     url: "https://beebom.com/gta-6-secret-cabin-location-70k-loot-tallaloko-knife/"
+  - label: "ComingSoon (PlayStation LifeStyle): secret Burg Industries underwater location (11 Dec 2026)"
+    url: "https://comingsoon.net/games/news/2244205-gta-6-underwater-easter-egg-burg-industries"
 order: 29
 ---
 
@@ -63,6 +67,7 @@ order: 29
 
 ## Related guides
 
+- [Where are the Burg Industries underwater labs?](/gameplay/where-are-the-burg-industries-underwater-labs-in-gta-6/)
 - [The best GTA 6 easter eggs](/gameplay/gta-6-easter-eggs/)
 - [How to unlock the Vice City portal](/gameplay/how-to-unlock-the-vice-city-portal-in-gta-6/)
 - [How do WAiNK scans work?](/collectibles/how-do-waink-scans-work-in-gta-6/)
