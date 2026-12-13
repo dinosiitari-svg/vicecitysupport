@@ -4,7 +4,7 @@ answer: "The easiest early plane is at the Sherwin Boatworks lot in Southwind, a
 description: "Every place to find a plane in GTA 6: early seaplanes and crop dusters, Kyle's plane, Wild Hog Point, the airport and Mile Zero, with the wanted level at each."
 status: verifying
 statusNote: "From launch-week guides (Beebom and TheGamer 19 Nov, How To Video Game 25 Nov, GTA Culture 27 Nov citing PowerPyx and GameSpot). They agree on the main spots but differ on wanted levels and on whether you can keep Kyle's plane. We haven't flown from every spot ourselves."
-updated: 2026-11-29
+updated: 2026-12-14
 listType: locations
 listTitle: "Where to find a plane"
 items:
@@ -29,6 +29,8 @@ faq:
     a: "A seaplane from the Sherwin Boatworks docks in Southwind. It's a short drive from Key Lento, nobody guards it, and it can take off from water."
   - q: "Can you own a plane in GTA 6?"
     a: "Not in the usual way. No guide reports hangars for sale, and planes you take can't go in a garage. How To Video Game and GameSpot say Kyle's Mallard crop duster is yours to keep after his side story, but another guide says it's only for the job."
+  - q: "Can you get a free private jet in GTA 6?"
+    a: "Guides say yes. Finishing Lucia's Cellerica side questline in Chapter 3 leaves a Buckingham Shamal jet you can take. SVG puts it in the main hangar at the small airport in north Belville; GamesRadar puts it on the runway behind Cecilia's mansion. SVG says you can't register it or have it delivered, but it usually respawns. See our Cellerica guide for the steps."
   - q: "Do you get a wanted level for stealing a plane?"
     a: "Not at the seaplane docks or the rural airstrips. You do at Vice City International Airport and at Mile Zero Air Station, the military base."
   - q: "Do planes need fuel?"
@@ -38,6 +40,8 @@ faq:
   - q: "Is there a plane-flying side job?"
     a: "Yes. Kyle's crop-dusting job from Chapter 2, and PowerPyx reports Pilot Pete drops in Chapter 4 for Jason only, starting at Sundown Private Airfield in Leonard County. The first one pays about $12,000."
 sources:
+  - label: "SVG: how to get a free private jet in GTA 6 (10 Dec)"
+    url: "https://www.svg.com/2343048/gta-6-free-private-jet-explained/"
   - label: "Beebom: how to get a plane early in GTA 6 (19 Nov)"
     url: "https://beebom.com/how-to-get-plane-in-gta-6/"
   - label: "TheGamer: where to easily find planes and helicopters (19 Nov)"
@@ -60,6 +64,7 @@ order: 81
 
 ## Related guides
 
+- [How to complete the Cellerica questline (free Shamal jet)](/gameplay/how-to-complete-the-cellerica-questline-in-gta-6/)
 - [How to get a helicopter](/gameplay/how-to-get-a-helicopter-in-gta-6/)
 - [How to get a fighter jet](/gameplay/how-to-get-a-fighter-jet-in-gta-6/)
 - [Where is the airport?](/gameplay/where-is-the-airport-in-gta-6/)

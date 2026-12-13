@@ -4,7 +4,7 @@ answer: "GTA 6's weather is local and moves across the map, so it can be raining
 description: "GTA 6 weather explained: weather types, why rain feels rare, the stuck-weather fix, how to find or change the weather, the Cycle Weather cheat and what rain does to driving."
 status: verifying
 statusNote: "The stuck-weather fix is in Rockstar's official 23 November patch notes. Everything else comes from launch-week guides and player reports, which don't all agree, plus Rockstar's pre-launch previews. We haven't tested it in-game ourselves yet."
-updated: 2026-11-30
+updated: 2026-12-14
 listType: steps
 listTitle: "How to get rain or a different weather in GTA 6"
 items:
@@ -33,9 +33,15 @@ faq:
     a: "Rockstar's pre-launch previews said wind and waves toss boats around, especially in the Keys, with islands and buildings shielding some stretches of water. Flying into a storm brings turbulence and could damage the plane. Launch guides haven't tested this in detail yet."
   - q: "Can lightning start fires?"
     a: "One launch guide says lightning can set off small wildfires in the countryside. No other source has reported this yet."
+  - q: "Does it snow in GTA 6?"
+    a: "Not in normal play. Clips of snowy Leonida have been going round since 5 December, but they come from a modder (nima02l on X), who says unused snow effects are already in the game files and switched them on with a mod menu. Rockstar hasn't announced snow or a Christmas event for GTA 6 and hasn't commented on the clips (GamingBible 7 Dec, Nacionale 8 Dec). GTA Online has had festive snow before, which is why players hope for it, but that's a guess for now. Don't download unofficial builds or mods to try it."
   - q: "Can you change the weather without cheats?"
     a: "Not directly. You can drive to where a storm is, or sleep to move time on. The Cycle Weather cheat only works after the story, and using it turns off saving."
 sources:
+  - label: "GamingBible: snow found in GTA 6 via modded footage (7 Dec)"
+    url: "https://www.gamingbible.com/news/gta-6-snow-datamine-gta-online-christmas-372026-20261207"
+  - label: "Nacionale: does it snow in GTA 6? (8 Dec)"
+    url: "https://www.nacionale.com/en/articles/does-it-snow-in-gta-6-leonida-snow-mod-gta-6-online-christmas"
   - label: "Push Square: GTA 6 patch 1.003 notes (30 November)"
     url: "https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here"
   - label: "Rockstar Support via GameRant: GTA 6 update patch notes, 23 November"
@@ -62,6 +68,7 @@ order: 77
 - Whether story missions control the weather while they're running.
 - How often hurricanes come back once they're unlocked.
 - Whether lightning wildfires happen. Only one source reports them.
+- Whether Rockstar will ever turn on snow, for example for a holiday event. Only modded clips show it so far.
 
 ## Related guides
 

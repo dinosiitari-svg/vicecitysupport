@@ -4,7 +4,7 @@ answer: "The Cellerica questline is a Chapter 3 side story for Lucia. It starts 
 description: "GTA 6 Cellerica questline walkthrough: how to start it as Lucia, the $5,000 fee, every mission in order, and the rewards."
 status: verifying
 statusNote: "Based on GamesRadar's walkthrough (9 Dec). We haven't played it through ourselves yet. Contains story spoilers for the side quest."
-updated: 2026-12-10
+updated: 2026-12-14
 listType: steps
 listTitle: "Cellerica questline, step by step"
 items:
@@ -28,10 +28,12 @@ faq:
   - q: "Do you get the $5,000 Cellerica fee back?"
     a: "Yes. After the last mission Andy sends Lucia $10,000, so you end up $5,000 ahead, plus the $1,800 Cecilia pays you for the van."
   - q: "Is there a jet at Cecilia's mansion?"
-    a: "GamesRadar says a Buckingham Shamal sits at the north end of the runway behind the mansion after the questline, and comes back if you crash it, as long as the police weren't called. We haven't checked this ourselves."
+    a: "Guides agree there's a free jet after the questline, but not on exactly where. GamesRadar says a Buckingham Shamal sits at the north end of the runway behind the mansion and comes back if you crash it, as long as the police weren't called. SVG (10 Dec) calls it the light green Buckingham Cellerica Shamal and says it's in the main hangar of the small airport in north Belville once you've replied to Andy's rehab text. It says to hop the back fence or quietly knock out the guards rather than use the main gate, and to reload your save if the jet isn't there. SVG also says you can't register it or have Scooter Bros deliver it, and that it usually respawns at that airport after you land elsewhere. We haven't checked either version ourselves."
   - q: "Can you play the Cellerica missions as Jason?"
     a: "No. The guide says this questline is Lucia's."
 sources:
+  - label: "SVG: how to get a free private jet in GTA 6 (10 Dec)"
+    url: "https://www.svg.com/2343048/gta-6-free-private-jet-explained/"
   - label: "GamesRadar: GTA 6 Cellerica questline guide (9 Dec)"
     url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cellerica-andy/"
 order: 122
@@ -41,6 +43,7 @@ order: 122
 
 - **Exact trigger.** The guide says Chapter 3 but not which story mission has to be done first.
 - **Missable?** Nobody has said whether the questline goes away if you leave it until after the story ends.
+- **Where the Shamal jet waits.** GamesRadar says the runway behind Cecilia's mansion; SVG says the main hangar at the small north Belville airport.
 - **Choices.** The guide calls most dialogue choices minor. Only paying the fee and the final fight are required.
 
 ## Related guides
