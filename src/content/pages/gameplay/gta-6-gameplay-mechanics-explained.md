@@ -330,6 +330,10 @@ items:
     detail: "M7's Hamlet scrapyard, with safe code 7777 on the wall, a gold KZ-59 and the Teniente Manana lowrider (three guides)."
   - title: "Waxman Island robbery"
     detail: "A shipping-yard job with safe code 5800, the Quarter Mile ES9 pistol and the untracked Purple Drank Emerus supercar (two player guides)."
+  - title: "Brooks Boatworks robbery"
+    detail: "A Kolts & Associates boatyard in north Port Gellhorn with safe code 6823, the Clunker 556 rifle and a code map for two more Kolts sites (PC Gamer, VGC)."
+  - title: "La Cascara Motel robbery"
+    detail: "A Kolts & Associates motel in Port Gellhorn: Lieutenant Room safe code 6969, the silenced Scrapper VF5C SMG and the Firebug Dominator (three guides)."
 faq:
   - q: "Is GTA 6 more realistic than GTA 5?"
     a: "In several systems, yes: police need witnesses, driving and carjacking were rebuilt, and Jason and Lucia have needs like food and sleep."
@@ -513,6 +517,8 @@ order: 0
 - [How to rob Kamar Devon Community Center](/gameplay/how-to-rob-kamar-devon-community-center-in-gta-6/)
 - [How to rob Nova Auto Junkyard](/gameplay/how-to-rob-nova-auto-junkyard-in-gta-6/)
 - [How to rob the Waxman Island yard](/gameplay/how-to-rob-waxman-island-in-gta-6/)
+- [How to rob Brooks Boatworks](/gameplay/how-to-rob-brooks-boatworks-in-gta-6/)
+- [How to rob La Cascara Motel](/gameplay/how-to-rob-la-cascara-motel-in-gta-6/)
 
 ## How we'll update this page
 

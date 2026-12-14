@@ -66,6 +66,8 @@ We're not putting individual operation sites on the [interactive map](/map/inter
 - [How to rob the M7 Weed Grow (M7)](/gameplay/how-to-rob-the-m7-weed-grow-in-gta-6/)
 - [How to rob Kamar Devon Community Center](/gameplay/how-to-rob-kamar-devon-community-center-in-gta-6/)
 - [How to rob Nova Auto Junkyard (M7)](/gameplay/how-to-rob-nova-auto-junkyard-in-gta-6/)
+- [How to rob Brooks Boatworks (Kolts & Associates)](/gameplay/how-to-rob-brooks-boatworks-in-gta-6/)
+- [How to rob La Cascara Motel (Kolts & Associates)](/gameplay/how-to-rob-la-cascara-motel-in-gta-6/)
 - [How robberies work](/gameplay/how-do-robberies-work-in-gta-6/)
 - [How safe codes work](/gameplay/how-do-safe-codes-work-in-gta-6/)
 - [How the criminal profile works](/gameplay/how-does-the-criminal-profile-work-in-gta-6/)

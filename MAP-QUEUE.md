@@ -19,6 +19,16 @@ Set `"status": "confirmed"` only once you've seen it in-game yourself.
 
 ## Pending
 
+### 2026-12-14 18:15 · Gang hideout · "La Cascara Motel, Port Gellhorn (Kolts & Associates; safe 6969, Scrapper VF5C, Firebug Dominator)"
+- Source: https://www.gamesradar.com/games/grand-theft-auto/gta-6-lieutenant-room-safe-code-la-cascara/ (3 Dec) plus Insider Gaming and games.gg; no coordinates
+- North-west end / western waterfront of Port Gellhorn, beach on the north side behind it. Four-floor motel, safe on the top floor.
+- Suggested category: gangs. Page: /gameplay/how-to-rob-la-cascara-motel-in-gta-6/
+
+### 2026-12-14 18:15 · Gang hideout · "Brooks Boatworks, Port Gellhorn (Kolts & Associates; safe 6823, Clunker 556, Caracara)"
+- Source: https://www.pcgamer.com/games/grand-theft-auto/gta-6-brooks-boatworks-safe-code/ (21 Nov) and VGC; no coordinates
+- North side of Port Gellhorn, just right of (past) the larger bridge. Main gate guarded; unlocked side gate to the right.
+- Suggested category: gangs. Page: /gameplay/how-to-rob-brooks-boatworks-in-gta-6/
+
 ### 2026-12-14 12:15 · Gang hideout · "Nova Auto Junkyard, Hamlet (M7; gold KZ-59, Teniente Manana, safe 7777)"
 - Source: https://www.videogameschronicle.com/guide/gta-6-nova-auto-junkyard-safe-code (3 Dec) and two player guides; no coordinates
 - Eastern / north-eastern Hamlet, Mariana County, beside the highway near the Layin' Ink tattoo shop; one guide says east of Boone Speedway. KZ-59 under the northern awning, Manana in the garage.
