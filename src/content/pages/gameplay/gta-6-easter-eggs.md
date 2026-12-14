@@ -4,7 +4,7 @@ answer: "The biggest find so far is a hidden puzzle that opens a portal back to 
 description: "GTA 6 easter eggs players have found so far: the Vice City portal, the UFO, the Fast and Furious car, the giant crab, the 'Red Hulk' farmer, the simulation house, the merman and the 'Little Sam' cameo."
 status: verifying
 statusNote: "All player reports picked up by the press in launch week. Rockstar hasn't commented, and we haven't checked them in-game yet."
-updated: 2026-12-12
+updated: 2026-12-14
 listType: steps
 listTitle: "Easter eggs found so far"
 items:
@@ -70,6 +70,8 @@ items:
     detail: "Fans of Red Dead Redemption 2's unsolved spider web mystery think it carries on in GTA 6. In the back room of Brian's lockup, where Jason leaves a car, a sign says the spider infestation problem is mostly resolved, with 'Bullshit!' scrawled underneath, next to an empty guitar holder and a dreamcatcher. A house in Capri has a garden hedge cut into a giant question mark. Players on X and r/reddeadmysteries found them, and Rockstar hasn't linked the two games (Dexerto, 7 Dec)."
   - title: "A South Park bar? Skeeter's (Hamlet)"
     detail: "A waterside bar called Skeeter's in the southern part of Hamlet has players thinking of Skeeter's, the bar in South Park. Its in-game blurb only calls it a relaxed waterside bar for beer and cocktails. Reddit user Distance_Regular spotted it, and Rockstar hasn't said whether it's a nod (Game Rant, 21 Nov)."
+  - title: "Mario and Luigi hats (Moreau, Lummox County)"
+    detail: "In the woods in south-west Moreau, climb the crumbling brick-and-stone ruins of an old building. Above one of the highest points floats a half-invisible block. Jumping into it from below, Mario-style, is the idea, but Kotaku couldn't break it with Jason that way and shot it instead. Out pop two hats styled after Mario and Luigi, one each for Jason and Lucia. Player xGarbett found it, and Kotaku confirmed it in-game (23 Nov)."
 faq:
   - q: "Is there a UFO in GTA 6?"
     a: "Yes, according to player reports. It's a random encounter in Kelly County after Chapter 1, best tried after 2 AM in-game."
@@ -148,6 +150,8 @@ sources:
     url: "https://www.gamesradar.com/games/grand-theft-auto/it-sure-looks-like-rockstar-co-founder-sam-houser-is-hiding-in-gta-6-as-fans-find-little-sam-easter-egg-that-calls-back-to-gta-3/"
   - label: "Game Rant: GTA 6 players think they've found a South Park easter egg (21 Nov)"
     url: "https://gamerant.com/gta-6-south-park-easter-egg/"
+  - label: "Kotaku: GTA 6 includes a Mario and Luigi easter egg (23 Nov)"
+    url: "https://kotaku.com/gta-6-includes-a-mario-and-luigi-easter-egg-2000759536"
 order: 28
 ---
 

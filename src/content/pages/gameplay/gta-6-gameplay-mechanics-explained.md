@@ -4,7 +4,7 @@ answer: "GTA 6's biggest changes are a reworked wanted system that depends on wi
 description: "Every new GTA 6 gameplay mechanic in one list: wanted system, character switching, driving, carjacking, respawns, money, robberies and more."
 status: verifying
 statusNote: "Collected from Rockstar's interviews and press previews. We're testing each one in-game and will update as we go."
-updated: 2026-12-13
+updated: 2026-12-14
 listType: steps
 listTitle: "New and changed mechanics"
 items:
@@ -320,6 +320,12 @@ items:
     detail: "A San4San hideout in Vice City that one guide clears unseen at night for about $13,000, a KZ-59 rifle and the Pink Gin Tulip."
   - title: "Burg Industries underwater labs"
     detail: "Sunken research stations off eastern Leonida, marked by yellow buoys and entered through a hatch, hold lore emails, cocaine and the Zanda Burg clue for the Evergreen Cabin code (one press write-up)."
+  - title: "The Tequesta storage unit stash"
+    detail: "An unlocked storage unit in a Tequesta apartment complex hides a grenade launcher, a kitted-out rifle, armour and a $3,000 card, reachable very early (one press guide)."
+  - title: "M7 Weed Grow robbery"
+    detail: "An M7 gang site at Lake Tallaloko entered through a roof hatch, holding the gold Marabunta Grande Type 9 SMG and the Verdant Buccaneer muscle car (one player guide)."
+  - title: "Kamar Devon Community Center robbery"
+    detail: "A barricaded Southside gang hideout you take from the roof, with a luxury watch and a PTT Youngin$ K17 pistol inside (one player guide)."
 faq:
   - q: "Is GTA 6 more realistic than GTA 5?"
     a: "In several systems, yes: police need witnesses, driving and carjacking were rebuilt, and Jason and Lucia have needs like food and sleep."
@@ -498,6 +504,9 @@ order: 0
 - [How to rob Janjak's Garage](/gameplay/how-to-rob-janjaks-garage-in-gta-6/)
 - [Where are the Burg Industries underwater labs?](/gameplay/where-are-the-burg-industries-underwater-labs-in-gta-6/)
 - [How to get the Snap Gun](/gameplay/how-to-get-the-snap-gun-in-gta-6/)
+- [Where is the secret storage unit?](/gameplay/where-is-the-secret-storage-unit-in-gta-6/)
+- [How to rob the M7 Weed Grow](/gameplay/how-to-rob-the-m7-weed-grow-in-gta-6/)
+- [How to rob Kamar Devon Community Center](/gameplay/how-to-rob-kamar-devon-community-center-in-gta-6/)
 
 ## How we'll update this page
 

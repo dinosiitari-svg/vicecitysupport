@@ -19,6 +19,26 @@ Set `"status": "confirmed"` only once you've seen it in-game yourself.
 
 ## Pending
 
+### 2026-12-14 06:15 · Secret / loot · "Tequesta storage unit stash (grenade launcher, rifle, armour)"
+- Source: https://insider-gaming.com/best-secret-loot-location-early-game-gta-6/ (21 Nov); no coordinates
+- Unlocked storage unit in an apartment complex in Tequesta, Vice-Dale County, directly opposite the Vice Seven Condominiums gym. Exact unit shown only in the guide's screenshots.
+- Suggested category: weapons or a secrets category. Page: /gameplay/where-is-the-secret-storage-unit-in-gta-6/
+
+### 2026-12-14 06:15 · Gang hideout · "M7 Weed Grow, Lake Tallaloko (Marabunta Grande Type 9 SMG, Verdant Buccaneer)"
+- Source: https://gamingpromax.com/gta-6-marabunta-grande-type-9-verdant-buccaneer/ (5 Dec); no coordinates
+- Compound on the north-east shore of Lake Tallaloko, East Lummox County, nearest town Millport. Car parked outside by the greenhouses.
+- Suggested category: gangs. Page: /gameplay/how-to-rob-the-m7-weed-grow-in-gta-6/
+
+### 2026-12-14 06:15 · Gang hideout · "Kamar Devon Community Center, Southside"
+- Source: https://xboxplay.games/gta-6/gta-6-kamar-devon-community-center-valuable-locations-77548 (24 Nov); no coordinates
+- Southside, south-west Vice City, south of Vice City International Airport; white and red graffiti walls, SUV parked by the barricaded front door.
+- Suggested category: gangs. Page: /gameplay/how-to-rob-kamar-devon-community-center-in-gta-6/
+
+### 2026-12-14 06:15 · Easter egg · "Mario and Luigi hats block, Moreau ruins"
+- Source: https://kotaku.com/gta-6-includes-a-mario-and-luigi-easter-egg-2000759536 (23 Nov); no coordinates
+- Brick-and-stone ruins in the woods in south-west Moreau, Lummox County; floating half-invisible block above one of the tallest parts.
+- Suggested category: a secrets/easter-egg category. Page: /gameplay/gta-6-easter-eggs/
+
 ### 2026-12-13 12:15 · Secret / underwater · "Burg Industries underwater labs (five, east of Little Hardin Island)"
 - Source: https://comingsoon.net/games/news/2244205-gta-6-underwater-easter-egg-burg-industries (11 Dec, PlayStation LifeStyle crosspost of an Enigma Gaming clip on X); no coordinates
 - Five sunken research stations in the sea east of Little Hardin Island (eastern Leonida), each marked by large yellow buoys or metal frames above the water; hatch underneath. Separate earlier report: a BURG station west of Mile Zero Air Station under a yellow buoy.

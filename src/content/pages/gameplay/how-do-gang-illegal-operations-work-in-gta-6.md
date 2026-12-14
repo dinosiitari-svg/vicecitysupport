@@ -4,7 +4,7 @@ answer: "Illegal Operations are gang-run sites you can rob over and over. Launch
 description: "GTA 6 gang Illegal Operations explained: all 9 gang groups, how to find and rob 39 sites, selling drugs to fences, heat, and the Pest Control trophy."
 status: verifying
 statusNote: "Based on launch-day player guides. Counts and trophy rules not yet checked by us in-game."
-updated: 2026-12-13
+updated: 2026-12-14
 listType: steps
 listTitle: "How to rob a gang Illegal Operation"
 items:
@@ -55,7 +55,7 @@ order: 24
 - How long a site takes to restock after you rob it.
 - Whether Other Criminals definitely counts toward Pest Control.
 - Real payouts per site, and when Illegal Operations first appear in the story.
-- Home areas for M7 (reported Hamlet) and the Guardia Brothers (reported Little Cuba) come from one gang list only.
+- Home areas for M7 (reported Hamlet; one guide adds a Weed Grow at Lake Tallaloko) and the Guardia Brothers (reported Little Cuba) come from one gang list only.
 
 We're not putting individual operation sites on the [interactive map](/map/interactive/) until we have positions we can place accurately.
 
@@ -63,6 +63,8 @@ We're not putting individual operation sites on the [interactive map](/map/inter
 
 - [How to rob Hog Stars Garage (Final Chapter)](/gameplay/how-to-rob-hog-stars-garage-in-gta-6/)
 - [How to rob Janjak's Garage (San4San)](/gameplay/how-to-rob-janjaks-garage-in-gta-6/)
+- [How to rob the M7 Weed Grow (M7)](/gameplay/how-to-rob-the-m7-weed-grow-in-gta-6/)
+- [How to rob Kamar Devon Community Center](/gameplay/how-to-rob-kamar-devon-community-center-in-gta-6/)
 - [How robberies work](/gameplay/how-do-robberies-work-in-gta-6/)
 - [How safe codes work](/gameplay/how-do-safe-codes-work-in-gta-6/)
 - [How the criminal profile works](/gameplay/how-does-the-criminal-profile-work-in-gta-6/)
