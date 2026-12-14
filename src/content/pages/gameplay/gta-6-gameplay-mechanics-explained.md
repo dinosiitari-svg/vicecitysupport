@@ -326,6 +326,10 @@ items:
     detail: "An M7 gang site at Lake Tallaloko entered through a roof hatch, holding the gold Marabunta Grande Type 9 SMG and the Verdant Buccaneer muscle car (one player guide)."
   - title: "Kamar Devon Community Center robbery"
     detail: "A barricaded Southside gang hideout you take from the roof, with a luxury watch and a PTT Youngin$ K17 pistol inside (one player guide)."
+  - title: "Nova Auto Junkyard robbery"
+    detail: "M7's Hamlet scrapyard, with safe code 7777 on the wall, a gold KZ-59 and the Teniente Manana lowrider (three guides)."
+  - title: "Waxman Island robbery"
+    detail: "A shipping-yard job with safe code 5800, the Quarter Mile ES9 pistol and the untracked Purple Drank Emerus supercar (two player guides)."
 faq:
   - q: "Is GTA 6 more realistic than GTA 5?"
     a: "In several systems, yes: police need witnesses, driving and carjacking were rebuilt, and Jason and Lucia have needs like food and sleep."
@@ -507,6 +511,8 @@ order: 0
 - [Where is the secret storage unit?](/gameplay/where-is-the-secret-storage-unit-in-gta-6/)
 - [How to rob the M7 Weed Grow](/gameplay/how-to-rob-the-m7-weed-grow-in-gta-6/)
 - [How to rob Kamar Devon Community Center](/gameplay/how-to-rob-kamar-devon-community-center-in-gta-6/)
+- [How to rob Nova Auto Junkyard](/gameplay/how-to-rob-nova-auto-junkyard-in-gta-6/)
+- [How to rob the Waxman Island yard](/gameplay/how-to-rob-waxman-island-in-gta-6/)
 
 ## How we'll update this page
 

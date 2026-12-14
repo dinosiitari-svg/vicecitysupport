@@ -19,6 +19,16 @@ Set `"status": "confirmed"` only once you've seen it in-game yourself.
 
 ## Pending
 
+### 2026-12-14 12:15 · Gang hideout · "Nova Auto Junkyard, Hamlet (M7; gold KZ-59, Teniente Manana, safe 7777)"
+- Source: https://www.videogameschronicle.com/guide/gta-6-nova-auto-junkyard-safe-code (3 Dec) and two player guides; no coordinates
+- Eastern / north-eastern Hamlet, Mariana County, beside the highway near the Layin' Ink tattoo shop; one guide says east of Boone Speedway. KZ-59 under the northern awning, Manana in the garage.
+- Suggested category: gangs. Page: /gameplay/how-to-rob-nova-auto-junkyard-in-gta-6/
+
+### 2026-12-14 12:15 · Robbery / rare car · "Waxman Island yard (Purple Drank Emerus, Quarter Mile ES9, safe 5800)"
+- Source: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-waxman-island-safe-code-purple-drank-emerus/ (updated 12 Dec); no coordinates
+- games.gg: Chatfield Storage and Logistics, Bowsprit Street, west Waxman Island under the highway, next to the Pay 'n' Spray. XboxPlay (23 Nov) says the east of the island instead, so check in-game before pinning.
+- Suggested category: vehicle-spawns or gangs. Page: /gameplay/how-to-rob-waxman-island-in-gta-6/
+
 ### 2026-12-14 06:15 · Secret / loot · "Tequesta storage unit stash (grenade launcher, rifle, armour)"
 - Source: https://insider-gaming.com/best-secret-loot-location-early-game-gta-6/ (21 Nov); no coordinates
 - Unlocked storage unit in an apartment complex in Tequesta, Vice-Dale County, directly opposite the Vice Seven Condominiums gym. Exact unit shown only in the guide's screenshots.

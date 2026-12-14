@@ -50,6 +50,7 @@ order: 142
 - [How to rob Hog Stars Garage](/gameplay/how-to-rob-hog-stars-garage-in-gta-6/)
 - [How to rob Janjak's Garage](/gameplay/how-to-rob-janjaks-garage-in-gta-6/)
 - [How to rob Kamar Devon Community Center](/gameplay/how-to-rob-kamar-devon-community-center-in-gta-6/)
+- [How to rob Nova Auto Junkyard](/gameplay/how-to-rob-nova-auto-junkyard-in-gta-6/)
 - [Which unique weapons are missable?](/gameplay/which-unique-weapons-are-missable-in-gta-6/)
 - [How to save cars](/gameplay/how-to-save-cars-in-gta-6/)
 - [Where are the fences?](/gameplay/where-are-the-fences-in-gta-6/)
