@@ -4,7 +4,7 @@ answer: "La Cascara Motel is a Kolts & Associates robbery on the north-west wate
 description: "How to rob Kolts & Associates' La Cascara Motel in Port Gellhorn, GTA 6: Lieutenant Room safe code 6969, the Scrapper VF5C SMG and the Firebug Dominator."
 status: verifying
 statusNote: "Based on three guides (Insider Gaming 24 Nov, GamesRadar 3 Dec, games.gg updated 11 Dec). We haven't robbed it ourselves, and none gives map coordinates, so there's no pin yet."
-updated: 2026-12-14
+updated: 2026-12-15
 listType: steps
 listTitle: "How to rob La Cascara Motel"
 items:
@@ -50,6 +50,8 @@ order: 147
 ## Related guides
 
 - [How to rob Brooks Boatworks](/gameplay/how-to-rob-brooks-boatworks-in-gta-6/)
+- [How to rob Kingpin Bowling Alley](/gameplay/how-to-rob-kingpin-bowling-alley-in-gta-6/)
+- [How to rob June Warehouse](/gameplay/how-to-rob-june-warehouse-in-gta-6/)
 - [How gang Illegal Operations work](/gameplay/how-do-gang-illegal-operations-work-in-gta-6/)
 - [How safe codes work](/gameplay/how-do-safe-codes-work-in-gta-6/)
 - [How to hotwire a car](/gameplay/how-to-hotwire-a-car-in-gta-6/)

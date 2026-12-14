@@ -4,7 +4,7 @@ answer: "Brooks Boatworks is a Kolts & Associates robbery on the north side of P
 description: "How to rob Kolts & Associates' Brooks Boatworks in Port Gellhorn, GTA 6: the quiet way in, safe code 6823, the code map, the Clunker 556 and the Caracara."
 status: verifying
 statusNote: "Based on two press guides (PC Gamer and VGC, both 21 Nov). We haven't robbed it ourselves. The guides disagree on where the safe is, and neither gives map coordinates, so there's no pin yet."
-updated: 2026-12-14
+updated: 2026-12-15
 listType: steps
 listTitle: "How to rob Brooks Boatworks"
 items:
@@ -52,6 +52,8 @@ order: 146
 ## Related guides
 
 - [How to rob La Cascara Motel](/gameplay/how-to-rob-la-cascara-motel-in-gta-6/)
+- [How to rob Kingpin Bowling Alley](/gameplay/how-to-rob-kingpin-bowling-alley-in-gta-6/)
+- [How to rob June Warehouse](/gameplay/how-to-rob-june-warehouse-in-gta-6/)
 - [How gang Illegal Operations work](/gameplay/how-do-gang-illegal-operations-work-in-gta-6/)
 - [How safe codes work](/gameplay/how-do-safe-codes-work-in-gta-6/)
 - [How robberies work](/gameplay/how-do-robberies-work-in-gta-6/)

@@ -4,7 +4,7 @@ answer: "GTA 6's biggest changes are a reworked wanted system that depends on wi
 description: "Every new GTA 6 gameplay mechanic in one list: wanted system, character switching, driving, carjacking, respawns, money, robberies and more."
 status: verifying
 statusNote: "Collected from Rockstar's interviews and press previews. We're testing each one in-game and will update as we go."
-updated: 2026-12-14
+updated: 2026-12-15
 listType: steps
 listTitle: "New and changed mechanics"
 items:
@@ -334,6 +334,10 @@ items:
     detail: "A Kolts & Associates boatyard in north Port Gellhorn with safe code 6823, the Clunker 556 rifle and a code map for two more Kolts sites (PC Gamer, VGC)."
   - title: "La Cascara Motel robbery"
     detail: "A Kolts & Associates motel in Port Gellhorn: Lieutenant Room safe code 6969, the silenced Scrapper VF5C SMG and the Firebug Dominator (three guides)."
+  - title: "Kingpin Bowling Alley robbery"
+    detail: "A Kolts & Associates bowling alley in south Port Gellhorn: safe code 0300, the Moreland 850 shotgun, a watch and the Let's Go Bowling trophy (five guides)."
+  - title: "June Warehouse robbery"
+    detail: "A Kolts & Associates yard west of Delights in Port Gellhorn with a no-code safe, the unique Vatra SMG and an untracked Truth & Justice Caracara (four guides)."
 faq:
   - q: "Is GTA 6 more realistic than GTA 5?"
     a: "In several systems, yes: police need witnesses, driving and carjacking were rebuilt, and Jason and Lucia have needs like food and sleep."
@@ -519,6 +523,8 @@ order: 0
 - [How to rob the Waxman Island yard](/gameplay/how-to-rob-waxman-island-in-gta-6/)
 - [How to rob Brooks Boatworks](/gameplay/how-to-rob-brooks-boatworks-in-gta-6/)
 - [How to rob La Cascara Motel](/gameplay/how-to-rob-la-cascara-motel-in-gta-6/)
+- [How to rob Kingpin Bowling Alley](/gameplay/how-to-rob-kingpin-bowling-alley-in-gta-6/)
+- [How to rob June Warehouse](/gameplay/how-to-rob-june-warehouse-in-gta-6/)
 
 ## How we'll update this page
 

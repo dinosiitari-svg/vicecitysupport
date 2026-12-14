@@ -19,6 +19,16 @@ Set `"status": "confirmed"` only once you've seen it in-game yourself.
 
 ## Pending
 
+### 2026-12-15 00:15 · Gang hideout · "June Warehouse, Port Gellhorn (Kolts & Associates; no-code safe, Vatra SMG, Truth & Justice Caracara)"
+- Source: https://games.gg/grand-theft-auto-vi/guides/kolt-and-associates-robbery-opportunity-walkthrough-grand-theft-auto-6/ (upd. 12 Dec) plus Gaming Pro Max and Xbox & Play; no coordinates
+- Southern Port Gellhorn, Kelly County: blue and white building just west of the Delights strip club, near US-9 / Glenwood Avenue, across from Sarena's Bargain Store.
+- Suggested category: gangs. Page: /gameplay/how-to-rob-june-warehouse-in-gta-6/
+
+### 2026-12-15 00:15 · Gang hideout · "Kingpin Bowling Alley, Port Gellhorn (Kolts & Associates; safe 0300, Moreland 850, watch)"
+- Source: https://games.gg/grand-theft-auto-vi/guides/kolt-and-associates-robbery-opportunity-walkthrough-grand-theft-auto-6/ (upd. 12 Dec) plus PC Gamer, VGC; no coordinates
+- Southern Port Gellhorn, just south of the Pawn & Gun. Enter from the south side.
+- Suggested category: gangs. Page: /gameplay/how-to-rob-kingpin-bowling-alley-in-gta-6/
+
 ### 2026-12-14 18:15 · Gang hideout · "La Cascara Motel, Port Gellhorn (Kolts & Associates; safe 6969, Scrapper VF5C, Firebug Dominator)"
 - Source: https://www.gamesradar.com/games/grand-theft-auto/gta-6-lieutenant-room-safe-code-la-cascara/ (3 Dec) plus Insider Gaming and games.gg; no coordinates
 - North-west end / western waterfront of Port Gellhorn, beach on the north side behind it. Four-floor motel, safe on the top floor.
