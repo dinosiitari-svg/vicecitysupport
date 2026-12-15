@@ -66,6 +66,7 @@ order: 55
 ## Related guides
 
 - [How long does it take to beat GTA 6?](/gameplay/how-long-does-it-take-to-beat-gta-6/)
+- [Every 100% checklist requirement for A Long Road](/collectibles/do-collectibles-count-toward-100-percent-completion/)
 - [Are any collectibles missable?](/collectibles/are-any-gta-6-collectibles-missable/)
 - [Best order to collect everything](/collectibles/best-order-to-collect-everything/)
 - [Are there cheats in GTA 6?](/gameplay/are-there-cheats-in-gta-6/)
