@@ -4,7 +4,7 @@ answer: "Yes. Jason's house in Key Lento stays on the map after the fire at the 
 description: "Can you return to Jason's Key Lento house in GTA 6? When the police leave, the $5,000 stash and photos that survive the fire, and where Dolores is."
 status: verifying
 statusNote: "Based on four player guides (AltChar 22 Nov, esports.gg 23 Nov, Insider Gaming 24 Nov, games.gg upd. 1 Dec). They agree on the main points but differ on the cash amount, when the police leave and how much of the house is left. We haven't checked it in-game yet."
-updated: 2026-12-12
+updated: 2026-12-16
 listType: steps
 listTitle: "How to get back into Jason's house"
 items:
@@ -57,6 +57,7 @@ order: 133
 
 ## Related guides
 
+- [Which collectibles can you get early?](/collectibles/collectibles-you-can-get-early/)
 - [What do you lose at the end of Chapter 1?](/gameplay/what-do-you-lose-at-the-end-of-chapter-1-in-gta-6/)
 - [How safehouses work](/gameplay/how-do-safehouses-work-in-gta-6/)
 - [How to open a bank account and use Family Savings](/gameplay/how-to-open-a-bank-account-in-gta-6/)

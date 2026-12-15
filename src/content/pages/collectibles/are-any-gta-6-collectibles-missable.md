@@ -5,7 +5,7 @@ answer: "Yes, a few: the meditation spot at Jason's house can only be done in Ch
 description: "GTA 6 missables: the Chapter 1 meditation spot, magazines and books that vanish after Chapters 1 to 3, limited cards, and what you can get after the story."
 status: verifying
 statusNote: "Early numbers from guide writers who played before launch. We are checking them in-game and will update."
-updated: 2026-12-15
+updated: 2026-12-16
 listType: locations
 listTitle: "Things to watch out for"
 checklist: true
@@ -36,6 +36,10 @@ faq:
     a: "It's safe, according to launch guides: sold cards stay in your Collections list and still count. See our guide on selling collectibles."
   - q: "Can you still get collectibles after the story ends?"
     a: "Yes, free roam continues after the ending. Reports say there's no mission replay, and that side missions unavailable during parts of the story don't block 100%."
+  - q: "Are any collectible cards lost after Chapter 2?"
+    a: "Possibly two. One collectibles guide passes on a report that two cards can't be reached after Chapter 2, but nobody has named them yet. Even if true, the 100% checklist only needs 15 of the 18 sets, so pick up every card you see early and you'll have room to spare."
+  - q: "When exactly do the Jason's house reads become missable?"
+    a: "Most guides say at the end of Chapter 1, when the house burns down. One fan site says it's earlier, once the mission Tourist Trap begins. Read all five as soon as you're in the house to be safe."
 sources:
   - label: "PowerPyx: GTA 6 trophy guide and roadmap"
     url: "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
@@ -45,11 +49,16 @@ sources:
     url: "https://www.powerpyx.com/gta-6-all-collectible-card-sets-locations/"
   - label: "games.gg: GTA 6 100% completion checklist (updated 12 Dec 2026)"
     url: "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"
+  - label: "Player.One: Key Lento collectibles to grab before Chapter 2"
+    url: "https://www.player.one/gta-6-key-lento-guide-reveals-hidden-collectibles-items-players-should-grab-before-chapter-2-164693"
+  - label: "Stealthy Gaming: GTA 6 collectibles"
+    url: "https://stealthygaming.com/gta-6-collectibles/"
 order: 3
 ---
 
 ## Related guides
 
+- [Which collectibles can you get early?](/collectibles/collectibles-you-can-get-early/)
 - [All meditation spot locations](/collectibles/all-meditation-spot-locations/)
 - [All magazines, books and comics](/collectibles/all-magazines-books-comics-locations/)
 - [Should you sell collectibles?](/collectibles/should-you-sell-collectibles-in-gta-6/)
