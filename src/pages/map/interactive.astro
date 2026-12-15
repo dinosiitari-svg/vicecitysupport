@@ -530,9 +530,12 @@ const jsonLd = [
     refresh();
 
     // ─── Deep links from guide pages ───
-    //   ?pin=<marker name or id>  → zoom to that pin and open its pop-up
-    //   ?cat=<category id>        → show only that category, zoomed to fit its pins
-    const params = new URLSearchParams(location.search);
+    //   #pin=<marker name or id>  → zoom to that pin and open its pop-up
+    //   #cat=<category id>        → show only that category, zoomed to fit its pins
+    // Links use the # form so Google doesn't treat every pin link as a separate page.
+    // The old ?pin= / ?cat= form still works for links already shared elsewhere.
+    const hashParams = new URLSearchParams(location.hash.replace(/^#/, ''));
+    const params = hashParams.has('pin') || hashParams.has('cat') ? hashParams : new URLSearchParams(location.search);
     const pinQ = params.get('pin');
     const catQ = params.get('cat');
     if (pinQ) {

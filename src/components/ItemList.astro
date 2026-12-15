@@ -19,18 +19,19 @@ const rows = isPlaceholder
   : items;
 const canCheck = checklist && !isPlaceholder;
 
-// "Show on map" links. A typo in a pin name stops the build, so a broken button can't go live.
+// "Show on map" links use #pin= / #cat= (not ?pin=) so Google sees one map URL, not one per pin.
+// A typo in a pin name stops the build, so a broken button can't go live.
 const MAP = '/map/interactive/';
 const mapHref = (it: { pin?: string; mapCat?: string }) => {
   if (it.pin) {
     const ok = mapData.markers.some((m: any) => m.name === it.pin || m.id === it.pin);
     if (!ok) throw new Error(`ItemList: no map pin named "${it.pin}" in src/data/map-markers.json`);
-    return `${MAP}?pin=${encodeURIComponent(it.pin)}`;
+    return `${MAP}#pin=${encodeURIComponent(it.pin)}`;
   }
   if (it.mapCat) {
     const ok = mapData.categories.some((c: any) => c.id === it.mapCat);
     if (!ok) throw new Error(`ItemList: no map category "${it.mapCat}" in src/data/map-markers.json`);
-    return `${MAP}?cat=${encodeURIComponent(it.mapCat)}`;
+    return `${MAP}#cat=${encodeURIComponent(it.mapCat)}`;
   }
   return undefined;
 };
