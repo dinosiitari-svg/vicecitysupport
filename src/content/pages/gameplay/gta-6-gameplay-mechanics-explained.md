@@ -338,6 +338,8 @@ items:
     detail: "A Kolts & Associates bowling alley in south Port Gellhorn: safe code 0300, the Moreland 850 shotgun, a watch and the Let's Go Bowling trophy (five guides)."
   - title: "June Warehouse robbery"
     detail: "A Kolts & Associates yard west of Delights in Port Gellhorn with a no-code safe, the unique Vatra SMG and an untracked Truth & Justice Caracara (four guides)."
+  - title: "Kolts Stash House robbery"
+    detail: "A Kolts & Associates house in north Port Gellhorn with a no-code safe, cash behind a vent, the Kolt & Associates 556 rifle and the Brooks Boatworks code in a notebook (four guides)."
 faq:
   - q: "Is GTA 6 more realistic than GTA 5?"
     a: "In several systems, yes: police need witnesses, driving and carjacking were rebuilt, and Jason and Lucia have needs like food and sleep."
@@ -525,6 +527,7 @@ order: 0
 - [How to rob La Cascara Motel](/gameplay/how-to-rob-la-cascara-motel-in-gta-6/)
 - [How to rob Kingpin Bowling Alley](/gameplay/how-to-rob-kingpin-bowling-alley-in-gta-6/)
 - [How to rob June Warehouse](/gameplay/how-to-rob-june-warehouse-in-gta-6/)
+- [How to rob the Kolts Stash House](/gameplay/how-to-rob-the-kolts-stash-house-in-gta-6/)
 
 ## How we'll update this page
 

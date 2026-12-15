@@ -56,6 +56,7 @@ order: 148
 
 ## Related guides
 
+- [How to rob the Kolts Stash House](/gameplay/how-to-rob-the-kolts-stash-house-in-gta-6/)
 - [How to rob Brooks Boatworks](/gameplay/how-to-rob-brooks-boatworks-in-gta-6/)
 - [How to rob La Cascara Motel](/gameplay/how-to-rob-la-cascara-motel-in-gta-6/)
 - [How to rob June Warehouse](/gameplay/how-to-rob-june-warehouse-in-gta-6/)

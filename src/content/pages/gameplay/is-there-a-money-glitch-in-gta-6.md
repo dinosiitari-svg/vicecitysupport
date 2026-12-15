@@ -4,7 +4,7 @@ answer: "Yes, reportedly: a new 'Hand Over Bag' glitch is said to work after upd
 description: "GTA 6 money glitch after the patch: the Hand Over Bag trick reported to work on 1.003.001, plus the patched stash bag and red barn glitches."
 status: verifying
 statusNote: "From player reports and news articles (20 November – 10 December 2026). Rockstar never mentioned these glitches in its patch notes, and we haven't tested them ourselves."
-updated: 2026-12-11
+updated: 2026-12-15
 listType: steps
 listTitle: "How the Hand Over Bag glitch reportedly works (after December 8)"
 items:
@@ -39,6 +39,8 @@ faq:
     a: "The original one doesn't: the crouch-drop stash bag glitch survived the November 30 update but stopped working after update 1.003.001 on December 8. A different method, the Hand Over Bag trick, was reported working on December 9 and 10 by VICE, Power Up Gaming and VGTimes. It's timing-based, so expect a few failed tries."
   - q: "Are there other money glitches after the patch?"
     a: "Power Up Gaming (December 9) describes two more, which we haven't seen confirmed elsewhere: a trunk trick where saving and reloading with a cash bag in your car's trunk reportedly leaves two bags, and a car duplication using two garages and the Scooter Bros delivery app to copy an expensive registered car, then selling the copy at a Pay 'n' Spray. Treat both as unconfirmed."
+  - q: "What is the Cottonmouth Lake swamp car glitch?"
+    a: "ComicBook (December 14) describes a respawning loot spot reported after the December 8 patch. An old rusty car sits in the swamp just off Cottonmouth Lake, with drug bricks in its trunk that reportedly come back after you take them. Park a registered van about 200 feet away, walk over, kill any alligators (use Focus to spot them, because a bite can kill you and you drop the loot), take the bricks, stash them in the van and walk back for more. Your partner can fence the loot while you collect. ComicBook puts it at about $3,600 a trip (three bricks at $1,200). It names no discoverer and no game version, and we haven't seen it confirmed elsewhere, so treat it as unconfirmed."
   - q: "Did Rockstar say it fixed the glitch?"
     a: "No. Rockstar's December 8 patch notes list mission, autosave and graphics fixes, but don't mention the stash bag glitch. The fix was found by players after installing the update."
   - q: "Do I lose the money I made with the glitch?"
@@ -54,6 +56,8 @@ faq:
   - q: "Is the BuckMe bank capped?"
     a: "One report says the BuckMe app has a $2 million limit later in the story, so you can't bank unlimited cash. See [how to open a bank account](/gameplay/how-to-open-a-bank-account-in-gta-6/)."
 sources:
+  - label: "ComicBook: players found a new infinite spawn money glitch (Dec 14, 2026)"
+    url: "https://comicbook.com/gaming/news/gta-6-players-found-a-new-infinite-spawn-money-glitch-where-to-go-how-to-do-it/"
   - label: "VICE: GTA 6 money glitch after patch, how to duplicate money (Dec 9, 2026)"
     url: "https://www.vice.com/en/article/gta-6-money-glitch-after-patch/"
   - label: "Power Up Gaming: GTA 6 new money glitch that still works after patch (Dec 9, 2026)"

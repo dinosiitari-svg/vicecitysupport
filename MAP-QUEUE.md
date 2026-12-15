@@ -19,6 +19,15 @@ Set `"status": "confirmed"` only once you've seen it in-game yourself.
 
 ## Pending
 
+### 2026-12-15 06:15 · Gang hideout · "Kolts Stash House, Port Gellhorn (Kolts & Associates; no-code safe, vent cash, Kolt 556 rifle)"
+- Source: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-stash-house-guide-safe-vent-cash-556-rifle/ (upd. 12 Dec) plus KeenGamer and GTA BOOM; no coordinates
+- Small house in the residential streets of north Port Gellhorn, Kelly County: just north-west of the Wasteland Off-Road mod shop, a few streets east of Brooks Boatworks. Back fence and pool behind it.
+- Suggested category: gangs. Page: /gameplay/how-to-rob-the-kolts-stash-house-in-gta-6/
+
+### 2026-12-15 06:15 · Money spot · "Rusty car in the swamp off Cottonmouth Lake (respawning drug bricks, reported glitch)"
+- Source: https://comicbook.com/gaming/news/gta-6-players-found-a-new-infinite-spawn-money-glitch-where-to-go-how-to-do-it/ (14 Dec); spot only shown on the article's map image, text says "the swamp just off Cottonmouth Lake"; alligators nearby
+- Single source, unconfirmed. Page: /gameplay/is-there-a-money-glitch-in-gta-6/
+
 ### 2026-12-15 00:15 · Gang hideout · "June Warehouse, Port Gellhorn (Kolts & Associates; no-code safe, Vatra SMG, Truth & Justice Caracara)"
 - Source: https://games.gg/grand-theft-auto-vi/guides/kolt-and-associates-robbery-opportunity-walkthrough-grand-theft-auto-6/ (upd. 12 Dec) plus Gaming Pro Max and Xbox & Play; no coordinates
 - Southern Port Gellhorn, Kelly County: blue and white building just west of the Delights strip club, near US-9 / Glenwood Avenue, across from Sarena's Bargain Store.
