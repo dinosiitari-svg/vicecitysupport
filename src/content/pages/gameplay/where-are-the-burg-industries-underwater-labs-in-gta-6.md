@@ -5,7 +5,7 @@ answer: "Burg Industries left abandoned research stations on the seabed off east
 description: "The secret Burg Industries underwater research labs in GTA 6: where the hatches are, how to get in, what's inside and how Zanda Burg's email ties into the Evergreen Cabin code."
 status: verifying
 statusNote: "From one press write-up (PlayStation LifeStyle, 11 Dec, via ComingSoon) of a clip posted by Enigma Gaming on X. Earlier guides placed a BURG station west of Mile Zero Air Station instead, so there may be several. We haven't dived to one ourselves yet."
-updated: 2026-12-13
+updated: 2026-12-15
 listType: steps
 listTitle: "How to get into a Burg Industries lab"
 items:
@@ -31,10 +31,12 @@ faq:
   - q: "What's the reward for finding a Burg lab?"
     a: "Inside the lab itself, mostly half a brick of cocaine and lore. The headline's 'hidden quest and rewards' really means the email clue for the Evergreen Cabin ritual room, which holds the Tallaloko Knife and a lockbox of jewellery."
   - q: "Are the labs linked to the meteorite collectibles?"
-    a: "The labs show signs of meteorite research, and meteorite chunks are a collectible in GTA 6, but no source says the labs give you a meteorite or count towards the collection. See [how meteorite chunks work](/collectibles/how-do-meteorite-chunks-work-in-gta-6/)."
+    a: "Possibly. One guide (Critical Hits, 3 Dec) says each of the five labs holds a rare meteorite and a safe, and that you need all five for a side mission called Locate Underwater Meteorite. No other source we've read mentions the mission or the safes yet, so treat it as unconfirmed. See [how meteorite chunks work](/collectibles/how-do-meteorite-chunks-work-in-gta-6/)."
   - q: "Who found the secret underwater hatch?"
     a: "It went viral from a clip posted on X by Enigma Gaming on 10 December. Rockstar hasn't commented."
 sources:
+  - label: "Critical Hits (Portuguese): meteorites guide (rare meteorite and safe in each Burg lab)"
+    url: "https://criticalhits.com.br/dicas/gta-6-como-encontrar-e-vender-meteoritos-em-leonida/"
   - label: "ComingSoon (PlayStation LifeStyle): GTA 6 scuba diving video reveals secret underwater location (11 Dec 2026)"
     url: "https://comingsoon.net/games/news/2244205-gta-6-underwater-easter-egg-burg-industries"
   - label: "VGC: How to open the Evergreen Cabin and get the Tallaloko Knife (30 Nov 2026)"
@@ -47,6 +49,7 @@ order: 139
 - **How many labs there are and exactly where.** One clip says five east of Little Hardin Island; earlier guides put a BURG station west of Mile Zero Air Station. Both could be true.
 - **Which station has Zanda Burg's email.** The write-up only says it's at one of them.
 - **Whether anything inside respawns**, such as the cocaine.
+- **The rare meteorites, the safes and the Locate Underwater Meteorite side mission.** One guide reports them; nobody else has confirmed them yet.
 
 The labs are described in words only, so they're in our map queue rather than on the map.
 

@@ -1,6 +1,6 @@
 ---
 question: "What do you get for finding all collectibles in GTA 6?"
-answer: "Mostly trophies and 100% progress, not items. Completing 3 card sets unlocks 'Don't Touch My Deck', and the collectible lines on the 100% checklist (such as 15 of 18 card sets and 100 of 125 Cocaine Flamingos) count toward the 'A Long Road' trophy. Cards are the only collectible that also pays cash, at pawn shops. No guide reports a cash, outfit or vehicle reward for finishing any other type."
+answer: "Mostly trophies and 100% progress, not items. Completing 3 card sets unlocks 'Don't Touch My Deck', and the collectible lines on the 100% checklist (such as 15 of 18 card sets and 100 of 125 Cocaine Flamingos) count toward the 'A Long Road' trophy. Cards (at pawn shops), Kenton's sunken treasure and meteorite chunks (about $50 each) also pay cash. No guide reports a cash, outfit or vehicle reward for finishing any other type."
 description: "What you get for finding GTA 6 collectibles: card set trophies, cash from selling cards, and what's still unconfirmed for other types."
 status: verifying
 statusNote: "Based on launch guides and post-launch completion checklists. We are checking rewards in-game and will update."
