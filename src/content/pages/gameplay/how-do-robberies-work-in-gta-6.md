@@ -1,10 +1,10 @@
 ---
 question: "How do robberies work in GTA 6?"
-answer: "You can rob stores just by walking in and pulling a weapon, with no mission to start. Bigger targets unlock with the story: jewelry stores after Chapter 3, and bank vaults and armored trucks after an optional Chapter 4 mission. Loot in a duffel bag has to be sold to a fence before it becomes cash."
+answer: "You can rob stores just by walking in and pulling a weapon, with no mission to start. Small stick-ups pay little: post-launch guides report a few hundred dollars from the till, and roughly $1,000-3,000 when the store has a safe or back office. A robbed store closes for the rest of the in-game day and can be robbed again the next day. Bigger targets unlock with the story: jewelry stores in Chapter 3, and bank vaults and armored trucks after an optional Chapter 4 mission. Loot in a duffel bag has to be sold to a fence before it becomes cash."
 description: "How GTA 6 robberies work: rob any store, when jewelry stores and banks unlock, masks, wanted level, safes and fencing your loot."
 status: verifying
-statusNote: "Pieced together from press previews and a pre-launch trophy guide. Payouts and cooldowns aren't confirmed yet; we're testing in-game."
-updated: 2026-12-01
+statusNote: "Payouts and the next-day reopening come from post-launch player guides (late November to 10 December 2026) that tested a handful of stores. Figures vary run to run and we haven't checked them in-game yet."
+updated: 2026-12-16
 listType: steps
 listTitle: "How a robbery plays out"
 items:
@@ -31,8 +31,16 @@ faq:
     a: "Yasmani gives it to you in Chapter 3, after the jewelry job in the mission Dubious Provenance. Use it on a locked door, find the lock's sweet spot with the left stick, then hold the right trigger until the meter fills. It's quieter than kicking the door in, but the alarm can still go off from other doors, smashed display cases or staff. Open the back door to reach the office, where you can switch the alarm off. See [how to get the Snap Gun](/gameplay/how-to-get-the-snap-gun-in-gta-6/)."
   - q: "Can you rob banks in GTA 6?"
     a: "Yes. Guides count 22 bank jobs: small branches open after the Chapter 3 mission Credit Check, and the 8 vaults after the optional Chapter 4 mission That's Where The Money Is. Guides disagree on whether free-roam armored trucks need that mission too. See our bank and armored truck guides."
-  - q: "How much money do robberies pay in GTA 6?"
-    a: "Not confirmed. Pre-launch reports suggested small stores pay a couple of thousand dollars at most, with jewelry stores and banks paying much more. We'll add real figures once we've tested them."
+  - q: "How much money do store robberies pay in GTA 6?"
+    a: "Not much. Guides that tested stores after launch report $100-300 or so in a till. A store with a safe or back-office cash pays more: one liquor store run came to about $1,100 (about $140 till plus about $970 safe), a hair salon around $1,200-1,900, and an Ammu-Nation about $2,200. A plain mini-mart or night-time gas station gave only $260-330. Two guides agree on a One Stop Liquor run of $420 ($191 till, $229 back room). The map card for each business shows a rough estimate band. Jewelry stores are the step up, at roughly $5,000-25,000."
+  - q: "Can you rob the same store twice in GTA 6?"
+    a: "Yes, but not straight away. Guides say a robbed store shuts for the rest of that in-game day, marked by a closed icon on the mini-map (one guide calls it an hourglass, another a clock), and opens again the next day. An in-game day is about 2 hours 24 minutes of real time, so sleeping at a safehouse to skip ahead is the quick way. See [how to skip time and sleep](/gameplay/how-to-skip-time-and-sleep-in-gta-6/). One guide says a repeat robbery of the same store doesn't count again toward completion."
+  - q: "What happens if you kill the cashier?"
+    a: "You don't get more money, and your wanted level and Criminal Profile go up. Guides say a new clerk is working there the next day. A clerk you leave alive may call the police, so the quiet option is to get out fast or deal with the security footage. See [how the Criminal Profile works](/gameplay/how-does-the-criminal-profile-work-in-gta-6/)."
+  - q: "Can you rob a store without getting a wanted level?"
+    a: "Sometimes. One tester got through a liquor store with no stars at all in under 90 seconds, while other stores (a bigger liquor store, Ammu-Nation, a gas station) gave 2-3 stars. Speed, a covered face and not hurting anyone all help. A bandana or neck gaiter hides your face but not your clothes, so change your outfit afterwards."
+  - q: "Do you lose robbery money if you die?"
+    a: "Guides say cash in your pocket is lost when you die or get busted, so bank it at an ATM. There is also a carrying limit: one player hit a 'You can't carry any more cash' message at about $17,900. See [where the ATMs are](/gameplay/where-are-the-atms-in-gta-6/)."
   - q: "How do you know if a store has a safe?"
     a: "Select the business on the map. A launch-day guide says it shows whether there's a safe, the security level and the rough value of the goods."
   - q: "Do robberies count toward 100%?"
@@ -52,6 +60,16 @@ sources:
     url: "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
   - label: "AllThings.How: how store, diner and jewelry robberies work"
     url: "https://allthings.how/gta-6-robberies-how-store-diner-and-jewelry-heists-work/"
+  - label: "VGNW: GTA 6 store robbery guide (upd. 6 Dec 2026)"
+    url: "https://vgnw.net/guides/gta-6/store-robbery/"
+  - label: "VGNW: can you rob the same place twice in GTA 6? (upd. 6 Dec 2026)"
+    url: "https://vgnw.net/guides/gta-6/can-you-rob-the-same-place-twice/"
+  - label: "Xbox & Play: can you rob the same store twice (respawn guide)"
+    url: "https://xboxplay.games/gta-6/gta-6-can-you-rob-the-same-store-twice-respawn-guide-77533"
+  - label: "GTA6 Bible: how to rob stores in GTA 6 (upd. 1 Dec 2026)"
+    url: "https://gta6bible.com/how-to-rob-stores-in-gta-6/"
+  - label: "GTA6Activities: robbery payouts ranked (upd. 10 Dec 2026)"
+    url: "https://www.gta6activities.com/money/payouts"
   - label: "GTABase: how to make money in GTA 6"
     url: "https://www.gtabase.com/articles/gta-6/how-to-make-money-in-gta-6-full-money-making-guide"
 order: 3
@@ -59,9 +77,18 @@ order: 3
 
 ## What isn't confirmed yet
 
-- Exact payouts for each robbery type.
-- Whether stores have a cooldown before you can rob them again.
-- Whether the carried-cash limit reported before launch ($20,000) is in the final game.
+- Payouts store by store. The figures above are single runs from player guides, and the same store has paid different amounts on different runs.
+- The exact reopening time. Guides agree on "the next in-game day" but none gives a clock time.
+- How many stores there are. One guide reads 91 on the map counter with 50 needed for 100%; nobody else has confirmed that number.
+- The exact cash-carry limit. Before launch $20,000 was reported; one player was stopped at about $17,900.
+- A "Retail Therapy" trophy for three stores in a row with your partner is mentioned by one guide only.
+
+## Quick tips from post-launch guides
+
+- Park close to the door, pointing at the exit, or let your partner drive.
+- If the clerk hesitates, threaten again rather than shooting.
+- Grab every stack; the till is small but the back office or safe is where most of the money is.
+- Safe codes change every robbery, and blowing a safe open destroys part of the cash.
 
 ## Related
 
