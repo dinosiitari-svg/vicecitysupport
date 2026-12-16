@@ -7,6 +7,7 @@ import Breadcrumbs from '../components/Breadcrumbs.astro';
 import ItemList from '../components/ItemList.astro';
 import { SITE, SECTIONS } from '../data/site';
 import { sectionOf, urlOf, fmtDate, byOrder, type Page } from '../lib/pages';
+import { inlineLinks, stripLinks } from '../lib/inline';
 
 export async function getStaticPaths() {
   const pages = await getCollection('pages');
@@ -36,7 +37,7 @@ const jsonLd = [
     mainEntity: faqEntries.map((f) => ({
       '@type': 'Question',
       name: f.q,
-      acceptedAnswer: { '@type': 'Answer', text: f.a },
+      acceptedAnswer: { '@type': 'Answer', text: stripLinks(f.a) },
     })),
   },
   {
@@ -69,7 +70,7 @@ const jsonLd = [
           <p class="status-banner"><span><strong>Template page.</strong> Hidden from Google and the sitemap. Copy this file, rename it, and fill it in. See HOW-TO-ADD-A-PAGE.md.</span></p>
         )}
         <h1>{d.question}</h1>
-        <p class="direct-answer">{d.answer}</p>
+        <p class="direct-answer" set:html={inlineLinks(d.answer)} />
         <div class="meta">
           <span>Updated: <time datetime={d.updated.toISOString()}>{fmtDate(d.updated)}</time></span>
         </div>
@@ -88,7 +89,7 @@ const jsonLd = [
         {d.faq.length > 0 && (
           <section class="faq" aria-labelledby="faq-h">
             <h2 id="faq-h">Quick answers</h2>
-            {d.faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
+            {d.faq.map((f) => <details><summary>{f.q}</summary><p set:html={inlineLinks(f.a)} /></details>)}
           </section>
         )}
 

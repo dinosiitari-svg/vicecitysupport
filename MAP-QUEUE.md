@@ -27,6 +27,7 @@ Set `"status": "confirmed"` only once you've seen it in-game yourself.
 ### 2026-12-15 06:15 · Money spot · "Rusty car in the swamp off Cottonmouth Lake (respawning drug bricks, reported glitch)"
 - Source: https://comicbook.com/gaming/news/gta-6-players-found-a-new-infinite-spawn-money-glitch-where-to-go-how-to-do-it/ (14 Dec); spot only shown on the article's map image, text says "the swamp just off Cottonmouth Lake"; alligators nearby
 - Single source, unconfirmed. Page: /gameplay/is-there-a-money-glitch-in-gta-6/
+- 2026-12-16: second source GamingBible (14 Dec): among trees, south-east of Gullet Marsh and west of Shoeless Keys; still no coordinates. https://www.gamingbible.com/news/gta-6-abandoned-car-money-stash-location-guide-315429-20261214
 
 ### 2026-12-15 00:15 · Gang hideout · "June Warehouse, Port Gellhorn (Kolts & Associates; no-code safe, Vatra SMG, Truth & Justice Caracara)"
 - Source: https://games.gg/grand-theft-auto-vi/guides/kolt-and-associates-robbery-opportunity-walkthrough-grand-theft-auto-6/ (upd. 12 Dec) plus Gaming Pro Max and Xbox & Play; no coordinates

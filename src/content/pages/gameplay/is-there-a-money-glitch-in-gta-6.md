@@ -3,8 +3,8 @@ question: "Is there a money glitch in GTA 6?"
 answer: "Yes, reportedly: a new 'Hand Over Bag' glitch is said to work after update 1.003.001. You pass a stash bag between Jason and Lucia from cover and cancel the handover within a second, and the bag's value reportedly doubles each time. The original drop-and-pick-up stash bag glitch stopped working on December 8, 2026, and the red barn glitch near Hamlet stopped after November 30. Rockstar hasn't commented on any of them."
 description: "GTA 6 money glitch after the patch: the Hand Over Bag trick reported to work on 1.003.001, plus the patched stash bag and red barn glitches."
 status: verifying
-statusNote: "From player reports and news articles (20 November – 10 December 2026). Rockstar never mentioned these glitches in its patch notes, and we haven't tested them ourselves."
-updated: 2026-12-15
+statusNote: "From player reports and news articles (20 November – 14 December 2026). Rockstar never mentioned these glitches in its patch notes, and we haven't tested them ourselves."
+updated: 2026-12-16
 listType: steps
 listTitle: "How the Hand Over Bag glitch reportedly works (after December 8)"
 items:
@@ -40,7 +40,11 @@ faq:
   - q: "Are there other money glitches after the patch?"
     a: "Power Up Gaming (December 9) describes two more, which we haven't seen confirmed elsewhere: a trunk trick where saving and reloading with a cash bag in your car's trunk reportedly leaves two bags, and a car duplication using two garages and the Scooter Bros delivery app to copy an expensive registered car, then selling the copy at a Pay 'n' Spray. Treat both as unconfirmed."
   - q: "What is the Cottonmouth Lake swamp car glitch?"
-    a: "ComicBook (December 14) describes a respawning loot spot reported after the December 8 patch. An old rusty car sits in the swamp just off Cottonmouth Lake, with drug bricks in its trunk that reportedly come back after you take them. Park a registered van about 200 feet away, walk over, kill any alligators (use Focus to spot them, because a bite can kill you and you drop the loot), take the bricks, stash them in the van and walk back for more. Your partner can fence the loot while you collect. ComicBook puts it at about $3,600 a trip (three bricks at $1,200). It names no discoverer and no game version, and we haven't seen it confirmed elsewhere, so treat it as unconfirmed."
+    a: "A respawning loot spot reported after the December 8 patch. An abandoned rusty car sits among the trees in the swamp off Cottonmouth Lake (GamingBible places it south-east of Gullet Marsh and west of Shoeless Keys). Its trunk holds three cocaine packages, and GamingBible also found a free Mason & Keen Longshot Sporting Shotgun in it. Players say the packages come back if you park a registered van nearby, take the packages to the van, back off about 100 yards and return. Watch out for alligators: a bite can kill you and you drop what you carry. ComicBook and GamingBible (both December 14) describe it, and GamingBible credits Reddit user SignalStill3901 on r/GTA6unmoderated."
+  - q: "How much is the swamp car glitch worth?"
+    a: "About $3,600 a trip, three packages at up to $1,200 each. GamingBible's writer got $1,200 a package from the fence Tyrone and $800 from Yasmani in Vice City, and collected nine packages (about $10,800) before it stopped. Claims of $240,000 or $400,000 from players using two vans couldn't be checked. A registered van reportedly holds 10 stash bags, and Jason and Lucia can each carry two."
+  - q: "Does the swamp car respawn forever?"
+    a: "Not reliably. GamingBible's writer got no more respawns after leaving the area and coming back, the original poster couldn't loot it again after waiting an in-game week, and some Reddit users say it never respawned for them. It looks like a glitch, so a future patch may remove it."
   - q: "Did Rockstar say it fixed the glitch?"
     a: "No. Rockstar's December 8 patch notes list mission, autosave and graphics fixes, but don't mention the stash bag glitch. The fix was found by players after installing the update."
   - q: "Do I lose the money I made with the glitch?"
@@ -56,6 +60,8 @@ faq:
   - q: "Is the BuckMe bank capped?"
     a: "One report says the BuckMe app has a $2 million limit later in the story, so you can't bank unlimited cash. See [how to open a bank account](/gameplay/how-to-open-a-bank-account-in-gta-6/)."
 sources:
+  - label: "GamingBible: players discover abandoned car money stash (Dec 14, 2026)"
+    url: "https://www.gamingbible.com/news/gta-6-abandoned-car-money-stash-location-guide-315429-20261214"
   - label: "ComicBook: players found a new infinite spawn money glitch (Dec 14, 2026)"
     url: "https://comicbook.com/gaming/news/gta-6-players-found-a-new-infinite-spawn-money-glitch-where-to-go-how-to-do-it/"
   - label: "VICE: GTA 6 money glitch after patch, how to duplicate money (Dec 9, 2026)"
@@ -86,6 +92,7 @@ order: 88
 - Whether the red barn glitch is really gone for everyone. Only player reports say so.
 - Whether the Hand Over Bag trick works on Xbox as well as PS5. VICE only gives PS5 buttons.
 - Whether the Hand Over Bag trick has a cap, like the old glitch did at roughly $270,000–$330,000 a bag.
+- How long the Cottonmouth Lake swamp car keeps respawning. Two outlets describe it, but players report it stopping after a few trips or not working at all.
 - The trunk reload and Scooter Bros car duplication tricks. Only one outlet describes them.
 
 ## Related guides

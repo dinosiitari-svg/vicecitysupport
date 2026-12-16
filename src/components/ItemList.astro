@@ -1,6 +1,7 @@
 ---
 // Numbered steps / location list, optionally with a saved checklist.
 import mapData from '../data/map-markers.json';
+import { htmlWithLinks } from '../lib/inline';
 
 interface Props {
   storageKey: string;
@@ -52,10 +53,10 @@ const mapHref = (it: { pin?: string; mapCat?: string }) => {
       {canCheck ? (
         <label>
           <input type="checkbox" data-key={it.title} aria-label={`Mark "${it.title}" as found`} />
-          <span><span class="t">{it.title}</span>{it.detail && <div class="d" set:html={it.detail} />}{mapHref(it) && (<a class="map-link" href={mapHref(it)}><span aria-hidden="true">&#128205;</span> {it.pin ? 'Show on map' : 'Show all on map'}</a>)}</span>
+          <span><span class="t">{it.title}</span>{it.detail && <div class="d" set:html={htmlWithLinks(it.detail)} />}{mapHref(it) && (<a class="map-link" href={mapHref(it)}><span aria-hidden="true">&#128205;</span> {it.pin ? 'Show on map' : 'Show all on map'}</a>)}</span>
         </label>
       ) : (
-        <span><span class="t">{it.title}</span>{it.detail && <div class="d" set:html={it.detail} />}{mapHref(it) && (<a class="map-link" href={mapHref(it)}><span aria-hidden="true">&#128205;</span> {it.pin ? 'Show on map' : 'Show all on map'}</a>)}</span>
+        <span><span class="t">{it.title}</span>{it.detail && <div class="d" set:html={htmlWithLinks(it.detail)} />}{mapHref(it) && (<a class="map-link" href={mapHref(it)}><span aria-hidden="true">&#128205;</span> {it.pin ? 'Show on map' : 'Show all on map'}</a>)}</span>
       )}
     </li>
   ))}
