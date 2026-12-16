@@ -37,4 +37,10 @@ order: 2
 - **Confirmed:** Leonida is Rockstar's largest world so far, described by the developers as roughly **twice the size of GTA V's map**.
 - **Not confirmed:** any exact figure in square miles or kilometres. Numbers you see online are fan estimates.
 
-The list above only includes regions Rockstar has named on its official site. More areas will be added after launch once we've explored them.
+The list above only includes regions Rockstar has named on its official site.
+
+## Related guides
+
+- [What are the regions on the GTA 6 map?](/map/map-regions-overview/) (all six regions and the five counties)
+- [How to unlock the full map](/gameplay/how-to-unlock-the-full-map-in-gta-6/)
+- [GTA 6 interactive map](/map/interactive/)

@@ -47,6 +47,7 @@ order: 52
 
 - [Where to find a plane](/gameplay/where-to-find-a-plane-in-gta-6/)
 - [How big is the GTA 6 map?](/launch/how-big-is-the-gta-6-map/)
+- [What are the regions on the GTA 6 map?](/map/map-regions-overview/)
 - [How to get a helicopter](/gameplay/how-to-get-a-helicopter-in-gta-6/)
 - [How to get a fighter jet](/gameplay/how-to-get-a-fighter-jet-in-gta-6/)
 - [Where is the airport?](/gameplay/where-is-the-airport-in-gta-6/)
