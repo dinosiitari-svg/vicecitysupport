@@ -1,10 +1,10 @@
 ---
 question: "Where can you find free weapons early in GTA 6?"
-answer: "Launch-week guides report several guns you can pick up for free in the first hours, mostly around Grassrivers, Hamlet and the Leonida Keys: a small-game rifle at the Kingfisher Compound, two versions of the Laird 350 sniper rifle (one from a roadside encounter, one in a motel near Hamlet), Donnie's revolver from an early mission, two shotguns and a pistol hidden on islands and in sheds, and an SMG, assault rifle and pistol in a warehouse in South Vice-Dale County."
+answer: "Launch-week guides report several guns you can pick up for free in the first hours, mostly around Grassrivers, Hamlet and the Leonida Keys: a small-game rifle at the Kingfisher Compound, two versions of the Laird 350 sniper rifle (one from a roadside encounter, one in a motel near Hamlet), Donnie's revolver from an early mission, two shotguns and a pistol hidden on islands and in sheds, and an SMG, assault rifle and pistol in a warehouse in South Vice-Dale County. In mid-December players also found a locked weapons room in Bluegrass, South Vice-Dale, with eleven guns, grenades and body armor that reportedly restock every in-game day."
 description: "Free GTA 6 weapons you can grab early: where to find the Kingfisher rifle, Laird 350 sniper, hidden shotguns and the South Vice-Dale warehouse guns."
 status: verifying
-statusNote: "From three launch-week guides plus one press article, not checked in-game yet. Guides disagree on small details, noted below."
-updated: 2026-12-12
+statusNote: "From three launch-week guides plus four press articles (the Bluegrass weapons room from GameRant, ScreenRant and GamingHQ, 14-15 December 2026), not checked in-game yet. Guides disagree on small details, noted below."
+updated: 2026-12-17
 listType: locations
 listTitle: "Free weapons reported so far"
 checklist: true
@@ -25,6 +25,8 @@ items:
     detail: "A warehouse a few miles from Jason's house. The SMG is on the floor to the right of the entrance, the rifle lies by a body and the pistol is on an office table. The building is also full of loot worth selling."
   - title: "Donnie's H&L .38 Revolver: the mission Don Gone"
     detail: "During the story mission, take the revolver out of the car's trunk before the car is destroyed. If the car goes up first, the gun is gone."
+  - title: "Eleven guns, grenades and body armor: blue-door weapons room, Bluegrass, South Vice-Dale"
+    detail: "A hangar-like building under a railroad bridge in Bluegrass, south-west of Vice City International Airport and north of Hamlet, next to a wall painted with a FOR SALE sign. The big blue sliding door is locked. GameRant and GamingHQ open it by standing at the door and switching between Jason and Lucia several times. ScreenRant instead rams it with the excavator parked beside the building. Inside: KZ-59, Duke 556, VF-G1, M306 TMR, VF5, PD-90, Schlamm DW-9, Girardi Super 400, Schlamm DRX, Duke 1922 and Kalinga .50, plus knives, grenades and body armor. Some guns come with attachments. These are ordinary guns, not unique variants."
 faq:
   - q: "Do you keep free weapons if you die?"
     a: "One guide says these unique variants stay unlocked for good and can be taken out of any Ammu-Nation weapon locker, even if you never bought the standard gun. Loose guns you pick up off the ground are still lost when you die. See [what happens when you die](/gameplay/what-happens-when-you-die-in-gta-6/)."
@@ -34,11 +36,23 @@ faq:
     a: "Reports list cash, drugs, marked bills and a collectible card, all of which can be sold. A GamingBible article puts the total at around $14,000 for the building it calls Apollo Aggregates near Hamlet, which looks like the same place. See [how to make money](/gameplay/how-to-make-money-in-gta-6/)."
   - q: "Can you customise these unique guns?"
     a: "Reportedly not. One guide says their attachments are fixed, but that Jason and Lucia share them."
+  - q: "Do the guns in the Bluegrass weapons room respawn?"
+    a: "Reportedly yes, every in-game day, and the blue door stays open once you've opened it. GameRant says it tested this. GamingHQ says it hasn't, and GameRant warns a future patch may close the trick."
+  - q: "Can you open the Bluegrass weapons room in Chapter 4?"
+    a: "Maybe not with the character-switch trick, because it needs both Jason and Lucia and the story keeps them apart in Chapter 4. The excavator method from ScreenRant doesn't need a switch, but we haven't seen anyone confirm it works in that chapter."
+  - q: "Is the Bluegrass weapons room the same as the South Vice-Dale warehouse?"
+    a: "No, as far as the reports go. The early warehouse is open and holds three unique guns plus loot to sell. The Bluegrass room sits under a railroad bridge behind a locked blue door and holds ordinary guns, armor and grenades that restock."
   - q: "Where do you buy the rest of the guns?"
     a: "At gun stores. Only the Expanded stores sell sniper rifles, LMGs and launchers. See [where to buy guns](/gameplay/where-to-buy-guns-in-gta-6/)."
   - q: "Can you miss any unique weapons?"
     a: "Yes. A few story guns, Donnie's revolver among them, are gone for good if you leave without them. See [which unique weapons are missable](/gameplay/which-unique-weapons-are-missable-in-gta-6/)."
 sources:
+  - label: "GameRant: GTA 6's newly discovered secret warehouse (14 Dec 2026)"
+    url: "https://gamerant.com/gta-6-hidden-warehouse-weapons-vice-dale-location/"
+  - label: "ScreenRant: GTA 6 player finds secret warehouse filled with weapons (15 Dec 2026)"
+    url: "https://screenrant.com/gta-6-hidden-warehouse-secret-weapons/"
+  - label: "GamingHQ: secret warehouse filled with free weapons (15 Dec 2026)"
+    url: "https://gaminghq.eu/2026/12/15/gta-6-hidden-weapons-warehouse/"
   - label: "NoobFeed: GTA 6 early game guns guide"
     url: "https://www.noobfeed.com/articles/gta-6-early-game-guns"
   - label: "GamingBible: hidden warehouse with easy money"
@@ -60,9 +74,10 @@ None of these spots are on our map yet because the guides describe them in words
 
 - [How weapons and the weapon wheel work](/gameplay/how-do-weapons-work-in-gta-6/)
 - [Where to buy guns](/gameplay/where-to-buy-guns-in-gta-6/)
+- [How to get body armor](/gameplay/how-to-get-body-armor-in-gta-6/)
 - [How to make money](/gameplay/how-to-make-money-in-gta-6/)
 - [Beginner tips for your first hours](/gameplay/gta-6-tips-for-beginners/)
 
 ## What isn't confirmed yet
 
-Whether the unique guns really stay in your locker for good (one guide only), whether the pickups respawn, exact spots for every location, and whether the warehouse loot comes back after a while.
+Whether the unique guns really stay in your locker for good (one guide only), whether the pickups respawn, exact spots for every location, whether the warehouse loot comes back after a while, and whether the Bluegrass blue-door trick still works after future patches (it looks like an exploit rather than an intended feature).

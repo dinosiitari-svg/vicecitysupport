@@ -4,7 +4,7 @@ answer: "Jewelry stores open up in Chapter 3 through Yasmani's jewelry jobs, whi
 description: "How to rob jewelry stores in GTA 6: when they unlock, the quiet Snap Gun route, the alarm, safe codes, payouts and where to sell the jewelry."
 status: verifying
 statusNote: "From launch guides and a player guide (published 18–26 November 2026). Payouts differ between sources and we haven't tested a robbery in-game yet."
-updated: 2026-12-13
+updated: 2026-12-17
 listType: steps
 listTitle: "How to rob a jewelry store, step by step"
 items:
@@ -43,6 +43,8 @@ faq:
     a: "All That Glitters is a small, low-end jewelry store in an open-air, pedestrian-only shopping complex in Downtown Vice City near the docks. GameRant (1 Dec) rates it medium security with a take of $9,000 to $20,000. Park on the service road west of the store with the engine running, go in masked, get the armed guards to kneel, then jump the counter and Snap Gun the white back-room door. The alarm panel is on the wall by that door. The small safe next to the door has no code: you pick it with the right stick. Its cameras upload to the cloud, so you can't wipe the footage. Change your outfit afterwards instead. Sell the jewelry to Yasmani."
   - q: "Do all jewelry stores have a safe code?"
     a: "No. GameRant says the All That Glitters safe is lockpicked rather than opened with a code, and its footage can't be destroyed, so the steps above vary by store. Check the back office for a note, and if there isn't one, look for a lockpick prompt on the safe."
+  - q: "How many jewelry stores are there in GTA 6?"
+    a: "20, according to games.gg, KeenGamer and Stealthy Gaming. Most are in Vice City (Vice-Dale County), with two in Mariana County (the Keys and Grassrivers) and three in Leonard County. Together with 15 pawn shops they make up the 35 [Smash 'n' Grabs](/gameplay/how-do-smash-and-grab-robberies-work-in-gta-6/)."
   - q: "Are there trophies for robbing jewelry stores?"
     a: "One guide names Sneakthief (a robbery done without being seen) and Retail Therapy (three shops back to back with your partner without losing the wanted level). We haven't checked the exact conditions."
 sources:
@@ -62,7 +64,6 @@ order: 85
 - Which stores use a coded safe and which use a lockpicked one, and which have cloud cameras you can't wipe.
 - The real payout per store. The two figure sets we found don't match.
 - How long a robbed store stays closed before you can hit it again.
-- How many jewelry stores there are in total. Our [Smash 'n' Grabs page](/gameplay/how-do-smash-and-grab-robberies-work-in-gta-6/) has one guide's count of pawn shops and jewelry stores together.
 - The exact conditions for the Sneakthief and Retail Therapy trophies.
 
 ## Related guides

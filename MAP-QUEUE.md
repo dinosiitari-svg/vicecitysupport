@@ -19,6 +19,11 @@ Set `"status": "confirmed"` only once you've seen it in-game yourself.
 
 ## Pending
 
+### 2026-12-17 00:15 · Weapons · "Blue-door weapons room, Bluegrass (11 guns, grenades, body armor; restocks daily)"
+- Source: https://gaminghq.eu/2026/12/15/gta-6-hidden-weapons-warehouse/ (15 Dec) plus GameRant (14 Dec) and ScreenRant (15 Dec); no coordinates
+- Hangar-like building under a railroad bridge in Bluegrass, South Vice-Dale County: south-west of Vice City International Airport, north of Hamlet. Large blue sliding door, next to a building with FOR SALE painted on the wall; excavator parked beside it. Opened by switching Jason/Lucia at the door or ramming it with the excavator.
+- Suggested category: weapons. Page: /gameplay/where-to-find-free-weapons-in-gta-6/
+
 ### 2026-12-15 06:15 · Gang hideout · "Kolts Stash House, Port Gellhorn (Kolts & Associates; no-code safe, vent cash, Kolt 556 rifle)"
 - Source: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-stash-house-guide-safe-vent-cash-556-rifle/ (upd. 12 Dec) plus KeenGamer and GTA BOOM; no coordinates
 - Small house in the residential streets of north Port Gellhorn, Kelly County: just north-west of the Wasteland Off-Road mod shop, a few streets east of Brooks Boatworks. Back fence and pool behind it.

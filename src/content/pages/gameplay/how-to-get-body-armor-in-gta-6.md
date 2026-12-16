@@ -4,7 +4,7 @@ answer: "You can buy body armor at gun stores or take it for free from police pa
 description: "Where to buy body armor in GTA 6, the price, free vests in police car trunks, how to equip armor and what happens when it runs out."
 status: verifying
 statusNote: "From launch-week guides (Dexerto, PPE.pl, Critical Hits). They don't contradict each other, but each covers a different part, and they name different shops. The $250 price comes from a single guide. We haven't tested these ourselves yet."
-updated: 2026-11-28
+updated: 2026-12-17
 listType: steps
 listTitle: "How to get and use body armor"
 items:
@@ -24,7 +24,7 @@ faq:
   - q: "How much does body armor cost in GTA 6?"
     a: "Dexerto lists it at $250. We haven't seen a second source give a price yet. Remember that pocket cash only covers buys up to about $1,000, and bigger purchases come out of your BuckMe account."
   - q: "Can you get free body armor in GTA 6?"
-    a: "Yes, according to Critical Hits: police patrol car trunks hold vests. The trunk is alarmed, so either use the slim jim from Moses (Chapter 2) or accept the alarm. Police pickups have open beds with weapons and ammo, but the guide doesn't list armor in them."
+    a: "Yes, according to Critical Hits: police patrol car trunks hold vests. The trunk is alarmed, so either use the slim jim from Moses (Chapter 2) or accept the alarm. Police pickups have open beds with weapons and ammo, but the guide doesn't list armor in them. Press reports from mid-December also describe a locked weapons room in Bluegrass, South Vice-Dale, with black body armor that reportedly restocks every in-game day. See [where to find free weapons](/gameplay/where-to-find-free-weapons-in-gta-6/)."
   - q: "Can you repair body armor in GTA 6?"
     a: "No. PPE.pl says a damaged vest stays damaged, so you need a new one."
   - q: "Why can't I wear body armor and a parachute at the same time?"

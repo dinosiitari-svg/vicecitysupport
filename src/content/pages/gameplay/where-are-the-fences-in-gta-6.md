@@ -51,5 +51,6 @@ order: 27
 
 - [How gang Illegal Operations work](/gameplay/how-do-gang-illegal-operations-work-in-gta-6/)
 - [How robberies work](/gameplay/how-do-robberies-work-in-gta-6/)
+- [How Smash 'n' Grab robberies work](/gameplay/how-do-smash-and-grab-robberies-work-in-gta-6/)
 - [How to sell cars](/gameplay/how-to-sell-cars-in-gta-6/)
 - [How to make money](/gameplay/how-to-make-money-in-gta-6/)

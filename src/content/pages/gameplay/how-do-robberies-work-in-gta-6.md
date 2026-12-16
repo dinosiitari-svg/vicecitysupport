@@ -48,7 +48,7 @@ faq:
   - q: "Can you rob ATMs in GTA 6?"
     a: "Yes, by ripping towable ATMs out of the wall with a winch vehicle and breaking the cash cassettes open. See [how to rob an ATM](/gameplay/how-to-rob-an-atm-in-gta-6/)."
   - q: "What are Smash 'n' Grabs?"
-    a: "Pawn shop and jewelry store robberies. One launch guide counts 35 of them, with 34 needed for 100%. See [how Smash 'n' Grabs work](/gameplay/how-do-smash-and-grab-robberies-work-in-gta-6/)."
+    a: "Pawn shop and jewelry store robberies. Guides count 35 of them (15 pawn shops, 20 jewelry stores), with 34 needed for 100%. See [how Smash 'n' Grabs work](/gameplay/how-do-smash-and-grab-robberies-work-in-gta-6/)."
 sources:
   - label: "PowerPyx: GTA 6 all Smash 'n' Grabs locations"
     url: "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
