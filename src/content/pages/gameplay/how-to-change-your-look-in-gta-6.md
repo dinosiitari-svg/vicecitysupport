@@ -4,14 +4,14 @@ answer: "You can't create your own character in GTA 6, but you can restyle Jason
 description: "GTA 6 character customization explained: clothes shops, haircuts, salons, tattoos, gym and weight, and how your outfit affects the police."
 status: verifying
 statusNote: "Shops and editions are from Rockstar's official details; makeup wear, hygiene and fatigue details come from post-launch player reports and guides, so treat those as unconfirmed until we've checked them in-game."
-updated: 2026-12-17
+updated: 2026-12-18
 listType: steps
 listTitle: "Ways to change Jason and Lucia's look"
 items:
   - title: "Buy clothes at clothing stores"
     detail: "Shops across the map sell outfits for both leads. Each store has its own stock, so it's worth checking more than one."
   - title: "Keep spare outfits in your car"
-    detail: "Your vehicle's trunk can hold a change of clothes, so you don't need to go home to swap outfits."
+    detail: "Save up to 10 outfits per character at a safehouse wardrobe (Jason and Lucia have separate ones), then toggle Add to Trunk on up to 5 of them. Your registered personal car then carries them, so you can change without going home. Stolen cars have no outfit storage until you register them."
   - title: "Get a proper haircut at a barber or salon"
     detail: "Barbers and salons have standard cuts plus signature styles you can only get at that particular shop."
   - title: "Trim or shave at a safehouse"
@@ -28,7 +28,9 @@ faq:
   - q: "Is there a character creator in GTA 6?"
     a: "No. The story is played as Jason and Lucia, and you change their hair, clothes, tattoos and build rather than their face or body shape. No online mode with a creator has been detailed yet."
   - q: "Does changing clothes help you escape the police?"
-    a: "Reportedly yes. Police describe you by your clothes, your vehicle and whether you're together, so changing into a new outfit can lose a description. A hat, glasses or a new haircut reportedly isn't enough on its own."
+    a: "Partly, and guides disagree on how much. Police describe you by your clothes, your vehicle and whether you're together, so changing into a new outfit can lose the clothing part of that description. VGC calls it the quickest way to lower your wanted level; GAMES.GG says a full outfit swap clears only the clothing icon, not your stars or the car and body descriptions. A hat, glasses or a new haircut reportedly isn't enough on its own."
+  - q: "How many outfits can you save in GTA 6?"
+    a: "Post-launch guides agree on 10 saved outfit slots per character at a wardrobe, plus up to 5 outfits stored in your personal car's trunk. Removing an outfit from the trunk doesn't delete it from the wardrobe. One guide says clothes taken from people in the world aren't kept until you get back to a safehouse, while bought or earned clothes go straight into the wardrobe. See [how safehouses work](/gameplay/how-do-safehouses-work-in-gta-6/)."
   - q: "Can Lucia wear makeup in GTA 6?"
     a: "Yes, at Sara's Unisex Salon, which also does nails for Lucia and facial hair for Jason. That salon is part of the Ultimate Edition."
   - q: "Why is Lucia's makeup smudged in GTA 6?"
@@ -44,6 +46,12 @@ faq:
   - q: "What clothes do you get from the pre-order bonus?"
     a: "The Vintage Vice City pack gives Jason a pastel suit and a new haircut, and Lucia a red sequin dress and curled hair. Rockstar says it covers purchases made before November 20, 2026."
 sources:
+  - label: "GAMES.GG: how to change clothes and save outfits (updated 9 Dec 2026)"
+    url: "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-change-clothes-save-outfits/"
+  - label: "All Things How: how to save outfits and store them in your trunk (24 Nov 2026)"
+    url: "https://allthings.how/gta-6-how-to-save-outfits-store-in-trunk/"
+  - label: "VGC: how to change clothes in GTA 6 (18 Nov 2026)"
+    url: "https://www.videogameschronicle.com/guide/how-to-change-clothes-in-gta-6/"
   - label: "XboxPlay: how to reapply Lucia's makeup and fix smudging (9 Dec 2026)"
     url: "https://xboxplay.games/gta-6/gta-6-how-to-reapply-lucia-aposs-makeup-fix-smudging-77860"
   - label: "Critical Hits: como reaplicar a maquiagem de Lucia (2 Dec 2026, Portuguese)"

@@ -4,7 +4,7 @@ answer: "GTA 6's biggest changes are a reworked wanted system that depends on wi
 description: "Every new GTA 6 gameplay mechanic in one list: wanted system, character switching, driving, carjacking, respawns, money, robberies and more."
 status: verifying
 statusNote: "Collected from Rockstar's interviews and press previews. We're testing each one in-game and will update as we go."
-updated: 2026-12-17
+updated: 2026-12-18
 listType: steps
 listTitle: "New and changed mechanics"
 items:
@@ -45,7 +45,7 @@ items:
   - title: "Three kinds of money"
     detail: "Bank balance is safe, carried cash is capped and lost on death, and loot must be fenced before it's money."
   - title: "Safehouses come with the story"
-    detail: "You don't buy them; they work like a home base, similar to the camp in Red Dead Redemption 2."
+    detail: "Five story safehouses (Key Lento, Starlet Motel, Bayside, Y Hotel, Pegassi Towers) with beds, showers, mirrors and 10-slot wardrobes; you can't buy homes, only garages (player guides)."
   - title: "Police hidden from the minimap"
     detail: "Officers reportedly no longer appear on the minimap; the Focus ability shows nearby police instead."
   - title: "Restyle Jason and Lucia"
