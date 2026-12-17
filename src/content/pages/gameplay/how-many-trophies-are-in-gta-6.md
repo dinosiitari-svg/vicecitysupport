@@ -3,8 +3,8 @@ question: "How many trophies are in GTA 6?"
 answer: "GTA 6 has 55 trophies on PlayStation and 55 achievements worth 1,000 Gamerscore on Xbox. Every one of them can be earned in single player, there are no GTA Online trophies yet, and launch-week guides put the Platinum at around 200 hours with one trophy that may be missable."
 description: "GTA 6 has 55 trophies: grade breakdown, time to Platinum, the one possibly missable trophy, cheats, hidden trophies and the hardest ones."
 status: verifying
-statusNote: "Counts and conditions come from launch-week trophy guides. The grade breakdown and missable warning come from a single guide, and some hidden trophy conditions are still unsolved."
-updated: 2026-11-23
+statusNote: "Counts and conditions come from launch-week trophy guides. The grade breakdown and missable warning come from a single guide, and some hidden trophy conditions are still unsolved. The Xbox suspension issue is confirmed by Xbox Support (14 Dec)."
+updated: 2026-12-17
 listType: steps
 listTitle: "GTA 6 trophies at a glance"
 items:
@@ -22,6 +22,8 @@ items:
     detail: "Cheats only unlock after the story. Using one turns off trophies and saving for that session, so reload a save before you go trophy hunting again."
   - title: "No mission replay and no New Game Plus"
     detail: "There's no replay menu or medal system. Missable story moments can only be redone by loading one of your 15 manual saves, so keep a few spread out."
+  - title: "Xbox: turn off auto-sharing before Chapter 2"
+    detail: "A crudely named story achievement for finishing Chapter 2 got some Xbox players a two-day communication suspension when it auto-posted to their activity feed and was reported. Xbox says it has fixed this and is lifting those suspensions, but switching off automatic achievement sharing avoids it entirely."
   - title: "The hardest one: A Long Road"
     detail: "A Long Road (Gold) is 100% completion. It covers every collectible type, activity medals, 300 stunts, 200 vehicles and much more, which is where most of the 200 hours goes."
 faq:
@@ -37,6 +39,16 @@ faq:
     a: "Yes. You return to free roam after the ending, and the 100% checklist and cheats open up then, so most of the clean-up happens after the story."
   - q: "Is it the same list on PS5 and Xbox?"
     a: "Yes, the same 55 entries. PS5 gets a Platinum, Xbox gets 1,000 Gamerscore."
+  - q: "Why did Xbox players get suspended for a GTA 6 achievement?"
+    a: "The achievement for finishing Chapter 2 has a profane name (printed by the press as \"T*ts A** Drug Money\"). Xbox shares unlocked achievements to your activity feed by default, other players reported those posts, and Xbox's automatic moderation handed out two-day suspensions from messaging, voice chat and the activity feed. Nothing you did in the game was against the rules."
+  - q: "Has Xbox fixed the GTA 6 achievement suspensions?"
+    a: "Yes, according to Xbox Support's statement on 14 December 2026: some accounts \"were incorrectly suspended by our systems\", Xbox has \"issued a fix\" and has begun removing suspensions given for this reason. Reports describe the removals as automatic, so no appeal should be needed. Xbox hasn't said how many players were affected or when every case will be cleared."
+  - q: "How do I stop GTA 6 achievements being shared on Xbox?"
+    a: "Open Settings, go to Preferences, then Activity feed, and untick sharing achievements automatically. For extra safety you can set who can see your activity feed and game history to Only me under Privacy & online safety. This stops the Chapter 2 achievement from appearing publicly at all."
+  - q: "What if I still have a suspension from the GTA 6 achievement?"
+    a: "It was only two days long, so it may simply run out. If it's still showing after Xbox's fix, open a case review on Xbox's Enforcement page (support.xbox.com) rather than contacting the general help desk, and mention that it came from the auto-shared GTA 6 Chapter 2 achievement."
+  - q: "Does the PS5 trophy cause the same problem?"
+    a: "No suspensions have been reported on PlayStation. TweakTown notes the PS5 has a similarly named trophy, but the bans were tied to Xbox's activity feed and moderation system."
 sources:
   - label: "KeenGamer: GTA 6 trophy guide and Platinum roadmap (19 Nov)"
     url: "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/"
@@ -44,6 +56,14 @@ sources:
     url: "https://www.gtaboom.com/every-gta-6-trophy-and-achievement-at-launch-and-how-to-unlock-them-fc5f"
   - label: "GamesRadar+: GTA 6 trophy and achievement list"
     url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-trophy-achievement-list/"
+  - label: "GodisaGeek: Xbox reverses GTA 6 suspensions triggered by profane Chapter 2 achievement (14 Dec)"
+    url: "https://godisageek.com/2026/12/xbox-reverses-gta6-suspension/"
+  - label: "Insider Gaming: Xbox issues statement on accounts suspended over GTA 6 achievement (14 Dec)"
+    url: "https://insider-gaming.com/xbox-issues-statement-on-ai-mods-banning-accounts-over-gta-6-achievement/"
+  - label: "TweakTown: Xbox admits it suspended players by accident over a GTA 6 achievement (14 Dec)"
+    url: "https://www.tweaktown.com/news/115273/xbox-admits-it-banned-players-by-accident-for-unlocking-crudely-named-gta-6-achievement/index.html"
+  - label: "Beebom: GTA 6 achievement got Xbox players suspended, Microsoft fixes the issue (14 Dec)"
+    url: "https://beebom.com/gta-6-nsfw-achievement-xbox-players-suspended-microsoft-fixes-issue/"
 order: 55
 ---
 
@@ -56,8 +76,13 @@ order: 55
 - **Cunning Stunts**: 250 stunts. See [how stunt jumps work](/gameplay/how-do-stunt-jumps-work-in-gta-6/).
 - **Hot Together**: escape a four-star wanted level with your partner. See [how the wanted system works](/gameplay/how-does-the-wanted-system-work-in-gta-6/).
 
+## Xbox players: the Chapter 2 achievement and suspensions
+
+In mid-December some Xbox players were hit with two-day communication suspensions right after finishing Chapter 2. The achievement for it has a crude name, Xbox posted it to their activity feed automatically, and reports from other players set off Xbox's automatic moderation. On 14 December Xbox Support said the accounts were "incorrectly suspended", that a fix was in, and that it had started removing those suspensions. If you're playing on Xbox and want to be safe, turn off automatic achievement sharing (Settings > Preferences > Activity feed) before you finish Chapter 2. Rockstar hasn't commented, and there's no sign of the achievement being renamed.
+
 ## What isn't confirmed yet
 
+- Whether every suspension from the Chapter 2 achievement has been cleared. Xbox gave no numbers or timeline, and a few later headlines claim new suspensions; none of those has been confirmed by Xbox.
 - The grade split (2 Gold, 6 Silver, 46 Bronze) comes from one guide only.
 - Whether Lucia's Chapter 1 meditation really is gone for good if you skip it.
 - Exact conditions for several hidden trophies. Guides still disagree or only give hints for some of them.

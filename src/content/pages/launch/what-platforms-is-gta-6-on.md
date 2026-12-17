@@ -5,7 +5,7 @@ answer: "GTA 6 is on PlayStation 5 and Xbox Series X|S, released November 19, 20
 description: "GTA 6 platforms confirmed: PS5 and Xbox Series X|S. Is it on PC, PS4, Xbox One or Switch 2? Here's what Rockstar has actually announced."
 status: verified
 lastVerified: 2026-11-13
-updated: 2026-12-11
+updated: 2026-12-17
 listType: locations
 listTitle: "Platform status at launch"
 items:
@@ -43,6 +43,8 @@ sources:
     url: "https://www.yahoo.com/news/us/articles/gta-6-pc-port-developer-181736500.html"
   - label: "PC Games Hardware: fan port reporting 25 fps was online for just an hour (26 Nov)"
     url: "https://www.pcgameshardware.de/GTA-6-Spiel-55239/News/GTA-6-PC-port-reports-25-fps-and-suddenly-goes-offline-1561150/"
+  - label: "Hypebeast: Take-Two's new takedown notices and what they suggest about a PC version (Dec)"
+    url: "https://hypebeast.com/2026/12/take-two-confirms-grand-theft-auto-6-pc-release"
   - label: "GTA BOOM: do the new Rockstar Steam entries mean GTA 6 is coming to PC? (9 Dec)"
     url: "https://www.gtaboom.com/do-the-new-steam-entries-by-rockstar-mean-gta-6-is-coming-to-pc-soon-not-yet-2285"
   - label: "Dexerto: GTA 6 PC reveal rumour falls apart after SteamDB listings point to GTA 5 (9 Dec)"
@@ -69,6 +71,7 @@ Since then the projects have been shutting down one by one:
 
 - **3 December:** Take-Two filed another GitHub takedown notice against a project building a PC version from the console releases. The notice says unauthorised parties got hold of PS5 and Xbox builds from around 20 November, and that people were turning them into a PC build "prior to Take-Two's commercial release". Dexerto reads that wording as a hint that an official PC version is planned, but it isn't an announcement and gives no date.
 - **Early December:** another unofficial port, "Leonida Legacy", shut down. Its organisers said it had nothing to do with Rockstar and posted claims about a damages demand and an arrest, but Gadget Review found no official confirmation of any of it.
+- **Mid-December:** Hypebeast reports two more waves of Take-Two copyright notices covering 21 unauthorised GTA 6 projects, which GitHub applied to 141 repositories including forks. The notices repeat the "prior to Take-Two's commercial release" wording. Some headlines call this Take-Two "confirming" a PC version; it isn't one, and the only release window mentioned (early 2027) still comes from the unconfirmed GamesBeat report.
 
 Apart from those legal notices, Rockstar and Take-Two haven't commented on any of this. PC Games Hardware also warns that fake tracker sites and "finished port" downloads may carry malware.
 
