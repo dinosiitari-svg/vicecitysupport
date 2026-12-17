@@ -4,7 +4,7 @@ answer: "Safehouses in GTA 6 unlock through the story rather than being bought. 
 description: "GTA 6 safehouses explained: how you get them, what you can do inside, garages, stash boxes, vehicle storage and whether you can buy property."
 status: verifying
 statusNote: "Based on Rockstar's interviews and official pre-launch details. We're checking each feature in-game now that GTA 6 is out."
-updated: 2026-11-18
+updated: 2026-12-17
 listType: steps
 listTitle: "What you can do at a safehouse"
 items:
@@ -13,7 +13,7 @@ items:
   - title: "Use the space"
     detail: "Small interactions like grabbing a drink from the fridge, switching lights on and off, and adding items to the room."
   - title: "Change your look"
-    detail: "Basic haircuts and shaving at home. For more complex hairstyles you need a barber or salon."
+    detail: "Basic haircuts and shaving at home. For more complex hairstyles you need a barber or salon. Post-launch guides add that the bathroom mirror lets Lucia redo one of three basic makeup looks for free, and players report that a shower and a night's sleep clear the tired, unwashed look the leads pick up over time (unconfirmed)."
   - title: "Spend time with the other lead"
     detail: "Jason and Lucia keep their own schedules. If the other one is home, you can switch to them or spend time together. Other characters can drop by too."
   - title: "Park your vehicles"
@@ -34,6 +34,8 @@ faq:
   - q: "Can you change clothes at a safehouse?"
     a: "Probably, but it isn't confirmed. Spare clothes can be kept in your vehicle's trunk."
 sources:
+  - label: "XboxPlay: how to reapply Lucia's makeup and fix smudging (9 Dec 2026)"
+    url: "https://xboxplay.games/gta-6/gta-6-how-to-reapply-lucia-aposs-makeup-fix-smudging-77860"
   - label: "Gfinity: how safehouses work in GTA 6 (from IGN's Rob Nelson interview)"
     url: "https://www.gfinityesports.com/article/how-do-safehouses-work-in-gta-6-customization-supplies-activities-explained"
   - label: "GamesRadar: new GTA 6 activities and customization details"
@@ -49,6 +51,7 @@ In GTA V each lead had a fixed house you could save at, and Franklin could buy m
 
 - [How to make money in GTA 6](/gameplay/how-to-make-money-in-gta-6/)
 - [Switching between Jason and Lucia](/gameplay/can-you-switch-between-jason-and-lucia/)
+- [How character customization works (makeup, hygiene and wear)](/gameplay/how-to-change-your-look-in-gta-6/)
 
 ## What isn't confirmed yet
 
