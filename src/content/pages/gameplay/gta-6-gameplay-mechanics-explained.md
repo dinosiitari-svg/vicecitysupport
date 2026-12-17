@@ -4,7 +4,7 @@ answer: "GTA 6's biggest changes are a reworked wanted system that depends on wi
 description: "Every new GTA 6 gameplay mechanic in one list: wanted system, character switching, driving, carjacking, respawns, money, robberies and more."
 status: verifying
 statusNote: "Collected from Rockstar's interviews and press previews. We're testing each one in-game and will update as we go."
-updated: 2026-12-15
+updated: 2026-12-17
 listType: steps
 listTitle: "New and changed mechanics"
 items:
@@ -81,7 +81,7 @@ items:
   - title: "Buy-once parachutes"
     detail: "Buy a parachute at Ammu-Nation or find free ones on rooftops, then re-equip it from the rack after each jump."
   - title: "Personal vehicles and impound"
-    detail: "Register a car to make it yours; lost or impounded personal vehicles come back through Scooter Bros for a fee."
+    detail: "Register a car to make it yours; lost or impounded personal vehicles come back through Scooter Bros (about $550–$760 for an impound) or you break into the lot for free."
   - title: "Random encounters and secrets"
     detail: "Rare night-time events, like a UFO in the woods of Kelly County, can unlock hidden trophies."
   - title: "Gang Illegal Operations"
@@ -381,6 +381,7 @@ order: 0
 - [How many weapons you can carry](/gameplay/how-do-weapons-work-in-gta-6/)
 - [Every app on the GTA 6 phone](/gameplay/what-apps-are-on-the-gta-6-phone/)
 - [How to steal and keep cars](/gameplay/how-to-steal-and-keep-cars-in-gta-6/)
+- [How to get your impounded car back](/gameplay/how-to-get-your-impounded-car-back-in-gta-6/)
 - [Beginner tips for your first hours](/gameplay/gta-6-tips-for-beginners/)
 - [How the criminal profile works](/gameplay/how-does-the-criminal-profile-work-in-gta-6/)
 - [Fishing, hunting and side activities](/gameplay/can-you-fish-and-hunt-in-gta-6/)

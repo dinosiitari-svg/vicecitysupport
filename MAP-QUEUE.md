@@ -19,6 +19,11 @@ Set `"status": "confirmed"` only once you've seen it in-game yourself.
 
 ## Pending
 
+### 2026-12-17 12:15 · Police / impound · "Police impound lots (Key Lento, Hamlet, Port Gellhorn and others)"
+- Source: https://www.keengamer.com/articles/guides/gta-6-how-to-get-your-impounded-car-back-from-every-lot/ (upd. 8 Dec; says 11 lots, single source) plus https://allthings.how/gta-6-impounded-car-how-to-get-it-back/ (upd. 15 Dec); no coordinates
+- Key Lento: beside the police station, across from the Fleeca bank. Port Gellhorn: beside the police station on Butternut Road, east of the highway through town. Hamlet: scissor lift by a POLICE IMPOUND sign. Downtown Vice City: fenced yard next to the police station, through the VCPD / Parking Department garage. Crosstown: multi-storey police impound west of the Crosstown station (Infernus page). Others named: Capri, Ocean Beach, Washington Beach, Tequesta, Ambrosia, Waning Sands, Moreau.
+- Each lot sits next to a station; several stations are already on the map (police category), but the lots' exact offsets aren't described. Suggested category: police. Page: /gameplay/how-to-get-your-impounded-car-back-in-gta-6/
+
 ### 2026-12-17 00:15 · Weapons · "Blue-door weapons room, Bluegrass (11 guns, grenades, body armor; restocks daily)"
 - Source: https://gaminghq.eu/2026/12/15/gta-6-hidden-weapons-warehouse/ (15 Dec) plus GameRant (14 Dec) and ScreenRant (15 Dec); no coordinates
 - Hangar-like building under a railroad bridge in Bluegrass, South Vice-Dale County: south-west of Vice City International Airport, north of Hamlet. Large blue sliding door, next to a building with FOR SALE painted on the wall; excavator parked beside it. Opened by switching Jason/Lucia at the door or ramming it with the excavator.

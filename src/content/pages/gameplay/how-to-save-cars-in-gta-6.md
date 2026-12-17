@@ -5,7 +5,7 @@ answer: "To save a car in GTA 6 you register it as a personal vehicle: from Chap
 description: "Register the car at Moses (Chapter 2) or a Pay 'n' Spray (Chapter 3) to keep it. Plus trackers, garage slots and what happens to unsaved cars."
 status: verifying
 statusNote: "From launch-day guides. They disagree on a few details, like when tracker cars can be registered. We're checking in-game."
-updated: 2026-11-20
+updated: 2026-12-17
 listType: steps
 listTitle: "How to save a car"
 items:
@@ -27,7 +27,7 @@ faq:
   - q: "How many cars can you keep in GTA 6?"
     a: "You start with one personal vehicle slot per character. Garages add more; the trophy list counts 8 garages to buy. Older previews mentioned three slots at the start, but launch guides say one."
   - q: "How do you get your car back if it's impounded or destroyed?"
-    a: "The Scooter Bros app recovers a registered car for a fee. For free, find the impound lot under Personal in the map index and steal it back."
+    a: "From Chapter 2 the Scooter Bros app recovers a registered car for a $100 base fee plus distance (impound pickups have been reported at about $550–$760). For free, find the lot under Personal in the map index and break in, expecting one or two stars. See [how to get your impounded car back](/gameplay/how-to-get-your-impounded-car-back-in-gta-6/)."
   - q: "Where is my saved car?"
     a: "Your personal vehicle is always marked on the map."
 sources:
@@ -40,6 +40,7 @@ order: 34
 
 ## Related guides
 
+- [How to get your impounded car back](/gameplay/how-to-get-your-impounded-car-back-in-gta-6/)
 - [How to get the key cloner](/gameplay/how-to-get-the-key-cloner-in-gta-6/)
 - [How to remove an advanced tracker](/gameplay/how-to-remove-advanced-trackers-in-gta-6/)
 - [How to steal and keep cars](/gameplay/how-to-steal-and-keep-cars-in-gta-6/)

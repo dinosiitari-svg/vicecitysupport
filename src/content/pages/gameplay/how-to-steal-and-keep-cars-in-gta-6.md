@@ -5,7 +5,7 @@ answer: "Stealing a car in GTA 6 is no longer one button press. Occupied cars ca
 description: "GTA 6 car stealing explained: carjacking, hotwiring, slim jims and key cloners, trackers, saving a stolen car by registering it, garages and selling."
 status: verifying
 statusNote: "Based on Rockstar interviews and press previews from before launch. Sources disagree on a few details; we're checking them in-game now that GTA 6 is out."
-updated: 2026-11-20
+updated: 2026-12-17
 listType: steps
 listTitle: "How to steal a car and keep it"
 items:
@@ -37,7 +37,7 @@ faq:
   - q: "How many cars can you keep in GTA 6?"
     a: "Sources disagree. A launch-day GamesRadar guide says each character has one personal vehicle at a time, with more registered once you buy garages and have space. Earlier previews reported three slots at the start. There are 8 garage properties to buy, going by the trophy list. We're confirming the numbers in-game."
   - q: "How do you get your car back from the impound?"
-    a: "Dumping a car, or getting wasted or busted in your personal vehicle, usually sends it to the impound. The Scooter Bros app can recover it for a fee, but stash bags in the trunk may be lost. The free way: find the impound lot under Personal in the map index and steal the car back."
+    a: "Dumping a car, or getting wasted or busted in your personal vehicle, usually sends it to the impound. The Scooter Bros app can recover it for a fee, but stash bags in the trunk may be lost. The free way: find the impound lot under Personal in the map index and steal the car back (one or two stars). Full details: [how to get your impounded car back](/gameplay/how-to-get-your-impounded-car-back-in-gta-6/)."
   - q: "What happens if your car is destroyed?"
     a: "A registered personal vehicle can be recovered through Scooter Bros for a fee. An unregistered car is gone for good, along with anything in its trunk."
   - q: "Where is my car in GTA 6?"
@@ -80,6 +80,7 @@ Rockstar replaced GTA V's instant hot-wire with what it calls a stratified syste
 
 ## Related guides
 
+- [How to get your impounded car back](/gameplay/how-to-get-your-impounded-car-back-in-gta-6/)
 - [How to get the key cloner](/gameplay/how-to-get-the-key-cloner-in-gta-6/)
 - [How to remove an advanced tracker](/gameplay/how-to-remove-advanced-trackers-in-gta-6/)
 - [How to find rare cars and Randy's Wish List](/gameplay/how-to-find-rare-cars-in-gta-6/)
@@ -95,4 +96,4 @@ Rockstar replaced GTA V's instant hot-wire with what it calls a stratified syste
 
 ## What isn't confirmed yet
 
-The exact number of personal vehicle slots (sources disagree), garage, registration and impound prices, fence and Pay 'n' Spray locations, how much cars sell for, what mod shops offer beyond winches and modding registered cars, how fuel works, and whether the scanner is its own device or a phone app (sources name it differently).
+The exact number of personal vehicle slots (sources disagree), garage and registration prices, fence and Pay 'n' Spray locations, how much cars sell for, what mod shops offer beyond winches and modding registered cars, how fuel works, and whether the scanner is its own device or a phone app (sources name it differently).
