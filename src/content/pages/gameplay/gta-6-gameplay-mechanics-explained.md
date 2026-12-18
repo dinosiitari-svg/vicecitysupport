@@ -188,6 +188,8 @@ items:
     detail: "Bandanas and a ski mask are sold in shops, and Chapter 3's Credit Check gives you robbery masks; a mask hides your face but doesn't clear stars (launch guides)."
   - title: "Hurricanes are unlocked, not random from the start"
     detail: "Finishing Freddie's Strangers and Freaks questline unlocks hurricane weather, which then turns up at random in free roam (one walkthrough)."
+  - title: "No Christmas event or snow (yet)"
+    detail: "Rockstar hasn't announced any holiday event for GTA 6; snow clips are modded, and the festive event with snow running from 17 December is for GTA Online (GTA 5)."
   - title: "Melee: punch on Square, block and counter on Cross"
     detail: "Lock on with L2, punch with Square (hold for heavy), block or counter with a timed Cross, grab with R2 for throws, chokeholds and takedowns; Jason and Lucia each get a few special moves (launch guides)."
   - title: "Golf: two full courses and three mini golf courses"
@@ -449,6 +451,7 @@ order: 0
 - [How to remove an advanced tracker](/gameplay/how-to-remove-advanced-trackers-in-gta-6/)
 - [Where to find a plane](/gameplay/where-to-find-a-plane-in-gta-6/)
 - [How weather works (and why it rarely rains)](/gameplay/how-does-weather-work-in-gta-6/)
+- [Is there a Christmas event in GTA 6?](/gameplay/is-there-a-christmas-event-in-gta-6/)
 - [How to customize your car (mod shops)](/gameplay/how-to-customize-your-car-in-gta-6/)
 - [Secret missions that boost your stats](/gameplay/which-missions-increase-stats-in-gta-6/)
 - [Can you mod GTA 6?](/launch/can-you-mod-gta-6/)

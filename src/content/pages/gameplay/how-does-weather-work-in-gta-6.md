@@ -4,7 +4,7 @@ answer: "GTA 6's weather is local and moves across the map, so it can be raining
 description: "GTA 6 weather explained: weather types, why rain feels rare, the stuck-weather fix, how to find or change the weather, the Cycle Weather cheat and what rain does to driving."
 status: verifying
 statusNote: "The stuck-weather fix is in Rockstar's official 23 November patch notes. Everything else comes from launch-week guides and player reports, which don't all agree, plus Rockstar's pre-launch previews. We haven't tested it in-game ourselves yet."
-updated: 2026-12-14
+updated: 2026-12-18
 listType: steps
 listTitle: "How to get rain or a different weather in GTA 6"
 items:
@@ -34,7 +34,7 @@ faq:
   - q: "Can lightning start fires?"
     a: "One launch guide says lightning can set off small wildfires in the countryside. No other source has reported this yet."
   - q: "Does it snow in GTA 6?"
-    a: "Not in normal play. Clips of snowy Leonida have been going round since 5 December, but they come from a modder (nima02l on X), who says unused snow effects are already in the game files and switched them on with a mod menu. Rockstar hasn't announced snow or a Christmas event for GTA 6 and hasn't commented on the clips (GamingBible 7 Dec, Nacionale 8 Dec). GTA Online has had festive snow before, which is why players hope for it, but that's a guess for now. Don't download unofficial builds or mods to try it."
+    a: "Not in normal play. Clips of snowy Leonida have been going round since 5 December, but they come from a modder (nima02l on X), who says unused snow effects are already in the game files and switched them on with a mod menu. As of 18 December Rockstar hasn't announced snow or a Christmas event for GTA 6 and hasn't commented on the clips (GamingBible 7 Dec, IBTimes 17 Dec). The holiday event with snow that started on 17 December is for GTA Online (GTA 5), not GTA 6. Don't download unofficial builds or mods to try it. See [is there a Christmas event in GTA 6](/gameplay/is-there-a-christmas-event-in-gta-6/)."
   - q: "Can you change the weather without cheats?"
     a: "Not directly. You can drive to where a storm is, or sleep to move time on. The Cycle Weather cheat only works after the story, and using it turns off saving."
 sources:
@@ -73,6 +73,7 @@ order: 77
 ## Related guides
 
 - [How to unlock hurricane weather](/gameplay/how-to-unlock-hurricane-weather-in-gta-6/)
+- [Is there a Christmas event in GTA 6?](/gameplay/is-there-a-christmas-event-in-gta-6/)
 - [Are there cheats in GTA 6?](/gameplay/are-there-cheats-in-gta-6/)
 - [How to skip time and sleep](/gameplay/how-to-skip-time-and-sleep-in-gta-6/)
 - [What apps are on the GTA 6 phone?](/gameplay/what-apps-are-on-the-gta-6-phone/)
