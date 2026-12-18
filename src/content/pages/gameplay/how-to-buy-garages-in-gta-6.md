@@ -3,8 +3,8 @@ question: "How to buy garages in GTA 6"
 answer: "Garages go on sale once a Chapter 2 story mission gives you the Vice City Real Estate app. One guide counts 14 garages: 8 you buy (from about $4,000 to $40,000, roughly $160,000 for all of them), 4 the story hands you for free, and 2 that come with pre-order bonuses."
 description: "How GTA 6 garages work: when you can buy them, every reported garage with its area and price, free story garages and the pre-order garages."
 status: verifying
-statusNote: "Based on launch-week guides that don't fully agree on prices. Prices, names and unlock missions may change as we test them in-game."
-updated: 2026-12-09
+statusNote: "Based on post-launch guides (updated up to 2 Dec) that now mostly agree on prices. Prices, names and unlock missions may change as we test them in-game."
+updated: 2026-12-18
 listType: steps
 listTitle: "How to get more garage space"
 items:
@@ -39,6 +39,14 @@ faq:
     a: "Besides cars, guides say a garage holds your weapon loadout and can store illegal goods that contacts sell for you. Garages don't earn money."
   - q: "Why don't my bought garages show on the map?"
     a: "It's a reported bug. A player workaround collected by GTA6BUGS (29 Nov) is to open each garage once from the Vice City Real Estate app, which brought the icons back for most people who tried it. It isn't an official fix."
+  - q: "Which price list is right?"
+    a: "The one in the steps above. Four guides updated after launch week (VGC, FinalBoss, The Droid Guy and GamerFuzion) give exactly the same eight prices, from $4,000 at Mitchell Auto Center to $40,000 at Atlantic Court, $160,000 in total. The higher figures came from early launch-week lists."
+  - q: "How many cars can you store in total?"
+    a: "About 18 in the base game, according to two guides: 16 garage spaces (1 in each of the 8 bought garages, 1 at Port Gellhorn Station, 2 each at Thompson Court and NE 15th Street, 3 at Pegassi Residences) plus your two personal vehicles. Edition garages and the mural garage below would add to that."
+  - q: "Is there a secret garage in GTA 6?"
+    a: "One is reported. Guides passing on a PowerPyx report say finding all five 1010 murals opens Southside Storage, a garage with a 1010 Cheetah inside. Only one original source has it so far, so treat it as unconfirmed."
+  - q: "Does parking a car in a garage save it?"
+    a: "Not on its own. The car has to be registered first, at Moses' Port Gellhorn garage in Chapter 2 (it needs to have no tracker) or at a Pay 'n' Spray from Chapter 3. See our guide to saving cars."
   - q: "Can you buy a garage without the app?"
     a: "One report says you can also buy a garage by going to it in person. The app is the usual way."
 sources:
@@ -54,14 +62,23 @@ sources:
     url: "https://gta6bugs.com/news/gta-6-player-found-fixes-week-2"
   - label: "Red Bull: GTA 6 beginner's guide"
     url: "https://www.redbull.com/int-en/gta-6-beginners-guide"
+  - label: "VGC: can you buy houses in GTA 6? Property, garages and safehouses explained"
+    url: "https://www.videogameschronicle.com/guide/can-you-buy-houses-in-gta-6-property-garages-and-safehouses-explained/"
+  - label: "FinalBoss: GTA 6 safehouses and garages (updated 1 Dec)"
+    url: "https://finalboss.io/gta-6-safehouses-garages"
+  - label: "The Droid Guy: GTA 6 garages, prices and locations (updated 2 Dec)"
+    url: "https://thedroidguy.com/gta-6-garages-buy-prices-locations-1295199"
+  - label: "GamerFuzion: how to buy garages with the Vice City Real Estate app"
+    url: "https://www.gamerfuzion.com/gta-6-garages-how-to-buy-vice-city-real-estate-app/"
 order: 26
 ---
 
 ## What isn't confirmed yet
 
-- Prices: guides give three different price lists, and one gives Wyatt Motors two ways ($21,600 or $21,500).
-- Names: Mitchell or Mitchel Auto Center, and one guide's early list leaves out Store N' Bolt.
-- How many cars fit in most garages.
+- Prices: post-launch guides now agree on one list (above), but early lists differed, so check the app.
+- Names and spellings: Mitchell or Mitchel Auto Center, Vela Rota Drive or Driver, Belville or Bellville.
+- The total garage count: 13, 14 or more depending on whether a guide counts edition garages and the Southside Storage mural garage.
+- Whether the Southside Storage garage exists for everyone (one original source).
 - Whether you can sell a garage or move cars between garages freely.
 - The exact spots. Garages aren't on our map yet. We'll add them once we've checked them in-game.
 
@@ -69,6 +86,8 @@ order: 26
 
 - [How to steal and keep cars](/gameplay/how-to-steal-and-keep-cars-in-gta-6/)
 - [How to sell cars](/gameplay/how-to-sell-cars-in-gta-6/)
+- [How to save cars](/gameplay/how-to-save-cars-in-gta-6/)
+- [How to get your impounded car back](/gameplay/how-to-get-your-impounded-car-back-in-gta-6/)
 - [How safehouses work](/gameplay/how-do-safehouses-work-in-gta-6/)
 - [Can you buy property or businesses?](/gameplay/can-you-buy-property-in-gta-6/)
 - [How to claim the pre-order bonus](/launch/how-to-claim-the-gta-6-pre-order-bonus/)
