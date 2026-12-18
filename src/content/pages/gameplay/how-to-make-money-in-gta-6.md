@@ -4,7 +4,7 @@ answer: "In GTA 6 story mode you make money mainly by robbing places, from corne
 description: "How to make money in GTA 6: robberies, fencing loot, banking cash at ATMs, selling cards, and why you need money to progress the story."
 status: verifying
 statusNote: "Based on Rockstar interviews, press previews and early guides. Exact payouts aren't confirmed yet; we're testing in-game and will add real numbers."
-updated: 2026-12-02
+updated: 2026-12-18
 listType: steps
 listTitle: "The money loop, step by step"
 items:
@@ -45,6 +45,8 @@ faq:
     a: "Not confirmed. Rockstar has said safehouses come through the story rather than being bought, and whether you can buy businesses hasn't been confirmed."
   - q: "Is there a stock market in GTA 6?"
     a: "Rockstar hasn't confirmed one. We'll update this if one turns up in-game."
+  - q: "Is hunting worth it for money in GTA 6?"
+    a: "It's steady money but slow. Bret's 15 Target Decks pay about $94,000 in total if every carcass is in top condition. The best payouts are the last three unique Snapmatic animals, at up to $15,000, $16,750 and $18,250. Hunting is Jason-only and opens in Chapter 2. See our hunting guide for every deck's payout."
 sources:
   - label: "GTA Boom: early money at the motel tiger attack (19 Nov)"
     url: "https://www.gtaboom.com/gta-6-early-money-motel-tiger-attack-614c"
@@ -71,6 +73,7 @@ GTA 6 separates your money into three pots, and knowing the difference saves you
 
 ## Related guides
 
+- [How hunting works: all 15 Target Decks and payouts](/gameplay/how-does-hunting-work-in-gta-6/)
 - [Free weapons you can find early](/gameplay/where-to-find-free-weapons-in-gta-6/)
 - [How to find sunken treasure](/gameplay/how-to-find-sunken-treasure-in-gta-6/)
 - [How to unlock street races](/gameplay/how-to-unlock-street-races-in-gta-6/)

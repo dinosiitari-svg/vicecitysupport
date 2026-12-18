@@ -151,7 +151,7 @@ items:
   - title: "Capri's police have a secret"
     detail: "Get taken in by the Capri police and you're caged in a hidden lock-up; escaping wins a unique CPD Moreland 850 shotgun (player reports)."
   - title: "Hunting runs on Bret's Target Decks"
-    detail: "Jason unlocks hunting in Chapter 2 and works through 15 Target Decks; one clean head or heart shot gives the best-paying Pristine carcass."
+    detail: "Jason unlocks hunting in Chapter 2 and works through 15 Target Decks worth about $94,000, ending in three unique Snapmatic animals; clean kills pay most."
   - title: "Rare cars for Randy"
     detail: "From Chapter 3, Randy's Wish List asks for high-end cars, some parked only at set hours, with a bonus for undamaged deliveries."
   - title: "Free car repairs early on"

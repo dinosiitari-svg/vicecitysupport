@@ -4,7 +4,7 @@ answer: "Yes. GTA 6 has both, but they work differently: fishing is catch-and-re
 description: "How fishing and hunting work in GTA 6: catch-and-release fishing, selling hunting finds, Mount Kalaga, and the other side activities in Leonida."
 status: verifying
 statusNote: "Fishing controls and the hunting unlock come from launch-week player guides; only a few hunting prices have been reported so far. We're checking both in-game."
-updated: 2026-12-13
+updated: 2026-12-18
 listType: steps
 listTitle: "How fishing and hunting work"
 items:
@@ -37,7 +37,7 @@ items:
   - title: "Hunt in the wilds"
     detail: "Previews and wiki entries place hunting in Mount Kalaga National Park and Leonida's wetlands. After the first hunt, more hunting spots reportedly show on the map as purple markers."
   - title: "Sell what you collect"
-    detail: "Unlike fishing, hunting earns money: you sell carcasses to Bret at Killtelligence Provisions in Mount Kalaga National Park. Early reported prices are about $220 to $380 for a whitetail doe and $290 to $505 for a buck, more for a clean Pristine kill."
+    detail: "Unlike fishing, hunting earns money: you sell carcasses to Bret at Killtelligence Provisions in Mount Kalaga National Park. Bret pays per Target Deck: about $94,000 for all 15 decks in top condition, and up to $18,250 for the last unique animal (post-launch guides). Only Good or Pristine carcasses count."
 faq:
   - q: "Do you need to unlock fishing in GTA 6?"
     a: "Reportedly not. A launch-day guide fished from a Key Lento dock as soon as Jason could roam, unlike Red Dead Redemption 2 where fishing was tied to a story mission. The rod is already in the Equipment tab of the weapon wheel."
