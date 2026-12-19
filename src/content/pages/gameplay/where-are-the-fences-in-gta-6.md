@@ -4,7 +4,7 @@ answer: "Launch guides list five fences for stolen goods (Brian and Donnie in Ke
 description: "Every GTA 6 fence reported so far: where Brian, Donnie, Dunk, Tyrone, Yasmani, Moses and Randy are, when they unlock and how selling stolen goods works."
 status: verifying
 statusNote: "From launch-day press guides. The two main sources disagree on when you get paid; we're checking in-game."
-updated: 2026-11-20
+updated: 2026-12-19
 listType: steps
 listTitle: "Fences and when they unlock"
 items:
@@ -15,13 +15,13 @@ items:
   - title: "Dunk (Port Gellhorn)"
     detail: "Chapter 2, mission Slam Dunk. You leave goods in his car trunk."
   - title: "Moses (Port Gellhorn, vehicles)"
-    detail: "Chapter 2, mission Moses. Buys stolen cars."
+    detail: "Chapter 2, mission Moses. Buys stolen cars with no tracker only, won't take a car stolen close to his shop and needs a short break between sales."
   - title: "Tyrone (La Perle, Vice City)"
     detail: "Chapter 3, mission Here, Kitty Kitty. Pays on the spot at his apartment."
   - title: "Yasmani (Little Cuba, Vice City)"
     detail: "Chapter 3, mission Boobie Time. Pays on the spot at his shop. Two Payday Loan jobs for him reportedly unlock garage pickup."
   - title: "Randy (Balsero, Vice City, high-end vehicles)"
-    detail: "Chapter 3, mission Steal the Zorruso for Randy. Takes expensive cars."
+    detail: "Chapter 3, mission Steal the Zorruso for Randy. Only buys the supercars on his Wish List (any tracker), at reported base payouts of about $13,000-$21,000 plus a condition bonus of up to $10,000."
 faq:
   - q: "How do you sell stolen goods in GTA 6?"
     a: "Open the index, go to Robberies and look at the goods drop-offs. Only fences you've unlocked are listed. Highlight one to see what it will take from what you're carrying and how good its price is, from Very Low to Very High."

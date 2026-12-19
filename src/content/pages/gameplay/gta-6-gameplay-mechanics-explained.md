@@ -87,7 +87,7 @@ items:
   - title: "Gang Illegal Operations"
     detail: "39 repeatable gang sites to rob across nine gang groups; sell the drugs you take to a fence."
   - title: "Selling and respraying cars"
-    detail: "Sell your own cars at a Pay 'n' Spray and stolen ones to a fence; a Pay 'n' Spray also clears a car's police heat."
+    detail: "Three car buyers: Moses (untracked cars), Pay 'n' Spray (untracked or yellow-tracker cars, plus your own registered cars) and Randy (Wish List supercars, highest payouts). A Pay 'n' Spray also clears a car's police heat."
   - title: "Buy garages for more cars"
     detail: "A Chapter 2 mission unlocks the Vice City Real Estate app, where garages sell for roughly $4,000 to $40,000."
   - title: "Fences for stolen goods"

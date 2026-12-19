@@ -15,7 +15,7 @@ items:
   - title: "Mug people and rob registers"
     detail: "Aim a drawn weapon at a pedestrian and press Triangle (Y on Xbox) to demand their valuables. In a shop, aim at the worker and press Square (X on Xbox) to make them empty the till."
   - title: "Steal and sell cars"
-    detail: "Cars in good condition sell to certain contacts. Moses' auto shop opens in Chapter 2, and Pay 'n' Sprays buy cars too. Cars with heat on them go to a vehicle fence."
+    detail: "Moses (Chapter 2) buys untracked cars and a Pay 'n' Spray buys untracked or yellow-tracker cars (reportedly three a day). Randy (Chapter 3) pays the most, about $13,000-$21,000 per Wish List supercar plus up to $10,000 for condition. Lose the cops and fix damage before delivering."
   - title: "Sell loot to a fence"
     detail: "Stolen goods in a duffel bag aren't cash yet. Different fences buy different things (jewelry, drugs, cars and so on), and some only open up as you progress."
   - title: "Bank your cash at an ATM"
@@ -73,6 +73,7 @@ GTA 6 separates your money into three pots, and knowing the difference saves you
 
 ## Related guides
 
+- [How to sell cars: buyers, trackers and payouts](/gameplay/how-to-sell-cars-in-gta-6/)
 - [How hunting works: all 15 Target Decks and payouts](/gameplay/how-does-hunting-work-in-gta-6/)
 - [Free weapons you can find early](/gameplay/where-to-find-free-weapons-in-gta-6/)
 - [How to find sunken treasure](/gameplay/how-to-find-sunken-treasure-in-gta-6/)
