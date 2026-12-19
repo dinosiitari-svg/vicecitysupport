@@ -3,8 +3,8 @@ question: "What should you know before you start GTA 6? Beginner tips"
 answer: "Eat and drink before trouble starts (it tops up health, stamina and Focus), use your car's trunk as a wardrobe and gun locker, scan stolen cars for trackers with WAINK, fix cars cheaply at gas pumps, and hold down on the D-pad to see nearby activities without opening the map. Most of these systems aren't explained up front."
 description: "GTA 6 beginner tips from launch-week hands-on play: Focus, food, trunk storage, car trackers, cheap repairs, pushing cars, faster swimming, casing robberies and which buildings you can enter."
 status: verifying
-statusNote: "Based on reviewers' hands-on tips published on launch day (Kotaku and The Big Lead, 18 November 2026), The Tab (27 November) and GamingBolt (30 November). Button prompts are for PlayStation controllers; we're checking each one in-game."
-updated: 2026-12-02
+statusNote: "Based on hands-on tips from Kotaku and The Big Lead (18 November 2026), GameSpot (20 November), The Tab (27 November), GamingBolt (30 November), VULKK (1 December) and Kotaku's advanced tips (16 December). Button prompts are for PlayStation controllers; we're checking each one in-game."
+updated: 2026-12-20
 listType: steps
 listTitle: "Spoiler-free tips for your first hours"
 items:
@@ -59,7 +59,7 @@ items:
   - title: "Case a robbery before you pull it"
     detail: "Walk in as a normal customer, lock on to a guard and press right on the D-pad to tag them with an arrow, so you always know where they are once things kick off."
   - title: "Read the building colours on the map"
-    detail: "Map buildings come in two shades of blue, and one shade marks places you can go inside, even if it's only a garage or a corridor. Guides disagree on which: The Tab says dark blue is enterable, GamingBolt (30 November) says light blue is. Check the legend on your map and look for the interaction prompt near the doors."
+    detail: "Map buildings come in two shades of blue, and one shade marks places you can go inside, even if it's only a garage or a corridor. Guides disagree on which: The Tab, Kotaku (16 December) and VULKK say dark blue is enterable; GamingBolt (30 November) says light blue is. Check the legend on your map and look for the interaction prompt near the doors."
   - title: "Any explosion opens a safe"
     detail: "You don't need the code or a sticky bomb. A grenade, a rocket or a propane tank going off next to a safe will open it, though you may lose some of what's inside."
   - title: "Don't stockpile cash in Chapter 1"
@@ -92,7 +92,37 @@ items:
     detail: "WAiNK prompts also turn up on magazines and other objects, and QR codes on ads and billboards are part of the same system. Scanning them unlocks items and a few side missions (GamingBolt)."
   - title: "Flip people off (at your own risk)"
     detail: "With no weapon out (holster with L1/LB), hold L2/LT on a pedestrian and press R1/RB. In a car, hold Up on the D-pad to pick a target, then press R1/RB. Some people take it badly, and one tester was shot at for it."
+  - title: "Hold to grab everything at once"
+    detail: "In banks, jewelry stores and open safes, hold Triangle/Y instead of tapping to scoop up all the cash or goods in reach (Kotaku, 16 December)."
+  - title: "Swap and throw without leaving your aim"
+    detail: "While aiming, tap Triangle/Y to switch weapons, or hold R1/RB to throw a grenade or Molotov. Hold it longer to cook a grenade before it leaves your hand (Kotaku)."
+  - title: "Save gold-rarity guns to your locker"
+    detail: "Pick up a gold-rarity gun once and drop it, and that variant is saved for you to take from any gun locker later (Kotaku)."
+  - title: "Know how many stash bags you can carry"
+    detail: "Each character carries two bags of loot. Vans and trucks hold up to eight in the trunk, and motorbikes hold none. Dying loses the bags and the cash you're carrying, so bank big hauls (GameSpot)."
+  - title: "Shoot the police helicopter's tail rotor"
+    detail: "Aim for the tail rotor to force a police helicopter down. Enough hits elsewhere also make it pull back (Kotaku, GameSpot)."
+  - title: "Let your partner drive or follow"
+    detail: "With both of you in a car and a destination marked, hold right on the D-pad to have your partner drive there while you shoot. Out of the car, the same button tells them to follow you in another vehicle, which is handy for bringing a second stolen car to Moses or Randy (Kotaku, VULKK)."
+  - title: "Free pistol ammo in Chapter 1"
+    detail: "VULKK says the small shed under Jason's house restocks pistol ammo for free during Chapter 1."
+  - title: "Check every trunk"
+    detail: "Car trunks can hold weapons, ammo, cash and consumables, and police car trunks tend to carry stronger guns (VULKK)."
+  - title: "Whistle to pull one guard away"
+    detail: "Whistling while aiming, or smashing a bottle, draws an enemy over to investigate. Usually only one comes, so you can deal with them quietly (VULKK)."
+  - title: "Fix the controller settings"
+    detail: "VULKK recommends raising the stick deadzone from the default 4 to 6 or 7 (Controller settings) to steer more steadily, setting Movement Speed to Run (Gameplay settings), and turning Weapon Sway off (Camera settings)."
+  - title: "Buy headphones"
+    detail: "Headphones or earbuds bought in shops let you listen to radio and podcasts on foot (Kotaku)."
+  - title: "Wait for Chapter 3 before banks"
+    detail: "Banks and loan stores pay in dye-packed cash until you get the Dye Pack Jammer in Chapter 3, so early bank jobs mostly waste your time (GameSpot)."
 faq:
+  - q: "How do you change headlights in GTA 6?"
+    a: "Kotaku says double-tapping Circle/B in a car cycles high and low beams and turns them off. Holding Circle/B instead makes you slide down in the seat to hide. The vehicle menu (hold left on the D-pad, then push the stick up) also has full beams."
+  - q: "What settings should you change in GTA 6?"
+    a: "Common suggestions are a higher stick deadzone (6-7 instead of 4), Movement Speed set to Run, Weapon Sway off, and GTA 5-style controls if you're used to them. None of these are required."
+  - q: "How much loot can you carry in GTA 6?"
+    a: "Two stash bags per character, up to eight in a van or truck trunk, none on a motorbike. Partners can hand bags to each other with right on the D-pad."
   - q: "Is there fast travel in GTA 6?"
     a: "Yes, through the Ryde Me app. Book a ride, then interact with the driver to skip the trip for $100."
   - q: "How do you repair your car in GTA 6?"
@@ -108,6 +138,12 @@ faq:
   - q: "What is Scooter Bros Premium?"
     a: "A $12,500 upgrade to the Scooter Bros app that gives three free vehicle deliveries, repairs or impound pickups per in-game day."
 sources:
+  - label: "Kotaku: 24 advanced GTA 6 tips (16 December 2026)"
+    url: "https://kotaku.com/24-advanced-gta-6-tips-you-probably-didnt-know-about-2001009942"
+  - label: "GameSpot: GTA 6 tips, everything I wish I knew (20 November 2026)"
+    url: "https://www.gamespot.com/articles/gta-6-tips-everything-i-wish-i-knew-before-i-started-playing/"
+  - label: "VULKK: 25 GTA 6 tips and tricks (1 December 2026)"
+    url: "https://vulkk.com/2026/12/01/25-gta-6-tips-and-tricks-to-make-your-life-easier/"
   - label: "GamingBolt: 15 more secret GTA 6 tips and tricks (30 November 2026)"
     url: "https://gamingbolt.com/gta-6-guide-15-more-secret-tips-and-tricks-you-need-to-know"
   - label: "VICE: how to flip people off in GTA 6 (28 November 2026)"
@@ -136,6 +172,8 @@ order: 11
 - [How to steal and keep cars](/gameplay/how-to-steal-and-keep-cars-in-gta-6/)
 - [Every app on the GTA 6 phone](/gameplay/what-apps-are-on-the-gta-6-phone/)
 - [How to make money](/gameplay/how-to-make-money-in-gta-6/)
+- [Where are the fences?](/gameplay/where-are-the-fences-in-gta-6/)
+- [How many collectibles are in GTA 6?](/collectibles/how-many-collectibles-are-in-gta-6/)
 - [Character customization: clothes, hair and tattoos](/gameplay/how-to-change-your-look-in-gta-6/)
 
 ## What isn't confirmed yet
