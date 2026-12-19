@@ -36,7 +36,7 @@ faq:
   - q: "What doesn't it fix?"
     a: "Player-reported bugs not in the notes include Ultimate Edition outfits disappearing, a Chapter 5 wardrobe softlock, Jason's body armor colours all showing as owned, Raul not calling after some missions, and Raul's Plan in Chapter 4 still breaking for some players. These come from a fan bug tracker and Reddit, not Rockstar."
   - q: "Did update 1.003.001 fix the money glitch?"
-    a: "Players and press say yes. Since December 8 a dropped stash bag keeps its value when you pick it back up, so the duplication glitch no longer works. Rockstar's notes don't mention this change. See [is there a money glitch in GTA 6?](/gameplay/is-there-a-money-glitch-in-gta-6/)"
+    a: "Players and press say yes. Since December 8 a dropped stash bag keeps its value when you pick it back up, so the duplication glitch no longer works. Rockstar's notes don't mention this change. Newer tricks still work on 1.003.001, though: a Hand Over Bag trick (from December 9) and a solo ladder glitch (from December 17–18) both reportedly double a bag's value. See [is there a money glitch in GTA 6?](/gameplay/is-there-a-money-glitch-in-gta-6/)"
   - q: "Is there a PC version of the update?"
     a: "No. GTA 6 is only on PS5 and Xbox Series X|S, and this update is for those two consoles."
   - q: "When is the next GTA 6 update?"

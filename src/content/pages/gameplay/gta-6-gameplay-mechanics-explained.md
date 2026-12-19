@@ -217,7 +217,7 @@ items:
   - title: "Bank robberies: 14 branches and 8 vaults"
     detail: "Small banks open after Chapter 3's Credit Check, vaults after an optional Chapter 4 mission; a vault is only open while a security van is delivering (guides: about $65,000–$205,000 a vault)."
   - title: "Stash bag money glitch"
-    detail: "The crouch-drop stash bag glitch stopped working in update 1.003.001 (8 Dec), but a new Hand Over Bag trick between Jason and Lucia reportedly still doubles a bag's value (press reports)."
+    detail: "The crouch-drop stash bag glitch stopped working in update 1.003.001 (8 Dec), but a solo ladder glitch (Dec 18) and the Hand Over Bag trick between Jason and Lucia reportedly still double a bag's value (press reports)."
   - title: "Trains and the metro"
     detail: "Wait at a station, sit down with Triangle/Y, pick a stop on that line and pay by distance; you can skip the ride. Trains brake for things on the tracks (player reports)."
   - title: "Draining the Kalaga Reservoir"
