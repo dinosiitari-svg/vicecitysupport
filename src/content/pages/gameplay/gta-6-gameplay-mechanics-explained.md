@@ -4,7 +4,7 @@ answer: "GTA 6's biggest changes are a reworked wanted system that depends on wi
 description: "Every new GTA 6 gameplay mechanic in one list: wanted system, character switching, driving, carjacking, respawns, money, robberies and more."
 status: verifying
 statusNote: "Collected from Rockstar's interviews and press previews. We're testing each one in-game and will update as we go."
-updated: 2026-12-18
+updated: 2026-12-19
 listType: steps
 listTitle: "New and changed mechanics"
 items:
@@ -91,7 +91,7 @@ items:
   - title: "Buy garages for more cars"
     detail: "A Chapter 2 mission unlocks the Vice City Real Estate app, where garages sell for roughly $4,000 to $40,000."
   - title: "Fences for stolen goods"
-    detail: "Five goods fences and two car buyers unlock through the story; some pay on the spot, others via drop boxes."
+    detail: "Five goods fences and two car buyers unlock through the story; Tyrone pays best for narcotics, Yasmani for jewelry and marked bills."
   - title: "Steal a fighter jet"
     detail: "Jets, tanks and an attack helicopter are kept at the Mile Zero Air Station military base in the Keys; expect a big wanted level."
   - title: "Steal a tank"
