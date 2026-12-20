@@ -87,7 +87,7 @@ order: 20
 - [Where to buy guns (Ammu-Nation locations)](/gameplay/where-to-buy-guns-in-gta-6/)
 - [Where to find a plane](/gameplay/where-to-find-a-plane-in-gta-6/)
 - [How stunt jumps work](/gameplay/how-do-stunt-jumps-work-in-gta-6/)
-- [How WAiNK scans work](/gameplay/how-do-waink-scans-work-in-gta-6/)
+- [How WAiNK scans work](/collectibles/how-do-waink-scans-work-in-gta-6/)
 - [How to fast travel](/gameplay/how-to-fast-travel-in-gta-6/)
 - [How weapons and loadouts work](/gameplay/how-do-weapons-work-in-gta-6/)
 - [Beginner tips for your first hours](/gameplay/gta-6-tips-for-beginners/)
