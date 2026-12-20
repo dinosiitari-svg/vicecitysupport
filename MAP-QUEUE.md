@@ -19,6 +19,11 @@ Set `"status": "confirmed"` only once you've seen it in-game yourself.
 
 ## Pending
 
+### 2026-12-20 18:15 · Parachutes · "Free parachute: Badger R&D Tower, Key Lento" and base-jump roofs "Maven Residences", "Crimson Palms Condominiums"
+- Source: https://www.shacknews.com/article/151460/how-to-get-a-parachute-in-gta-6 (23 Nov; tower) plus https://games.gg/grand-theft-auto-vi/guides/gta-6-how-to-get-a-parachute/ (upd. 21 Nov) and https://www.ofzenandcomputing.com/how-to-get-a-parachute-in-gta-6-and-best-places-to-jump/ (20 Nov); no coordinates
+- Badger R&D Tower: just south of Jason's house in Key Lento; also a WAiNK landmark scan; parachute on the metal platform at the top (enter by the bottom door). Maven Residences: lift to a roof helipad, south-west of Panos Plaza. Crimson Palms Condominiums: northern Washington Beach. Both are base-jump spots (25 reported, mostly Vice-Dale County roofs).
+- Suggested category: other (or viewpoints for the jump spots). Page: /gameplay/how-to-get-a-parachute-in-gta-6/
+
 ### 2026-12-17 12:15 · Police / impound · "Police impound lots (Key Lento, Hamlet, Port Gellhorn and others)"
 - Source: https://www.keengamer.com/articles/guides/gta-6-how-to-get-your-impounded-car-back-from-every-lot/ (upd. 8 Dec; says 11 lots, single source) plus https://allthings.how/gta-6-impounded-car-how-to-get-it-back/ (upd. 15 Dec); no coordinates
 - Key Lento: beside the police station, across from the Fleeca bank. Port Gellhorn: beside the police station on Butternut Road, east of the highway through town. Hamlet: scissor lift by a POLICE IMPOUND sign. Downtown Vice City: fenced yard next to the police station, through the VCPD / Parking Department garage. Crosstown: multi-storey police impound west of the Crosstown station (Infernus page). Others named: Capri, Ocean Beach, Washington Beach, Tequesta, Ambrosia, Waning Sands, Moreau.
