@@ -75,4 +75,5 @@ Besides Strangers & Freaks itself, both guides name Fair Game (Bret Vogel), The 
 - [Where is the UFO?](/gameplay/where-is-the-ufo-in-gta-6/)
 - [How to unlock street races](/gameplay/how-to-unlock-street-races-in-gta-6/)
 - [How many trophies are in GTA 6?](/gameplay/how-many-trophies-are-in-gta-6/)
+- [Are any GTA 6 collectibles missable? (Race Against Yago and the Kyle questline)](/collectibles/are-any-gta-6-collectibles-missable/)
 - [How to find missions](/gameplay/how-to-find-missions-in-gta-6/)
