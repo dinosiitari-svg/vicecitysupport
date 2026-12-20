@@ -4,7 +4,7 @@ answer: "GTA 6's biggest changes are a reworked wanted system that depends on wi
 description: "Every new GTA 6 gameplay mechanic in one list: wanted system, character switching, driving, carjacking, respawns, money, robberies and more."
 status: verifying
 statusNote: "Collected from Rockstar's interviews and press previews. We're testing each one in-game and will update as we go."
-updated: 2026-12-19
+updated: 2026-12-20
 listType: steps
 listTitle: "New and changed mechanics"
 items:
@@ -19,7 +19,7 @@ items:
   - title: "Wanted system needs witnesses"
     detail: "Six stars, but police only respond to reported crimes and track you by description."
   - title: "Switch between Jason and Lucia"
-    detail: "Swap leads like in GTA V, except in some story sections."
+    detail: "Free switching opens after the Chapter 2 mission Coffee Break: hold D-pad Right, then R1/RB. Blocked indoors and in single-character missions; cash and stats are separate, BuckMe savings shared."
   - title: "Driving rebuilt from scratch"
     detail: "Rockstar says it's aiming for GTA IV's sense of weight with GTA V's ease of control."
   - title: "Tiered carjacking"
@@ -65,7 +65,7 @@ items:
   - title: "Fishing and hunting"
     detail: "Fishing is catch-and-release only; hunting pays by selling what you collect."
   - title: "Cars need fuel"
-    detail: "Vehicles have a fuel gauge; a gas-station stop takes about ten seconds and also lets you repair, and EVs recharge."
+    detail: "Cars and bikes stop dead when empty; refuel at one of 57 gas stations in about ten seconds (around $46 a fill), a tank lasts 18–30 minutes of driving, and EVs use chargers."
   - title: "Train Health, Stamina and Focus"
     detail: "Weights raise Health, cardio raises Stamina, and skill activities like the shooting range raise Focus."
   - title: "15 manual save slots plus autosave"
