@@ -5,7 +5,7 @@ answer: "To save a car in GTA 6 you register it as a personal vehicle: from Chap
 description: "Register the car at Moses (Chapter 2) or a Pay 'n' Spray (Chapter 3) to keep it. Plus trackers, garage slots and what happens to unsaved cars."
 status: verifying
 statusNote: "From launch-day guides. They disagree on a few details, like when tracker cars can be registered. We're checking in-game."
-updated: 2026-12-17
+updated: 2026-12-21
 listType: steps
 listTitle: "How to save a car"
 items:
@@ -28,9 +28,13 @@ faq:
     a: "You start with one personal vehicle slot per character. Garages add more; the trophy list counts 8 garages to buy. Older previews mentioned three slots at the start, but launch guides say one."
   - q: "How do you get your car back if it's impounded or destroyed?"
     a: "From Chapter 2 the Scooter Bros app recovers a registered car for a $100 base fee plus distance (impound pickups have been reported at about $550–$760). For free, find the lot under Personal in the map index and break in, expecting one or two stars. See [how to get your impounded car back](/gameplay/how-to-get-your-impounded-car-back-in-gta-6/)."
+  - q: "How much does it cost to register a car?"
+    a: "Your first registration with Moses is free. After that the fee depends on the model and doesn't follow resale value: ConquestCapped (upd. 3 Dec) lists about $2,500 for a Vapid Rumpo, $8,500 for a Gauntlet, $28,550 for an Ocelot Jugular and $87,400 for the Zorrusso. WAiNK shows the fee when you scan a car. More in [how to steal and keep cars](/gameplay/how-to-steal-and-keep-cars-in-gta-6/)."
   - q: "Where is my saved car?"
     a: "Your personal vehicle is always marked on the map."
 sources:
+  - label: "ConquestCapped: key cloner and how to own a car (upd. 3 Dec)"
+    url: "https://conquestcapped.com/guides/gta-6/key-cloner/"
   - label: "PowerPyx: GTA 6 how to get a new personal car"
     url: "https://www.powerpyx.com/?p=370530"
   - label: "GamesRadar: GTA 6 personal vehicles explained"
@@ -51,4 +55,4 @@ order: 34
 
 ## What isn't confirmed yet
 
-Registration fees and exactly how many cars each garage holds. Cars with an advanced tracker can be registered once you finish Randy's Wish List: see [how to remove an advanced tracker](/gameplay/how-to-remove-advanced-trackers-in-gta-6/).
+Whether registration fees are fixed per model (one guide's table) or scale with value, and exactly how many cars each garage holds. Cars with an advanced tracker can be registered once you finish Randy's Wish List: see [how to remove an advanced tracker](/gameplay/how-to-remove-advanced-trackers-in-gta-6/).
