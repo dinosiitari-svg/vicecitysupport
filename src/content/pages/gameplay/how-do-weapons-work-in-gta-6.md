@@ -67,6 +67,7 @@ Rockstar moved GTA 6 closer to Red Dead Redemption 2, where your horse carried t
 
 - [How to switch weapons (controls)](/gameplay/how-to-switch-weapons-in-gta-6/)
 - [Where to buy guns in GTA 6](/gameplay/where-to-buy-guns-in-gta-6/)
+- [How to pick up items, loot and bodies](/gameplay/how-to-pick-up-items-in-gta-6/)
 - [How the GTA 6 wanted system works](/gameplay/how-does-the-wanted-system-work-in-gta-6/)
 - [How safehouses work](/gameplay/how-do-safehouses-work-in-gta-6/)
 - [How robberies work](/gameplay/how-do-robberies-work-in-gta-6/)

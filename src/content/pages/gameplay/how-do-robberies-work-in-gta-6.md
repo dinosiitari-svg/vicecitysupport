@@ -98,6 +98,7 @@ order: 3
 - [How to rob an armored truck](/gameplay/how-to-rob-an-armored-truck-in-gta-6/)
 - [How Smash 'n' Grab robberies work](/gameplay/how-do-smash-and-grab-robberies-work-in-gta-6/)
 - [How to lose the cops](/gameplay/how-to-lose-the-cops-in-gta-6/)
+- [How to pick up items, loot and bodies](/gameplay/how-to-pick-up-items-in-gta-6/)
 - [How to get a mask](/gameplay/how-to-get-a-mask-in-gta-6/)
 - [How safe codes work](/gameplay/how-do-safe-codes-work-in-gta-6/)
 - [How gang Illegal Operations work](/gameplay/how-do-gang-illegal-operations-work-in-gta-6/)
