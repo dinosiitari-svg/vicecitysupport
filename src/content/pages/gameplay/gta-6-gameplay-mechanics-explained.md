@@ -111,7 +111,7 @@ items:
   - title: "Cryptid sightings"
     detail: "Besides the UFO, players have tracked a skunk ape (Leonida's Bigfoot) near Key Lento using Focus."
   - title: "New default controls, classic option"
-    detail: "Sprint, jump, crouch and melee moved from GTA 5; a Classic control scheme in Settings restores the old layout."
+    detail: "Sprint (L3/LS), jump, crouch, melee and handbrake (Cross/A) moved from GTA 5; Settings > Control Scheme offers Default, Classic (run/crouch swapped back) and Left-Handed. No single-button remapping."
   - title: "Street racing from Chapter 3"
     detail: "Say yes in Dealer's Choice to unlock Vice City street races and Yago's side story; about 40 races across six venues."
   - title: "Tiered gun stores"
