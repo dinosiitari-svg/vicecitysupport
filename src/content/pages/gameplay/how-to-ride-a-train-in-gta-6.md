@@ -4,7 +4,7 @@ answer: "Find a station on the map or in your phone's vehicle tab, wait on the p
 description: "How to ride trains and the metro in GTA 6: finding stations, sitting down, fares, skipping the trip, the Rail Tour challenge and whether you can stop trains."
 status: verifying
 statusNote: "From player guides (TechWiser 24 Nov, Magic Game World updated 7 Dec) and a Dexerto report (24 Nov). Guides disagree on the skip button, and we haven't checked it in-game yet."
-updated: 2026-12-09
+updated: 2026-12-21
 listType: steps
 listTitle: "How to take the train"
 items:
@@ -30,7 +30,7 @@ faq:
   - q: "Can you rob a train in GTA 6?"
     a: "Some players say they've looted freight trains, but we haven't found a clear, repeatable method yet. We'll add one when it's confirmed."
   - q: "Is the train faster than driving?"
-    a: "Skipping the ride teleports you to the stop, so for long trips it can be quicker than driving. For free, quick travel there are also [taxis and RydeMe](/gameplay/how-to-fast-travel-in-gta-6/)."
+    a: "Skipping the ride teleports you to the stop, so for long trips it can be quicker than driving. Taxis and RydeMe can take you to any road-reachable spot, but skipping those rides costs a flat $100 on top of the fare; see our [fast travel guide](/gameplay/how-to-fast-travel-in-gta-6/)."
 sources:
   - label: "TechWiser: how to ride a train in GTA 6 (24 Nov)"
     url: "https://techwiser.com/gta-6-ride-train/"

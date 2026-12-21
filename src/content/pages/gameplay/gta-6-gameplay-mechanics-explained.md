@@ -4,14 +4,14 @@ answer: "GTA 6's biggest changes are a reworked wanted system that depends on wi
 description: "Every new GTA 6 gameplay mechanic in one list: wanted system, character switching, driving, carjacking, respawns, money, robberies and more."
 status: verifying
 statusNote: "Collected from Rockstar's interviews and press previews. We're testing each one in-game and will update as we go."
-updated: 2026-12-20
+updated: 2026-12-21
 listType: steps
 listTitle: "New and changed mechanics"
 items:
   - title: "A shared relationship meter"
     detail: "Jason and Lucia's bond has four levels that rise with time together and teamwork, and drop with neglect."
   - title: "Fast travel is a ride you skip"
-    detail: "No map teleport: call Paradise Taxi or book RydeMe, then pay about $100 to skip the trip."
+    detail: "No map teleport: call Paradise Taxi (cash) or book RydeMe (bank), then pay a flat $100 to skip, or $5 to make the driver hurry. Buses and trains are the cheap option."
   - title: "Treasure diving off Key Lento"
     detail: "After Island Dreams you can dive six shipwrecks with a metal detector and sell the finds to Kenton."
   - title: "Free weapons hidden in the world"
