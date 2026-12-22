@@ -86,6 +86,7 @@ order: 20
 - [How to get body armor](/gameplay/how-to-get-body-armor-in-gta-6/)
 - [Where to buy guns (Ammu-Nation locations)](/gameplay/where-to-buy-guns-in-gta-6/)
 - [Where to find a plane](/gameplay/where-to-find-a-plane-in-gta-6/)
+- [How to get a helicopter](/gameplay/how-to-get-a-helicopter-in-gta-6/)
 - [How stunt jumps work](/gameplay/how-do-stunt-jumps-work-in-gta-6/)
 - [How WAiNK scans work](/collectibles/how-do-waink-scans-work-in-gta-6/)
 - [How to fast travel](/gameplay/how-to-fast-travel-in-gta-6/)

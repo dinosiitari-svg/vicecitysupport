@@ -19,6 +19,11 @@ Set `"status": "confirmed"` only once you've seen it in-game yourself.
 
 ## Pending
 
+### 2026-12-22 12:15 · Vehicle spots · "Helicopter pads: Hamlet private helipad, Rockridge Hospital roof, Flamingo Island, Wild Hog Airfield, north Ambrosia, Moreau ranger base"
+- Source: https://gamingpromax.com/how-to-get-helicopter-in-gta-6/ (24 Nov), https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-helicopter-locations-where-to-find-one/ (upd. 18 Dec), https://www.gamer.org/gta-6-early-helicopter-spawn-locations-flight-controls/ (27 Nov), https://xboxplay.games/gta-6/gta-6-how-to-get-a-helicopter-spawn-locations-77443 (20 Nov); no coordinates
+- Hamlet: private helipad east of Hamlet near Key Lento, guards at gate, climb side fence (SuperVolito or Swift). Rockridge Hospital: roof via outside ladder, not always spawned (an "unsure" Rockridge hospital marker L2760 exists at 67.3/49.67 — check it's the right building). Flamingo Island: Maverick (+ Sea Sparrow per games.gg) and a plane. Wild Hog Airfield, south of Port Gellhorn, Kelly County: helipad by the strip with a Buzzard. North of Ambrosia: helipad. Moreau, Lummox County: National Park Ranger base with a Maverick; another remote pad at the far north edge. Ocean Beach beachfront hotel roof.
+- Suggested category: vehicle-spots. Page: /gameplay/how-to-get-a-helicopter-in-gta-6/
+
 ### 2026-12-20 18:15 · Parachutes · "Free parachute: Badger R&D Tower, Key Lento" and base-jump roofs "Maven Residences", "Crimson Palms Condominiums"
 - Source: https://www.shacknews.com/article/151460/how-to-get-a-parachute-in-gta-6 (23 Nov; tower) plus https://games.gg/grand-theft-auto-vi/guides/gta-6-how-to-get-a-parachute/ (upd. 21 Nov) and https://www.ofzenandcomputing.com/how-to-get-a-parachute-in-gta-6-and-best-places-to-jump/ (20 Nov); no coordinates
 - Badger R&D Tower: just south of Jason's house in Key Lento; also a WAiNK landmark scan; parachute on the metal platform at the top (enter by the bottom door). Maven Residences: lift to a roof helipad, south-west of Panos Plaza. Crimson Palms Condominiums: northern Washington Beach. Both are base-jump spots (25 reported, mostly Vice-Dale County roofs).

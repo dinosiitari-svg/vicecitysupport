@@ -139,7 +139,7 @@ items:
   - title: "55 trophies, all single player"
     detail: "55 trophies (1,000 Gamerscore on Xbox), no online ones yet, around 200 hours to Platinum; cheats switch trophies off."
   - title: "Helicopters are taken, not bought"
-    detail: "An unguarded Maverick sits on a Southwind dock near Jason's house; airport and military aircraft bring wanted stars."
+    detail: "None can be bought or stored; an unguarded Maverick sits on a Southwind dock near Jason's house, with more on hospital and rooftop pads, Flamingo Island and Kelly County airstrips; military aircraft bring 3–4 stars."
   - title: "A secret portal to 2002 Vice City"
     detail: "A player-solved puzzle across 12 power substations opens a night-time portal east of Hamlet; the reward is reportedly Tommy Vercetti's shirt (unconfirmed by Rockstar)."
   - title: "Chapter 1 ends with a money wipe"
