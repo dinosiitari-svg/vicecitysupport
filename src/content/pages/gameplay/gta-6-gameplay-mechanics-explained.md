@@ -105,7 +105,7 @@ items:
   - title: "Motorcycles"
     detail: "Reported: hold throttle and pull the stick back to wheelie, put the helmet on from the item wheel, and a Wheelie challenge asks for 0.25 miles in one go."
   - title: "Fly a plane from the airport"
-    detail: "Passenger jets sit on the runways at Vice City International Airport and can reportedly be taken. Easier early planes: seaplanes at the Southwind docks and crop dusters at rural airstrips."
+    detail: "Passenger jets at Vice City International Airport can be taken, but only ones with a boarding bridge or stairs attached, and the airfield gets you wanted with military jets on your tail. Easier early planes: seaplanes at the Southwind docks and crop dusters at rural airstrips."
   - title: "Story choices shape your profile"
     detail: "Sparing or killing Arnold in Hey Arnold! is reported to change Jason's criminal profile, but not the story."
   - title: "Cryptid sightings"

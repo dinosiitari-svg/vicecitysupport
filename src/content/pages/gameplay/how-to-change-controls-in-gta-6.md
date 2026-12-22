@@ -112,6 +112,7 @@ Default scheme, PS5 first and Xbox in brackets. Xbox buttons follow the same pos
 - [How to fight (melee controls)](/gameplay/how-to-fight-in-gta-6/)
 - [How to pick up items](/gameplay/how-to-pick-up-items-in-gta-6/)
 - [Is there first person in GTA 6?](/gameplay/is-there-first-person-in-gta-6/)
+- [Where is the airport? (plane controls)](/gameplay/where-is-the-airport-in-gta-6/)
 - [Can you change the difficulty?](/gameplay/can-you-change-the-difficulty-in-gta-6/)
 - [Beginner tips for your first hours](/gameplay/gta-6-tips-for-beginners/)
 - [All GTA 6 gameplay mechanics](/gameplay/gta-6-gameplay-mechanics-explained/)
