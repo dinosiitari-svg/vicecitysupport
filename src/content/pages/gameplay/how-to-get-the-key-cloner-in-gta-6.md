@@ -69,6 +69,7 @@ order: 78
 
 ## Related guides
 
+- [How to get a boat](/gameplay/how-to-get-a-boat-in-gta-6/) (yachts and modern speedboats need the key cloner)
 - [How to remove an advanced tracker](/gameplay/how-to-remove-advanced-trackers-in-gta-6/)
 - [How to find rare cars (Randy's Wish List)](/gameplay/how-to-find-rare-cars-in-gta-6/)
 - [Why can't I steal a car?](/gameplay/why-cant-i-steal-a-car-in-gta-6/)

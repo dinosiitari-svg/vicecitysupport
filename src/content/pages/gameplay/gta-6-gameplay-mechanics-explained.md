@@ -145,7 +145,7 @@ items:
   - title: "Chapter 1 ends with a money wipe"
     detail: "Cash, the checking balance, Jason's house stash and your cars are lost when Chapter 1 ends; Family Savings, weapons and clothes carry over."
   - title: "Boats are taken, not bought"
-    detail: "Jason starts with a free fishing boat in Key Lento; other boats are stolen from marinas and can't be stored or bought (as reported so far)."
+    detail: "Jason's free Bombora S23 fishing boat is yours in Chapter 1 only; after that you hotwire small boats at marinas or use the key cloner (Chapter 3) for speedboats and yachts. Boats can't be bought or stored."
   - title: "A secret trip to Hell"
     detail: "A night-time encounter in Port Gellhorn leads to a fight with Satan, reportedly rewarding a shotgun and a permanent health boost."
   - title: "Capri's police have a secret"

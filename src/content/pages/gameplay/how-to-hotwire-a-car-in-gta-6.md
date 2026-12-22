@@ -91,6 +91,7 @@ order: 33
 
 ## Related guides
 
+- [How to get a boat](/gameplay/how-to-get-a-boat-in-gta-6/) (small and older boats can be hotwired too)
 - [How to steal and keep cars](/gameplay/how-to-steal-and-keep-cars-in-gta-6/)
 - [Why can't I steal a car?](/gameplay/why-cant-i-steal-a-car-in-gta-6/)
 - [How to get the key cloner](/gameplay/how-to-get-the-key-cloner-in-gta-6/)
