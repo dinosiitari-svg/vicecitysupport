@@ -57,4 +57,5 @@ order: 73
 - [How to get a parachute](/gameplay/how-to-get-a-parachute-in-gta-6/)
 - [How weapons work](/gameplay/how-do-weapons-work-in-gta-6/)
 - [What happens when you die](/gameplay/what-happens-when-you-die-in-gta-6/)
+- [How to get a fighter jet](/gameplay/how-to-get-a-fighter-jet-in-gta-6/)
 - [All GTA 6 gameplay mechanics](/gameplay/gta-6-gameplay-mechanics-explained/)

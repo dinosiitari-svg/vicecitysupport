@@ -93,7 +93,7 @@ items:
   - title: "Fences for stolen goods"
     detail: "Five goods fences and two car buyers unlock through the story; Tyrone pays best for narcotics, Yasmani for jewelry and marked bills."
   - title: "Steal a fighter jet"
-    detail: "Jets, tanks and an attack helicopter are kept at the Mile Zero Air Station military base in the Keys; expect a big wanted level."
+    detail: "The Hauners P-996 Lazer is parked by the hangars at Mile Zero Air Station on Goose Key, reachable in Chapter 1 via the south-east stunt jump; expect four to six stars and pursuing jets, and no way to keep it."
   - title: "Steal a tank"
     detail: "The Hauners Rhino tank is reported at Mile Zero Air Station; the south-east stunt jump is the usual way into the base."
   - title: "Stealth and takedowns"
