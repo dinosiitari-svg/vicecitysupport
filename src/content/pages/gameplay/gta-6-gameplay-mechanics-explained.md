@@ -113,7 +113,7 @@ items:
   - title: "New default controls, classic option"
     detail: "Sprint (L3/LS), jump, crouch, melee and handbrake (Cross/A) moved from GTA 5; Settings > Control Scheme offers Default, Classic (run/crouch swapped back) and Left-Handed. No single-button remapping."
   - title: "Street racing from Chapter 3"
-    detail: "Say yes in Dealer's Choice to unlock Vice City street races and Yago's side story; about 40 races across six venues."
+    detail: "Say yes in Dealer's Choice to unlock Vice City street races and Yago's side story; 40 races across six venues (some open in Chapter 2 or have no story gate), 13 Race Challenges, 30 wins for 100%."
   - title: "Tiered gun stores"
     detail: "24 gun stores reported; only Expanded stores sell snipers and launchers, and big buys need BuckMe money."
   - title: "No official first-person mode"

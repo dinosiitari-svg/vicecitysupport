@@ -4,7 +4,7 @@ answer: "Yes, but you have to earn them. GTA 6's cheats only work after you've f
 description: "GTA 6 cheats explained: when they unlock, how to enter them on the phone, how challenges unlock each cheat, and why cheats turn off saving."
 status: verifying
 statusNote: "Based on launch-day guides from players who have finished the story. We haven't tested the cheat menu ourselves yet."
-updated: 2026-12-23
+updated: 2026-12-24
 listType: steps
 listTitle: "How to use cheats in GTA 6"
 items:
@@ -65,6 +65,7 @@ In earlier GTA games you could punch in a code at any moment. GTA 6 turns cheats
 - [How the wanted system works](/gameplay/how-does-the-wanted-system-work-in-gta-6/)
 - [Every app on the GTA 6 phone](/gameplay/what-apps-are-on-the-gta-6-phone/)
 - [How shooting ranges work (ammo cheat unlocks)](/gameplay/how-do-shooting-ranges-work-in-gta-6/)
+- [How to unlock street races (Repair Vehicle cheat unlock)](/gameplay/how-to-unlock-street-races-in-gta-6/)
 
 ## What isn't confirmed yet
 

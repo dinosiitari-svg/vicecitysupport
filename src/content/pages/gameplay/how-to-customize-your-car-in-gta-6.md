@@ -4,7 +4,7 @@ answer: "Drive the car into a mod shop. You get your first one during the early 
 description: "How car customization works in GTA 6: where to find mod shops, what each kind of shop specialises in, how to keep a modded car, and what isn't confirmed yet."
 status: verifying
 statusNote: "Based on launch-week guides (PowerPyx, GamesFuze, Gfinity). They agree on the 14 shop names but not on every detail, and none of them gives prices yet. We haven't checked each shop in-game."
-updated: 2026-11-29
+updated: 2026-12-24
 listType: steps
 listTitle: "How to mod a car"
 items:
@@ -19,6 +19,8 @@ items:
   - title: "Make sure you can keep the car"
     detail: "Mods are wasted on a car you lose. Store your own cars in a garage or safehouse spot. Stolen cars need registering first: GamesFuze says Lucia learns to do this at Moses' garage in Port Gellhorn during one of Moses' missions."
 faq:
+  - q: "Do upgrades affect which races I can enter?"
+    a: "Yes. Every race has a car-rating cap, and upgrades raise the rating, so a heavily modded car can be pushed out of an early race band. Wheel and tyre changes are reported to lower the rating again. Some race wins also unlock decals, rims, tyres and wraps at specific mod shops. See our [street races guide](/gameplay/how-to-unlock-street-races-in-gta-6/)."
   - q: "How many mod shops are there in GTA 6?"
     a: "14, according to PowerPyx and GamesFuze. Gfinity's older guide only lists the two Ultimate Edition shops, so ignore any page that says only two exist."
   - q: "Which mod shops are Ultimate Edition only?"
@@ -78,3 +80,4 @@ Several of these are already on our [interactive map](/map/interactive/) under G
 - [How to remove advanced trackers](/gameplay/how-to-remove-advanced-trackers-in-gta-6/)
 - [How to find rare cars](/gameplay/how-to-find-rare-cars-in-gta-6/)
 - [How to get nitrous](/gameplay/how-to-get-nitrous-in-gta-6/)
+- [How to unlock street races (rating caps and race unlocks)](/gameplay/how-to-unlock-street-races-in-gta-6/)
