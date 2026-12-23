@@ -1,10 +1,10 @@
 ---
 question: "How does the wanted system work in GTA 6?"
 answer: "GTA 6 keeps a six-star wanted level, but police only come after you once a crime is witnessed, reported or sets off an alarm, and they hunt you based on what they know about you, such as your clothes, car and weapon, rather than always knowing exactly where you are."
-description: "GTA 6's wanted system explained: six stars, what the solid, flashing and hollow stars mean, how police identify you, hot areas and how to lose the cops."
+description: "GTA 6's wanted system explained: what each of the six stars brings, which crimes give which level, star colours, hot areas, the cost of being busted and how to lose the cops."
 status: verifying
 statusNote: "Based on Rockstar's pre-launch interviews, press previews and launch-week guides. We're checking every detail in-game now that GTA 6 is out."
-updated: 2026-11-30
+updated: 2026-12-23
 listType: steps
 listTitle: "How to lose a wanted level"
 items:
@@ -55,6 +55,20 @@ faq:
     a: "A tips list published 27 November breaks it down: white outlined stars mean police know a crime happened but not that it was you; solid white means they're trying to identify you; grey means they know it was you but have lost you; red outlined means you don't currently match their description; solid red means they're on high alert for someone who looks like you. This adds to the solid, flashing and hollow styles above and comes from one source, so treat it as unconfirmed."
   - q: "What's the difference between a blue and red search zone?"
     a: "Reportedly, a blue search zone means police are searching the area but haven't linked you to the crime, while a red zone means they have. Leave a red zone and change your look before going back."
+  - q: "What does each wanted level bring in GTA 6?"
+    a: "One player guide (Overgear, 24 November) gives this breakdown: one star brings patrol officers who try to arrest you and use Tasers; two stars add more cars, harder pursuits and guns; three stars add roadblocks, helicopters and K9 dogs; four stars bring SWAT in armoured vehicles and armed helicopters; five stars is the highest level you can still escape, with several helicopters and armoured cars; six stars is a map-wide police and military hunt. Other guides say the exact escalation isn't confirmed yet, so treat this as one source's findings."
+  - q: "Which crimes give which wanted level?"
+    a: "The same guide reports: one star for assault, firing a gun in public, aiming at an officer, trespassing, running people over, robbing a small store or stealing a car with no tracker; two stars straight away for blowing up a gas station, attacking an officer, killing a civilian or a stolen car's tracker going off; three stars for killing an officer, a long chase or a string of robberies; four stars for killing several officers or many civilians, and instantly for stealing a plane. Six stars needs a long, deadly rampage. Only one guide lists this, so it's unconfirmed."
+  - q: "Do some crimes give stars with no witness?"
+    a: "Reportedly yes. Overgear says explosions, trespassing in high-security areas and stealing a plane are reported even if nobody sees you. Other guides only mention witnesses, alarms and car trackers, so this is unconfirmed."
+  - q: "What happens when you get busted in GTA 6?"
+    a: "Guides say being busted costs the same as dying: you lose the cash you're carrying and any guns you picked up, and one guide adds a small fee taken from your BuckMe account. Guns you own can be collected again from your car's trunk or an Ammu-Nation locker. Surrendering reportedly doesn't make it cheaper. See [what happens when you die](/gameplay/what-happens-when-you-die-in-gta-6/)."
+  - q: "Can you bribe the police or use a cheat to lose stars?"
+    a: "No guide reports a bribe or a phone call that clears stars, and Overgear says no cheat lowers your wanted level. The phone's police scanner can help you escape instead: it relays dispatch chatter and warns when the helicopter leaves to refuel."
+  - q: "Does splitting Jason and Lucia drop a star?"
+    a: "Sources disagree. Beebom says separating instantly reduces your level by one. Overgear says it only clears the partner icon from what police know about you, without removing a star. Either way it helps, so split up (hold D-pad right, then Triangle/Y) once you're out of sight."
+  - q: "How long does a hot area stay hot?"
+    a: "No guide gives a time. Reports agree heat fades on its own, and that heat from a high wanted level lingers much longer than from a low one. Being spotted in the area or returning too early brings it back."
 sources:
   - label: "Push Square: GTA 6 patch 1.003 notes (Nov 30, 2026)"
     url: "https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here"
@@ -78,6 +92,12 @@ sources:
     url: "https://beebom.com/gta-6-how-to-lose-cops-avoid-arrest/"
   - label: "Yahoo Tech: GTA 6 wanted level explained"
     url: "https://tech.yahoo.com/gaming/articles/gta-6-wanted-level-explained-170115765.html"
+  - label: "Overgear: GTA 6 wanted level guide"
+    url: "https://overgear.com/guides/gta-6/wanted-level-guide/"
+  - label: "Gfinity: GTA 6 wanted/heat level system explained"
+    url: "https://www.gfinityesports.com/article/gta-6-wantedheat-level-system-explained"
+  - label: "Beebom: GTA 6 wanted system explained"
+    url: "https://beebom.com/gta-6-wanted-system-explained/"
 order: 1
 ---
 
@@ -89,6 +109,34 @@ For a step-by-step escape guide, see [how to lose the cops](/gameplay/how-to-los
 - **Police work from a description.** They build a picture of you from witnesses and cameras: what you're wearing, what you're driving, what you're carrying and whether you're a pair. Icons under the stars show what they currently know.
 - **Areas remember.** Crime hot spots stay hot for a while, a bit like bounties in Red Dead Redemption 2.
 
+## Wanted levels at a glance
+
+Reported by one launch guide, not yet confirmed by others or by us in-game:
+
+| Stars | What comes after you | Example crimes |
+| --- | --- | --- |
+| 1 | Patrol officers, arrests, Tasers | Assault, firing in public, aiming at a cop, small-store robbery |
+| 2 | More patrol cars, firearms, aggressive pursuit | Attacking an officer, killing a civilian, a stolen car's tracker going off |
+| 3 | Roadblocks, helicopters, K9 dogs | Killing an officer, a long chase, a string of robberies |
+| 4 | SWAT in armoured vehicles, armed helicopters | Killing several officers; stealing a plane (instant) |
+| 5 | Several helicopters and armoured cars (last escapable level) | Continued mass violence |
+| 6 | Map-wide police and military hunt, no escape | A long, deadly rampage |
+
 ## What isn't confirmed yet
 
-Exactly which crimes give stars one to four, how long a hot area lasts, and what being busted or wasted costs you. One guide reports that splitting Jason and Lucia drops your wanted level by a star; we haven't seen that confirmed elsewhere. Guides also report that police keep a profile of you after a wanted level ends, but how long it lasts isn't known. We'll fill these in as we test them.
+- The star-by-star breakdown above comes from one guide; others say the escalation isn't confirmed.
+- How long a hot area lasts. Guides only say high-level heat lingers longer.
+- Whether splitting Jason and Lucia removes a star or only the partner icon.
+- How big the BuckMe fee is after being busted, and where you reappear after an arrest.
+- How long police keep a profile of you after a wanted level ends.
+
+We'll fill these in as we test them.
+
+## Related guides
+
+- [How to lose the cops](/gameplay/how-to-lose-the-cops-in-gta-6/)
+- [What happens when you die or get busted](/gameplay/what-happens-when-you-die-in-gta-6/)
+- [How to get a mask](/gameplay/how-to-get-a-mask-in-gta-6/)
+- [How to lower your criminal profile](/gameplay/how-to-lower-your-criminal-profile-in-gta-6/)
+- [How stealth works](/gameplay/how-does-stealth-work-in-gta-6/)
+- [All GTA 6 gameplay mechanics](/gameplay/gta-6-gameplay-mechanics-explained/)
