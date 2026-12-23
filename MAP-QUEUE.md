@@ -379,7 +379,7 @@ Set `"status": "confirmed"` only once you've seen it in-game yourself.
 - **Suggested category:** `barbers`
 
 ### 2026-11-21 06:30 · Shooting ranges · "Griffin Shooting Range (NW Vice City) and Rodgers Ranch (NE Port Gellhorn)"
-- **Reported:** GTA 6's two shooting ranges. Griffin Shooting Range is in the north-west of Vice City; Rodgers Ranch is in the north-east of Port Gellhorn. Neither is on the map yet and no landmark was given. Page: /gameplay/how-do-shooting-ranges-work-in-gta-6/
+- **Reported:** GTA 6's two shooting ranges. Griffin Shooting Range is in the north-west of Vice City; Rodgers Ranch is in the north-east of Port Gellhorn. Neither is on the map yet and no landmark was given. 2026-12-23 update: KeenGamer says Griffin is "near Black Eagle Ammu-Nation" in Balsero (that store isn't in the markers file, so still not placeable); games.gg puts Rodgers Ranch on the north-east edge of Port Gellhorn, Kelly County. Page: /gameplay/how-do-shooting-ranges-work-in-gta-6/
 - **Source:** https://www.powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges/ (player guide, unconfirmed)
 - **Suggested category:** `gun-shops` or a new `shooting-ranges` category
 

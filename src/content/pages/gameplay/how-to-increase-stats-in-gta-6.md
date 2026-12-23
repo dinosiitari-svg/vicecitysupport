@@ -4,7 +4,7 @@ answer: "GTA 6 has three stats you can train: Health goes up with weight workout
 description: "How to raise Health, Stamina and Focus in GTA 6: which workouts and activities train each stat, the gym, eating, resting and where to check progress."
 status: verifying
 statusNote: "Based on launch-week guides that mostly agree. Health-from-weights and the gym price come from one guide each; we're checking both in-game."
-updated: 2026-11-29
+updated: 2026-12-23
 listType: steps
 listTitle: "How to train each stat"
 items:
@@ -34,7 +34,7 @@ faq:
   - q: "What stats are in GTA 6?"
     a: "Three: Health (trained through strength work), Stamina (trained through cardio) and Focus (trained through skill activities)."
   - q: "What's the fastest way to raise Focus in GTA 6?"
-    a: "Shooting ranges are the most-recommended option so far; pool, putting and fishing also count."
+    a: "Shooting ranges are the most-recommended option. Every finished or quit challenge counts, so player guides suggest repeating the roughly 5-second Market Beginner event at Rodgers Ranch and quitting on the results screen, once as each character. Pool, putting and fishing also count. See [how shooting ranges work](/gameplay/how-do-shooting-ranges-work-in-gta-6/)."
   - q: "Does working out change how Jason and Lucia look?"
     a: "Yes. Lifting while eating enough adds size, and cardio burns calories to lose weight. See our customization guide."
   - q: "Do Jason and Lucia have separate stats?"
