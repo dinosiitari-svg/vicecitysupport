@@ -24,7 +24,7 @@ items:
   - title: "Pool: 7 opponents (5 for 100%)"
     detail: "Found in bars and cafes."
   - title: "Mini golf: 3 courses (2 for 100%)"
-    detail: "King Gator, Frontier and Dino Golf. The two full-size golf courses, Leaf Links and Mount Hailes, don't count toward this."
+    detail: "King Gator (par 42), Frontier (par 43) and the free Dino Golf. The two full-size courses, Leaf Links (9 holes) and Mount Hailes (18 holes), don't count toward this. King Gator and Frontier also hold the Golf Rookie, Golf Pro and Double Hole in One challenges."
   - title: "Video games: 4 (all 4)"
     detail: "Three home console games and the arcade cabinet Bang For Your Buck."
   - title: "Hunting Target Decks: 15 (all 15)"
