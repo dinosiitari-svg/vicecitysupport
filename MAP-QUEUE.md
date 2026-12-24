@@ -19,6 +19,11 @@ Set `"status": "confirmed"` only once you've seen it in-game yourself.
 
 ## Pending
 
+### 2026-12-25 00:15 · Meditation · "Chapter 2 backup meditation (Jason's house replacement), east of Port Gellhorn"
+- Source: https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations-grand-theft-auto/ (upd. 23 Nov), https://www.neonlightsmedia.com/blog/gta-6-meditation-spots (15 Dec), https://thetab.com/2026/12/18/girl-chill-all-the-meditation-spots-in-gta-vi-so-you-can-get-permanent-boosts-to-focus (18 Dec); no coordinates
+- After Coffee Break, Lucia texts Jason to meditate if the Chapter 1 session was skipped. Described as a grassy hilltop just east of Port Gellhorn, Kelly County (VGC says only "Gellhorn"). KeenGamer says no backup exists. Only add if seen in-game.
+- Suggested category: meditation. Page: /collectibles/all-meditation-spot-locations/
+
 ### 2026-12-22 12:15 · Vehicle spots · "Helicopter pads: Hamlet private helipad, Rockridge Hospital roof, Flamingo Island, Wild Hog Airfield, north Ambrosia, Moreau ranger base"
 - Source: https://gamingpromax.com/how-to-get-helicopter-in-gta-6/ (24 Nov), https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-helicopter-locations-where-to-find-one/ (upd. 18 Dec), https://www.gamer.org/gta-6-early-helicopter-spawn-locations-flight-controls/ (27 Nov), https://xboxplay.games/gta-6/gta-6-how-to-get-a-helicopter-spawn-locations-77443 (20 Nov); no coordinates
 - Hamlet: private helipad east of Hamlet near Key Lento, guards at gate, climb side fence (SuperVolito or Swift). Rockridge Hospital: roof via outside ladder, not always spawned (an "unsure" Rockridge hospital marker L2760 exists at 67.3/49.67 — check it's the right building). Flamingo Island: Maverick (+ Sea Sparrow per games.gg) and a plane. Wild Hog Airfield, south of Port Gellhorn, Kelly County: helipad by the strip with a Buzzard. North of Ambrosia: helipad. Moreau, Lummox County: National Park Ranger base with a Maverick; another remote pad at the far north edge. Ocean Beach beachfront hotel roof.

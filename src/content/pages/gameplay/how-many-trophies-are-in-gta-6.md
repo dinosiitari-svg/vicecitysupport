@@ -15,7 +15,7 @@ items:
   - title: "Around 200 hours to Platinum"
     detail: "Roughly 60–80 hours for the story and main side activities, about another 100 for 100% completion, then 10–20 hours of clean-up. Difficulty is rated about 4 out of 10: long, not hard."
   - title: "One trophy may be missable"
-    detail: "Positive Mental Attitude asks for all 18 meditation spots. One of them is Lucia's balcony meditation in Chapter 1 (after the mission Down to Earth). It's not confirmed you can't come back to it, but do it when the game offers it."
+    detail: "Positive Mental Attitude asks for all 18 meditation spots. One of them is Lucia's balcony meditation in Chapter 1 (after the mission Down to Earth). Four guides say Lucia offers a replacement session after the Chapter 2 mission Coffee Break if you skip it; one says it's gone for good. Do it when the game first offers it."
   - title: "About half are hidden"
     detail: "Around 28 of the 55 are hidden in the trophy list, mostly story trophies. Their names and hints mention missions and characters, so the full list has spoilers."
   - title: "Cheats switch trophies off"
@@ -84,7 +84,7 @@ In mid-December some Xbox players were hit with two-day communication suspension
 
 - Whether every suspension from the Chapter 2 achievement has been cleared. Xbox gave no numbers or timeline, and a few later headlines claim new suspensions; none of those has been confirmed by Xbox.
 - The grade split (2 Gold, 6 Silver, 46 Bronze) comes from one guide only.
-- Whether Lucia's Chapter 1 meditation really is gone for good if you skip it.
+- Whether the Chapter 2 replacement for Lucia's Chapter 1 meditation always appears (four guides say it does, one says the session is gone for good).
 - Exact conditions for several hidden trophies. Guides still disagree or only give hints for some of them.
 - Guides disagree on wording for a few trophies, for example whether Cunning Stunts needs 250 *unique* stunts.
 

@@ -71,4 +71,4 @@ order: 17
 
 ## What isn't confirmed yet
 
-Stat caps or level numbers, how long a Workout Window lasts, and exactly what each higher level unlocks. Sources also differ on Focus training: one guide lists the shooting range, pool, putting and fishing; another lists basketball, fishing, golf, pool and meditation. None of the guides mentions a fitness trophy.
+Stat caps or level numbers, how long a Workout Window lasts, and exactly what each higher level unlocks. Sources also differ on Focus training: one guide lists the shooting range, pool, putting and fishing; another lists basketball, fishing, golf, pool and meditation. Every meditation guide we've checked agrees that meditation raises Focus; see [all meditation spot locations](/collectibles/all-meditation-spot-locations/) for the 18 sessions. None of the guides mentions a fitness trophy.
