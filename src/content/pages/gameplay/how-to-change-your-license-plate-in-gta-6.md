@@ -4,7 +4,7 @@ answer: "GTA 6 has two kinds of plate change. To change how the plate looks, dri
 description: "How license plates work in GTA 6: plate designs at mod shops, new numbers through registration, the first free registration, and how toll booths charge you."
 status: verifying
 statusNote: "Based on launch-week guides and one creator's video. They don't cover everything, like whether plates matter to the police. We're checking it in-game."
-updated: 2026-12-04
+updated: 2026-12-24
 listType: steps
 listTitle: "How to change a plate"
 items:
@@ -22,7 +22,7 @@ faq:
   - q: "Can you get a custom license plate in GTA 6?"
     a: "Not with your own text, going by launch guides. Mod shops sell different plate designs, and registering a car gives it a new random number, but no source has found a way to type a custom plate."
   - q: "How much does it cost to change plates?"
-    a: "One guide says the first car you register is free and the rest cost a fee based on the car. No source has given prices for plate designs at mod shops yet."
+    a: "One guide says the first car you register is free and the rest cost a fee based on the car. Plate designs at mod shops are cheap: All Things How lists 38 designs from $55 (standard) and $80 (school) to $105 (sport) and $130 (wildlife). See our [mod shop price guide](/gameplay/how-to-customize-your-car-in-gta-6/)."
   - q: "Are there toll booths in GTA 6?"
     a: "Yes. A hands-on guide shows a toll plaza on the highway ramp into Hamlet, signed for prepaid tolls only. Drive through the Vice Pass lane and $5 comes off your cash automatically. You don't need to stop."
   - q: "Do you pay tolls without a license plate?"
@@ -32,6 +32,8 @@ faq:
   - q: "Does changing your plate help you lose the cops?"
     a: "One guide suggests a mod shop with new plates as a way to change your car's description, but most only mention a respray. Nobody has confirmed the plate on its own makes a difference. See our guide on losing the cops."
 sources:
+  - label: "All Things How: GTA 6 mod shop prices, incl. plates (updated 22 Dec)"
+    url: "https://allthings.how/gta-6-car-customization-mod-shop-prices/"
   - label: "GamesFuze: GTA 6 how to change license plates"
     url: "https://gamesfuze.com/guides/gta-6-how-to-change-license-plates/"
   - label: "NerdsChalk: how to pay the toll into Hamlet in GTA 6"
