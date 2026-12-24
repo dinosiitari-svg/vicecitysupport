@@ -5,7 +5,7 @@ answer: "GTA 6's side activities include street races, race challenges, drone tr
 description: "Every GTA 6 side activity and minigame: races, stunts, drone trials, shooting ranges, basketball, pool, mini golf, hunting and more, with 100% counts."
 status: verifying
 statusNote: "Counts come from a launch-week guide that read them off the in-game 100% checklist. We haven't checked every total ourselves yet."
-updated: 2026-11-29
+updated: 2026-12-24
 listType: locations
 listTitle: "Side activities and how many you need"
 items:
@@ -14,7 +14,7 @@ items:
   - title: "Race challenges: 13 (10 golds for 100%)"
     detail: "Track events at the Thrillbilly Mud Club, Gellhorn International Raceway and Boone Speedway."
   - title: "Top Fun drone trials: 42 (all 42)"
-    detail: "Fly a drone through a course under par time. The third trial at a spot reportedly opens once you beat par on the first two."
+    detail: "Fly a drone through rings under par time at 14 Top Fun vans. Races open one at a time: beat race 1's par to open race 2, and race 2's par to open race 3, which only needs finishing."
   - title: "Stunts: 397 (300 for 100%)"
     detail: "130 stunt jumps, 202 Under the Bridge flights, 40 Knife Flights and 25 base jumps."
   - title: "Shooting ranges: 42 gold medals (all 42)"
