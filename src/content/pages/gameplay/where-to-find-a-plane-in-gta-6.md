@@ -4,7 +4,7 @@ answer: "The easiest early plane is at the Sherwin Boatworks lot in Southwind, a
 description: "Every place to find a plane in GTA 6: early seaplanes and crop dusters, Kyle's plane, Wild Hog Point, the airport and Mile Zero, with the wanted level at each."
 status: verifying
 statusNote: "From launch-week guides (Beebom and TheGamer 19 Nov, How To Video Game 25 Nov, GTA Culture 27 Nov citing PowerPyx and GameSpot). They agree on the main spots but differ on wanted levels and on whether you can keep Kyle's plane. We haven't flown from every spot ourselves."
-updated: 2026-12-14
+updated: 2026-12-24
 listType: locations
 listTitle: "Where to find a plane"
 items:
@@ -64,6 +64,7 @@ order: 81
 
 ## Related guides
 
+- [How big is the GTA 6 map?](/launch/how-big-is-the-gta-6-map/) (about 4-6 minutes to fly end to end)
 - [How to complete the Cellerica questline (free Shamal jet)](/gameplay/how-to-complete-the-cellerica-questline-in-gta-6/)
 - [How to get a helicopter](/gameplay/how-to-get-a-helicopter-in-gta-6/)
 - [How to get a fighter jet](/gameplay/how-to-get-a-fighter-jet-in-gta-6/)

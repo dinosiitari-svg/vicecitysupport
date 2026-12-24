@@ -5,7 +5,7 @@ answer: "GTA 6 has no 'click the map and teleport' fast travel. You take a ride 
 description: "How fast travel works in GTA 6: Paradise Taxi, RydeMe, buses and trains, when each unlocks, the $100 skip and $5 hurry-up costs, and where rides can't take you."
 status: verifying
 statusNote: "Updated from post-launch guides (Dot Esports 19 Nov, games.gg 21 Nov, Player.One 25 Nov, Aftermath updated 7 Dec) plus launch-week guides (VGC, GTABase, KeenGamer). Prices are as reported by those guides, not confirmed by Rockstar."
-updated: 2026-12-21
+updated: 2026-12-24
 listType: steps
 listTitle: "How to fast travel with a taxi or RydeMe"
 items:
@@ -82,6 +82,7 @@ order: 53
 
 ## Related guides
 
+- [How big is the GTA 6 map?](/launch/how-big-is-the-gta-6-map/) (how long it takes to walk, drive and fly across)
 - [How to ride a train](/gameplay/how-to-ride-a-train-in-gta-6/)
 - [Can you switch between Jason and Lucia?](/gameplay/can-you-switch-between-jason-and-lucia/)
 - [How to open a bank account](/gameplay/how-to-open-a-bank-account-in-gta-6/)
