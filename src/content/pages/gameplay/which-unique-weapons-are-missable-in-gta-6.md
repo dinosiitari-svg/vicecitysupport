@@ -53,6 +53,7 @@ At the end of any story fight, look around before you follow the objective marke
 - [Where to find free weapons early](/gameplay/where-to-find-free-weapons-in-gta-6/)
 - [How weapons and the weapon wheel work](/gameplay/how-do-weapons-work-in-gta-6/)
 - [Where to buy guns](/gameplay/where-to-buy-guns-in-gta-6/)
+- [Where is Bigfoot? (the Mr. Mangrove rifle questline)](/gameplay/where-is-bigfoot-in-gta-6/)
 - [Are any collectibles missable?](/collectibles/are-any-gta-6-collectibles-missable/)
 
 ## What isn't confirmed yet

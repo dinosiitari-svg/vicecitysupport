@@ -72,6 +72,7 @@ Besides Strangers & Freaks itself, both guides name Fair Game (Bret Vogel), The 
 - [How to unlock hurricane weather (Freddie)](/gameplay/how-to-unlock-hurricane-weather-in-gta-6/)
 - [How hunting works (Bret Vogel)](/gameplay/how-does-hunting-work-in-gta-6/)
 - [How to find rare cars (Randy's Wish List)](/gameplay/how-to-find-rare-cars-in-gta-6/)
+- [Where is Bigfoot? (Kirk's skunk ape questline)](/gameplay/where-is-bigfoot-in-gta-6/)
 - [Where is the UFO?](/gameplay/where-is-the-ufo-in-gta-6/)
 - [How to unlock street races](/gameplay/how-to-unlock-street-races-in-gta-6/)
 - [How many trophies are in GTA 6?](/gameplay/how-many-trophies-are-in-gta-6/)

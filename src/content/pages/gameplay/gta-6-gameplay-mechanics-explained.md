@@ -109,7 +109,7 @@ items:
   - title: "Story choices shape your profile"
     detail: "Sparing or killing Arnold in Hey Arnold! is reported to change Jason's criminal profile, but not the story."
   - title: "Cryptid sightings"
-    detail: "Besides the UFO, players have tracked a skunk ape (Leonida's Bigfoot) near Key Lento using Focus."
+    detail: "Besides the UFO, players track a skunk ape (Leonida's Bigfoot) in the southern swamps with Focus, and Kirk's three-part night-time questline pays about $11,000 plus a unique rifle."
   - title: "New default controls, classic option"
     detail: "Sprint (L3/LS), jump, crouch, melee and handbrake (Cross/A) moved from GTA 5; Settings > Control Scheme offers Default, Classic (run/crouch swapped back) and Left-Handed. No single-button remapping."
   - title: "Street racing from Chapter 3"

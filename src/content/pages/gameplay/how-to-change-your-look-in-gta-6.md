@@ -4,7 +4,7 @@ answer: "You can't create your own character in GTA 6, but you can restyle Jason
 description: "GTA 6 character customization explained: clothes shops, haircuts, salons, tattoos, gym and weight, and how your outfit affects the police."
 status: verifying
 statusNote: "Shops and editions are from Rockstar's official details; makeup wear, hygiene and fatigue details come from post-launch player reports and guides, so treat those as unconfirmed until we've checked them in-game."
-updated: 2026-12-18
+updated: 2026-12-26
 listType: steps
 listTitle: "Ways to change Jason and Lucia's look"
 items:
@@ -19,7 +19,7 @@ items:
   - title: "Redo Lucia's makeup at home or at a sink"
     detail: "Post-launch guides say the bathroom mirror in a safehouse offers three basic looks (Everyday, Evening, Smoke & Gloss) for free and wipes off smudged makeup when you pick one. Any public bathroom sink (gas stations, stores) has a free Freshen Up that just cleans the smudges. Salon-only styles have to be redone at a salon, and each touch-up there costs money."
   - title: "Get tattoos at a tattoo parlor"
-    detail: "A launch-week guide counts 11 tattoo studios across Leonida, each with its own style. Rockstar's Electric Fang parlor (50+ designs) is an Ultimate Edition extra; the other ten reportedly aren't tied to an edition. See our tattoo shop guide for the list."
+    detail: "There are 11 tattoo shops across Leonida, each with its own style. Ten are open from Chapter 1, and Electric Fang (50+ designs) is an Ultimate Edition extra. Tattoos run from about $50 to $14,500, anything over $1,000 needs a BuckMe account, and removal costs $250. See our tattoo shop guide."
   - title: "Work out at the gym"
     detail: "Training raises muscle and strength in levels. Jason and Lucia can train together for a bigger boost."
   - title: "Watch what you eat"
@@ -92,4 +92,4 @@ Players also report that both leads show their lifestyle: dark circles after mis
 
 ## What isn't confirmed yet
 
-In-game prices (including what a salon makeup touch-up costs), how many outfits and hairstyles there are, tattoo prices and whether tattoos can be removed, how fast weight comes off, whether masks can be bought at clothing shops, and whether the Freshen Up Focus boost is real.
+In-game prices (including what a salon makeup touch-up costs), how many outfits and hairstyles there are, how fast weight comes off, whether masks can be bought at clothing shops, and whether the Freshen Up Focus boost is real.

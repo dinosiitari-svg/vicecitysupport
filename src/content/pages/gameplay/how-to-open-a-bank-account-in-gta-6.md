@@ -65,4 +65,5 @@ order: 19
 - [How to make money in GTA 6](/gameplay/how-to-make-money-in-gta-6/)
 - [What you lose at the end of Chapter 1](/gameplay/what-do-you-lose-at-the-end-of-chapter-1-in-gta-6/)
 - [Every app on the GTA 6 phone](/gameplay/what-apps-are-on-the-gta-6-phone/)
+- [Where are the tattoo shops? (tattoos over $1,000 need a bank account)](/gameplay/where-are-the-tattoo-shops-in-gta-6/)
 - [What happens when you die or get busted](/gameplay/what-happens-when-you-die-in-gta-6/)

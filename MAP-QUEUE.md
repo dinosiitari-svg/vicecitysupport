@@ -19,6 +19,11 @@ Set `"status": "confirmed"` only once you've seen it in-game yourself.
 
 ## Pending
 
+### 2026-12-26 00:15 · Secrets · "Kirk's 'Have You Seen Skunk Ape?' flyers (Skeeter's Hamlet, The Rusty Anchor Key Lento, a Fleeca bank) and first Bigfoot sighting at Cottonmouth Lake"
+- Source: https://www.gtabase.com/gta-6/articles/gta-6-bigfoot-location-how-to-find-the-skunk-ape , https://www.bisecthosting.com/blog/gta-6-bigfoot-skunk-ape-location-mission-side-quest-guide-walkthrough (7 Dec), https://www.techy.how/tutorials/gta-6-skunk-ape-bigfoot (checked 7 Dec); no coordinates
+- Flyer on a noticeboard at Skeeter's bar, Hamlet (all three guides) and/or The Rusty Anchor, Key Lento (two guides); GTABase adds "the Fleeca bank" (which one not stated). First sighting: Cottonmouth Lake south of Hamlet, deer carcass by the road (GTABase, Techy) vs marsh south of Boone Speedway (BisectHosting); older PC Gamer entry below (west of Gambit Bay) may be a different spot. Kirk's meeting marker near Pelican River; effigies in Pelican Valley. Both bars already have markers (The Rusty Anchor, and a best-guess "Pool: Skeeter's") — a flyer pin needs the noticeboard seen in-game.
+- Suggested category: secrets / easter eggs. Page: /gameplay/where-is-bigfoot-in-gta-6/
+
 ### 2026-12-25 00:15 · Meditation · "Chapter 2 backup meditation (Jason's house replacement), east of Port Gellhorn"
 - Source: https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations-grand-theft-auto/ (upd. 23 Nov), https://www.neonlightsmedia.com/blog/gta-6-meditation-spots (15 Dec), https://thetab.com/2026/12/18/girl-chill-all-the-meditation-spots-in-gta-vi-so-you-can-get-permanent-boosts-to-focus (18 Dec); no coordinates
 - After Coffee Break, Lucia texts Jason to meditate if the Chapter 1 session was skipped. Described as a grassy hilltop just east of Port Gellhorn, Kelly County (VGC says only "Gellhorn"). KeenGamer says no backup exists. Only add if seen in-game.
