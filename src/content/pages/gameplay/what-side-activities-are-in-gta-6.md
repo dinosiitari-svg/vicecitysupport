@@ -5,7 +5,7 @@ answer: "GTA 6's side activities include street races, race challenges, drone tr
 description: "Every GTA 6 side activity and minigame: races, stunts, drone trials, shooting ranges, basketball, pool, mini golf, hunting and more, with 100% counts."
 status: verifying
 statusNote: "Counts come from a launch-week guide that read them off the in-game 100% checklist. We haven't checked every total ourselves yet."
-updated: 2026-12-24
+updated: 2026-12-25
 listType: locations
 listTitle: "Side activities and how many you need"
 items:
@@ -22,7 +22,7 @@ items:
   - title: "Basketball: 100 hoops (90 for 100%)"
     detail: "Score once at each hoop."
   - title: "Pool: 7 opponents (5 for 100%)"
-    detail: "Found in bars and cafes."
+    detail: "Seven bars from Key Lento to Milport have a local who plays 8-ball for a small cash stake; 10 more tables are for practice or games with your partner. Three optional challenges: Pool Streak, Triple Bank and 8-Ball Break."
   - title: "Mini golf: 3 courses (2 for 100%)"
     detail: "King Gator (par 42), Frontier (par 43) and the free Dino Golf. The two full-size courses, Leaf Links (9 holes) and Mount Hailes (18 holes), don't count toward this. King Gator and Frontier also hold the Golf Rookie, Golf Pro and Double Hole in One challenges."
   - title: "Video games: 4 (all 4)"

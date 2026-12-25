@@ -5,7 +5,7 @@ answer: "Yes, but you can't go inside or gamble in one. Leonida has at least two
 description: "Is there a casino in GTA 6? The casinos exist but are closed, and there's no poker, blackjack or slots. Where they are, what Rockstar said, and the only betting you can do."
 status: verifying
 statusNote: "Based on launch guides (Dexerto, esports.gg, GTABase, Casinos.com) and Rockstar's comments to Kotaku as quoted by them. Everyone agrees the casinos are closed and there are no casino games. Casino names, the number of casinos and one reported side room differ between guides, so we're checking those in-game."
-updated: 2026-12-04
+updated: 2026-12-25
 listType: locations
 listTitle: "What we know about casinos and gambling in GTA 6"
 items:
@@ -18,7 +18,7 @@ items:
   - title: "No casino games anywhere"
     detail: "No guide or player has found poker, blackjack, roulette, slots, scratch cards or a lottery in the single-player game."
   - title: "The only betting: pool in bars"
-    detail: "In some bars you can play pool against locals for a small cash stake, reported at around $5 to $10. Bring cash on hand. Races and other activities don't let you bet on other people."
+    detail: "Seven bars have a local you can play pool against for a small cash stake. Reports range from $5 to $100 depending on the bar, and it has to be cash in your pocket, not your BuckMe balance. See [all pool opponent locations](/collectibles/all-pool-opponent-locations/). Races and other activities don't let you bet on other people."
   - title: "Rockstar's reason"
     detail: "Stephen Donkin, Rockstar's VP of design, told Kotaku that Jason and Lucia's story didn't feel like the right place to introduce gambling, especially given the balance they wanted in the economy."
 faq:
@@ -50,7 +50,7 @@ sources:
 - How many casino buildings there are. Two guides say two; another says "a few".
 - The second casino's name. Guides use different names for it, and one places it somewhere else.
 - The side room with a hammer and table saw that one guide says you can visit at a casino. No second source yet.
-- The exact pool stakes and which bars offer them.
+- The exact pool stake at each bar (reports range from $5 to $100).
 - Whether Rockstar will ever open the casinos. Nothing is announced.
 
 ## Related guides

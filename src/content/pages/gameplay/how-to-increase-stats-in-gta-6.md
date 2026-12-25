@@ -63,6 +63,7 @@ order: 17
 
 ## Related guides
 
+- [All pool opponent locations](/collectibles/all-pool-opponent-locations/)
 - [Secret missions that boost your stats](/gameplay/which-missions-increase-stats-in-gta-6/)
 - [How to heal](/gameplay/how-to-heal-in-gta-6/)
 - [Character customization: clothes, hair and tattoos](/gameplay/how-to-change-your-look-in-gta-6/)
