@@ -49,3 +49,4 @@ order: 5
 - [How many collectibles are in GTA 6?](/collectibles/how-many-collectibles-are-in-gta-6/)
 - [Are any GTA 6 collectibles missable?](/collectibles/are-any-gta-6-collectibles-missable/)
 - [How do WAiNK scans work?](/collectibles/how-do-waink-scans-work-in-gta-6/)
+- [All magazines, books and comics (with checklist)](/collectibles/all-magazines-books-comics-locations/)
