@@ -60,6 +60,7 @@ The exact number of No Flusher tags, whether a fifth group exists (one guide say
 
 ## Related guides
 
+- [All unique playlist posters (also scanned with WAiNK)](/collectibles/all-unique-playlist-locations/)
 - [How many collectibles are in GTA 6?](/collectibles/how-many-collectibles-are-in-gta-6/)
 - [Collectibles you can get early](/collectibles/collectibles-you-can-get-early/)
 - [Every app on the GTA 6 phone](/gameplay/what-apps-are-on-the-gta-6-phone/)

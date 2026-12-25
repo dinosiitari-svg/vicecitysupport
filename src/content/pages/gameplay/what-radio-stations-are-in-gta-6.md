@@ -4,7 +4,7 @@ answer: "GTA 6 has the biggest radio line-up in the series: launch guides count 
 description: "Every GTA 6 radio station with its genre and hosts, how many songs there are, how to change station, listen on foot and unlock the hidden playlists."
 status: verifying
 statusNote: "Based on launch-week guides (VGC, KeenGamer). The two guides list slightly different stations and genre labels, and the song total comes from one guide. We haven't counted the dial ourselves yet."
-updated: 2026-12-08
+updated: 2026-12-25
 listType: locations
 listTitle: "Every radio station in GTA 6"
 items:
@@ -49,7 +49,7 @@ items:
   - title: "Symphony FM"
     detail: "Classical music, hosted by pianist Yuja Wang."
   - title: "The Vault Radio"
-    detail: "House and electronic, hosted by DJ Pretzel. One guide lists it as a normal station; others say you unlock it by scanning a poster inside The Vault nightclub (see the unique playlists guide)."
+    detail: "House, techno and electronic dance, hosted by DJ Pretzel, 24 tracks. Hidden until you scan one red poster inside The Vault nightclub in Downtown with WAiNK; after that it sits with the normal stations (see the unique playlists guide)."
   - title: "WKTT (talk)"
     detail: "Conservative talk radio, back from GTA IV, with a show starring Jason Sudeikis."
   - title: "The Wipe (talk)"
@@ -66,7 +66,7 @@ faq:
   - q: "Can you listen to the radio on foot?"
     a: "Yes. Guides say Jason and Lucia can play the radio through headphones or earbuds connected to their phone, so you don't need a car."
   - q: "Are there hidden radio stations?"
-    a: "Two hidden unique playlists are reported: The Sniper of La Perle, hosted by Kodak Black, and The Vault Radio. You unlock them by scanning posters, and both count toward 100% completion."
+    a: "Two hidden unique playlists are reported: The Sniper of La Perle (22 Haitian and hip-hop tracks, hosted by Kodak Black, played from On Demand) and The Vault Radio (24 house and techno tracks). You unlock them by scanning 5 posters with the WAiNK app, and both count toward 100% completion. The fourth Sniper poster, in Jack of Hearts, reportedly needs Chapter 3."
   - q: "Can you turn off copyrighted music for streaming?"
     a: "VGC says there's a setting to turn off licensed music, meant for people streaming or recording the game."
   - q: "Are there podcasts in GTA 6?"
