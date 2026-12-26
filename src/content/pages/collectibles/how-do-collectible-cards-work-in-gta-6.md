@@ -106,6 +106,7 @@ Confirmed pawn shop prices, rewards for each set, which Delights Dancers cards a
 
 ## Related guides
 
+- [Where are the strip clubs? (dancer card sets)](/gameplay/where-are-the-strip-clubs-in-gta-6/)
 - [Are any GTA 6 collectibles missable?](/collectibles/are-any-gta-6-collectibles-missable/)
 - [Should you sell collectibles in GTA 6?](/collectibles/should-you-sell-collectibles-in-gta-6/)
 - [How many collectibles are in GTA 6?](/collectibles/how-many-collectibles-are-in-gta-6/)

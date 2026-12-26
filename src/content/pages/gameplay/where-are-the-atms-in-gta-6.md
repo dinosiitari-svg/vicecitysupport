@@ -90,4 +90,5 @@ The pins come from a community ATM map, so spots are approximate. Pins say **Tow
 - [How robberies work](/gameplay/how-do-robberies-work-in-gta-6/)
 - [Where are the fences?](/gameplay/where-are-the-fences-in-gta-6/)
 - [How to open a bank account](/gameplay/how-to-open-a-bank-account-in-gta-6/)
+- [Where are the strip clubs? (cash only)](/gameplay/where-are-the-strip-clubs-in-gta-6/)
 - [Interactive map](/map/interactive/#cat=atms)

@@ -396,7 +396,7 @@ order: 0
 - [How safe codes work](/gameplay/how-do-safe-codes-work-in-gta-6/)
 - [How to get a parachute](/gameplay/how-to-get-a-parachute-in-gta-6/)
 - [Where is the UFO in GTA 6?](/gameplay/where-is-the-ufo-in-gta-6/)
-- [Strip club locations](/gameplay/where-are-the-strip-clubs-in-gta-6/)
+- [Strip club locations, private dance prices and unlocks](/gameplay/where-are-the-strip-clubs-in-gta-6/)
 - [How gang Illegal Operations work](/gameplay/how-do-gang-illegal-operations-work-in-gta-6/)
 - [How to sell cars](/gameplay/how-to-sell-cars-in-gta-6/)
 - [How to buy garages](/gameplay/how-to-buy-garages-in-gta-6/)

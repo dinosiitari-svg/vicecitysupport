@@ -55,3 +55,4 @@ sources:
 - [Can you switch between Jason and Lucia?](/gameplay/can-you-switch-between-jason-and-lucia/)
 - [How many endings does GTA 6 have?](/gameplay/how-many-endings-does-gta-6-have/)
 - [How do safehouses work?](/gameplay/how-do-safehouses-work-in-gta-6/)
+- [Do strip club visits affect the relationship?](/gameplay/where-are-the-strip-clubs-in-gta-6/)

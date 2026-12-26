@@ -36,7 +36,7 @@ faq:
   - q: "Do Jason and Lucia share a bank account?"
     a: "No. Each character has their own BuckMe account. Family Savings is the shared pot."
   - q: "Can you pay with BuckMe everywhere?"
-    a: "Not everywhere. One guide reports strip clubs don't take BuckMe, so carry some cash."
+    a: "Not everywhere. Two guides report the strip clubs only take cash, so withdraw some before a private dance. See [where the strip clubs are](/gameplay/where-are-the-strip-clubs-in-gta-6/)."
   - q: "Can you rob ATMs?"
     a: "Yes, later in the story. See our [money guide](/gameplay/how-to-make-money-in-gta-6/)."
 sources:
