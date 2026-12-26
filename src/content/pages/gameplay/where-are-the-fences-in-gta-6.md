@@ -91,6 +91,7 @@ These are the ratings guides report from the fence screen. Moses and Randy only 
 ## Related guides
 
 - [How to sell cars](/gameplay/how-to-sell-cars-in-gta-6/)
+- [Cocaine flamingos (cocaine to sell)](/collectibles/all-cocaine-flamingo-locations/)
 - [How robberies work](/gameplay/how-do-robberies-work-in-gta-6/)
 - [How to rob a jewelry store](/gameplay/how-to-rob-a-jewelry-store-in-gta-6/)
 - [How to rob a bank](/gameplay/how-to-rob-a-bank-in-gta-6/)

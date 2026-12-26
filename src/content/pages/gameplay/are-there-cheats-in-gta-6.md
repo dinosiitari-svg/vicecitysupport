@@ -66,6 +66,7 @@ In earlier GTA games you could punch in a code at any moment. GTA 6 turns cheats
 - [Every app on the GTA 6 phone](/gameplay/what-apps-are-on-the-gta-6-phone/)
 - [How shooting ranges work (ammo cheat unlocks)](/gameplay/how-do-shooting-ranges-work-in-gta-6/)
 - [How to unlock street races (Repair Vehicle cheat unlock)](/gameplay/how-to-unlock-street-races-in-gta-6/)
+- [Cocaine flamingos (Inflatable Flamingo cheat unlock at 50)](/collectibles/all-cocaine-flamingo-locations/)
 
 ## What isn't confirmed yet
 

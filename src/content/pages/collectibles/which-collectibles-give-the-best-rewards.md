@@ -4,7 +4,7 @@ answer: "For cash, collectible cards and Kenton's sunken treasure are the clear 
 description: "Which GTA 6 collectibles are worth hunting? Every collectible type ranked by cash, trophies and 100% value, with payout figures and the ones you can skip."
 status: verifying
 statusNote: "Rebuilt on 15 December from post-launch guides (completion checklists, card, treasure, stunt, WAiNK, meditation and meteorite guides). Payouts are from guides, not our own play yet."
-updated: 2026-12-15
+updated: 2026-12-26
 listType: steps
 listTitle: "Collectibles ranked by reward"
 checklist: false
@@ -19,8 +19,8 @@ items:
     detail: "Any 100 scans unlock You WAiNKer! and tick the 100% line. Scanning 5 special posters also unlocks two hidden radio playlists, The Sniper of La Perle and The Vault Radio."
   - title: "5. Meditation spots: a trophy, nothing else"
     detail: "18 meditations at 10 spots. All of them for the Positive Mental Attitude trophy, 15 of 18 for 100%. No cash or item reward has been reported."
-  - title: "6. Cocaine flamingos: cocaine to sell, maybe a cheat"
-    detail: "125 flamingos, 100 for 100%. Each one gives a package a fence will buy. One fan database says 50 unlock an inflatable flamingo spawn cheat, which nobody else has confirmed."
+  - title: "6. Cocaine flamingos: cocaine to sell and a cheat at 50"
+    detail: "125 flamingos, 100 for 100%. Each one drops cocaine a fence will buy (one guide says about $800 a half brick from Tyrone in Chapter 3). Breaking 50 unlocks the Inflatable Flamingo cheat challenge, now reported by several guides."
   - title: "7. Magazines, books and comics: 100% only"
     detail: "30 reads are needed for 100%. No trophy or cash, though some reveal hunting or fishing spots. A few are missable, so read them in the chapter you find them."
   - title: "8. Meteorite chunks: lowest value"
@@ -60,12 +60,13 @@ Each type is scored on three things: cash you can actually spend, trophies or ac
 
 - Kenton's set bonus. One guide says each full treasure set pays extra but doesn't give the amount.
 - Whether rare meteorites (such as the ones reported in the Burg Industries labs) pay more than $50.
-- The flamingo cheat unlock at 50.
+- Cocaine flamingo prices (one guide only).
 - Any hidden reward for finishing a whole collectible type. None has been found.
 
 ## Related guides
 
 - [How do collectible cards work?](/collectibles/how-do-collectible-cards-work-in-gta-6/)
+- [Where are all the cocaine flamingos?](/collectibles/all-cocaine-flamingo-locations/)
 - [Should you sell collectibles in GTA 6?](/collectibles/should-you-sell-collectibles-in-gta-6/)
 - [How to find sunken treasure](/gameplay/how-to-find-sunken-treasure-in-gta-6/)
 - [How do stunt jumps work?](/gameplay/how-do-stunt-jumps-work-in-gta-6/)
