@@ -4,7 +4,7 @@ answer: "GTA 6's biggest changes are a reworked wanted system that depends on wi
 description: "Every new GTA 6 gameplay mechanic in one list: wanted system, character switching, driving, carjacking, respawns, money, robberies and more."
 status: verifying
 statusNote: "Collected from Rockstar's interviews and press previews. We're testing each one in-game and will update as we go."
-updated: 2026-12-21
+updated: 2026-12-27
 listType: steps
 listTitle: "New and changed mechanics"
 items:
@@ -129,7 +129,7 @@ items:
   - title: "11 tattoo studios"
     detail: "Each studio has its own style; Electric Fang is reportedly Ultimate Edition only."
   - title: "Multiple endings"
-    detail: "More than two main endings, shaped by relationship, criminal profile, savings and a final choice; you can keep playing after."
+    detail: "Five to eight endings depending on the guide, split by two finale choices; the best needs Hot Together, clean profiles and $2M–$3M in Family Savings. You can replay the finale after the credits."
   - title: "No mission replay"
     detail: "Finished story missions can't be picked again; load a manual save from before them. Side activities can be repeated."
   - title: "Fog over the map"

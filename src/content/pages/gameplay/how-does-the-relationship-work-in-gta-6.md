@@ -4,7 +4,7 @@ answer: "Jason and Lucia share a four-level relationship meter. Spending time to
 description: "GTA 6 relationship guide: the four relationship levels, how to raise them, what lowers them, and whether Jason and Lucia can break up."
 status: verifying
 statusNote: "Based on launch-week guides from PC Gamer, VGC and Insider Gaming plus Rockstar's pre-release comments. Sources disagree on what a low level costs you. We're checking in-game."
-updated: 2026-11-23
+updated: 2026-12-27
 listType: steps
 listTitle: "How to raise your relationship level"
 items:
@@ -26,7 +26,7 @@ faq:
   - q: "Can Jason and Lucia break up in GTA 6?"
     a: "No. Rockstar said before launch that they 'will remain partners in crime', and launch guides agree there's no 0/4 level or breakup."
   - q: "Does the relationship affect the ending?"
-    a: "Rockstar said it will 'have a bearing' on how their story plays out. VGC reports one ending can't be reached with a low relationship, and that a low level brings colder dialogue and fewer mission options. Other guides haven't confirmed this."
+    a: "Yes. Post-launch ending guides (The Loadout, Gfinity, GTABase) agree both good endings need the top level, Hot Together. A lower level sends the finale to a bad ending even if your savings and profiles are fine. The Loadout also describes a break-up check at the start of the mission Protective Custody that opens a separate ending; other guides don't mention it. See [how many endings GTA 6 has](/gameplay/how-many-endings-does-gta-6-have/)."
   - q: "Where do I check the relationship level?"
     a: "Guides say holding right on the D-pad shows it, but they disagree on whether that screen is also where you send a check-in text."
   - q: "Can the level drop on its own?"

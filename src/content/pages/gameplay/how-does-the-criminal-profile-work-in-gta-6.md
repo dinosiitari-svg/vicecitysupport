@@ -5,7 +5,7 @@ answer: "GTA 6's criminal profile rates how Jason and Lucia commit crimes, not w
 description: "GTA 6 criminal profile explained: the five ranks (Professional to Irredeemable), where to see it, what raises and lowers it, Focus and police effects, the Irredeemable warnings and whether you can reset it."
 status: verifying
 statusNote: "Updated from post-launch guides (Dot Esports 20 Nov, ClutchPoints 19 Nov, DayOne 25 Nov) on top of the earlier previews. The rank names now agree everywhere; the Irredeemable warning cracks and the Jason–Lucia relationship effect come from one guide each. No source gives numbers. We're checking it in-game."
-updated: 2026-12-20
+updated: 2026-12-27
 listType: steps
 listTitle: "How to keep a good criminal profile"
 items:
@@ -33,7 +33,7 @@ faq:
   - q: "What does each rank change?"
     a: "Guides agree on Focus: at Professional and Hardened, Focus refills from stealth, peaceful actions and non-lethal takedowns; at Violent and Psycho it refills from headshots. ClutchPoints adds that Irredeemable gives no Focus bonus at all. At Psycho you can no longer surrender to the police."
   - q: "Does the criminal profile affect the ending?"
-    a: "Dot Esports says Rockstar warned it can influence the story and its ending, and DayOne says Irredeemable has permanent story consequences. No guide yet explains which scenes or which ending change. See [how many endings GTA 6 has](/gameplay/how-many-endings-does-gta-6-have/)."
+    a: "Yes. Post-launch ending guides agree that both good endings need clean profiles for Jason and Lucia: Professional is the safe target and some say Hardened also works. At Violent or worse, choosing to run at the final roadblock gives a failed-escape ending instead. See [how many endings GTA 6 has](/gameplay/how-many-endings-does-gta-6-have/)."
   - q: "Does it affect Jason and Lucia's relationship?"
     a: "Only ClutchPoints says so. The other guides don't mention it, so treat it as unconfirmed."
   - q: "Can you fix an Irredeemable criminal profile?"

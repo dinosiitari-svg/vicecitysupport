@@ -4,7 +4,7 @@ answer: "You can't open a bank account whenever you like in GTA 6. It comes thro
 description: "How to get a bank account in GTA 6: the Buck Me story mission, the BuckMe app, using ATMs, Family Savings and why carried cash is at risk."
 status: verifying
 statusNote: "Based on launch-day guides that don't fully agree on the mission details. We're checking the unlock and the account limit in-game."
-updated: 2026-11-30
+updated: 2026-12-27
 listType: steps
 listTitle: "How to get and use your bank account"
 items:
@@ -29,6 +29,8 @@ faq:
     a: "Deposit cash at an ATM first, then open BuckMe on the phone (up on the D-pad), choose Buck Yourself, pick an amount from your checking balance and confirm. The transfer can't be undone. Progress is tracked by a story task called Save for the Future."
   - q: "What are the Family Savings goals and perks?"
     a: "One guide (Tech4Gamers) lists these tiers: $5,000 (no perk), $10,000 (20% off RydeMe rides), $100,000 (20% off garages), $500,000 (10% off liveries), $1,000,000 and $2,000,000. Each tier also raises your checking account limit, from $15,000 at the start. Later tiers only open as the story moves on. This comes from one guide, so treat it as unconfirmed."
+  - q: "How much Family Savings do you need for the best ending?"
+    a: "Post-launch ending guides split between $2,000,000 (The Loadout, Gfinity, GTABase) and about $3,000,000 (Digit, Of Zen and Computing). Only money in Family Savings counts, not cash or checking. See [how many endings GTA 6 has](/gameplay/how-many-endings-does-gta-6-have/) for the full requirements."
   - q: "Should I put money in Family Savings before Chapter 1 ends?"
     a: "Yes. Cash and your checking balance are wiped at the end of Chapter 1, but Family Savings carries over. Guides say up to $5,000 fits in during Chapter 1. See [what you lose at the end of Chapter 1](/gameplay/what-do-you-lose-at-the-end-of-chapter-1-in-gta-6/)."
   - q: "How much cash can you carry in GTA 6?"
