@@ -11,7 +11,7 @@ items:
   - title: "Portal to the original Vice City (Tommy Vercetti's shirt)"
     detail: "A long puzzle across a radio tower and 12 power substations ends at a reactor east of Hamlet, where a night-time portal takes Jason to a PS2-style Malibu Club. The reward is reportedly Tommy's Hawaiian shirt. Full steps are in our portal guide, linked below."
   - title: "UFO abduction (Kelly County)"
-    detail: "A random night-time encounter east of Port Gellhorn that unlocks a hidden trophy. Full steps are in our UFO guide, linked below."
+    detail: "A random night-time encounter near Port Gellhorn from Chapter 2 that unlocks a hidden trophy and leads to the Alien Dreams stat-boost quest. Full steps are in our UFO guide, linked below."
   - title: "Fast and Furious car (Vespucci Island)"
     detail: "Players report a green tuner car styled after Brian O'Conner's ride from the first film, inside the garage of a white house near the middle of Vespucci Island. Break the garage door, smash the car's window and hotwire it. Insider Gaming says you can grab it right after the opening missions, and you can keep driving it afterwards. Open the boot and a snake lunges out, which players read as a Toy Story joke ('there's a snake in my boot')."
   - title: "A literal Easter egg (radio tower)"
@@ -74,7 +74,7 @@ items:
     detail: "In the woods in south-west Moreau, climb the crumbling brick-and-stone ruins of an old building. Above one of the highest points floats a half-invisible block. Jumping into it from below, Mario-style, is the idea, but Kotaku couldn't break it with Jason that way and shot it instead. Out pop two hats styled after Mario and Luigi, one each for Jason and Lucia. Player xGarbett found it, and Kotaku confirmed it in-game (23 Nov)."
 faq:
   - q: "Is there a UFO in GTA 6?"
-    a: "Yes, according to player reports. It's a random encounter in Kelly County after Chapter 1, best tried after 2 AM in-game."
+    a: "Yes, according to player reports. It's a random encounter near the Starlet Motel in Kelly County from Chapter 2, best tried after 2 AM in-game. Getting abducted unlocks a trophy, and the follow-up Alien Dreams quest boosts Health, Stamina and Focus."
   - q: "Where is the Fast and Furious car in GTA 6?"
     a: "Reports put it in the garage of a white house roughly in the middle of Vespucci Island. Nobody has published a more exact spot yet, so we haven't added it to the map."
   - q: "Is there a portal to old Vice City in GTA 6?"

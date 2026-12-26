@@ -19,6 +19,16 @@ Set `"status": "confirmed"` only once you've seen it in-game yourself.
 
 ## Pending
 
+### 2026-12-26 06:15 · Secrets · "Alien bunker, Southpoint Airfield (Alien Dreams quest) and UFO encounter roads near the Starlet Motel"
+- Source: https://www.keengamer.com/articles/guides/gta-6-alien-dreams-walkthrough-ufo-abduction/ (upd. 1 Dec), https://games.gg/grand-theft-auto-vi/guides/alien-building-location-in-gta-6/ (upd. 24 Dec), https://allthings.how/gta-6-ufo-alien-easter-egg/ (upd. 24 Dec); no coordinates
+- Bunker: fenced compound with a tall radio tower at Southpoint Airfield, swamps south of Hamlet, Pelican Valley, west of the road north from Key Lento over the Shoeless Keys (All Things How: north-east of Cottonmouth Lake; Insider Gaming: "Grassrivers"). No Southpoint Airfield marker exists yet. UFO car: dirt roads north-west of the Starlet Motel (marker L304), after 2 AM; All Things How adds Butternut Rd, SR-32, US-183 Gellhorn, US-70 Belville, Swamp Cabbage Rd Emerald Springs, Moonstone Hwy and SR-73 Manifest Canyon.
+- Suggested category: secrets / easter eggs. Page: /gameplay/where-is-the-ufo-in-gta-6/
+
+### 2026-12-26 06:15 · Arcade · "Arcade cabinets (29 more): Game Horde Port Gellhorn, Lovemunch and Richardson Jewelry Downtown, Electric Boulevard, Dr Froogal Stockyard, Emilio's Rockridge, Balsero, Port Vice City, Chacey's Counter Ocean Beach, Podium Sports Southside, Washington Beach, Vice Beach, Big Day Motel Ambrosia, Thirsty Wolf Belville, Skeeter's and Ramon's Groceries Hamlet, Paradise RV Park motel, Watson Bay, Barrage Gun Supply Southwind, Grayson, Frampton Islands, Xero Food Mart southern Kelly County"
+- Source: https://www.u7buy.com/blog/gta-6-arcade-games/ (20 Dec; single detailed list, 15 Bang For Your Buck + 16 Street Trash III); no coordinates
+- Rusty Anchor and Jacob's Tavern placed on existing bar markers this run. Chacey's marker L1745 is in Southside (El Joven Blvd) but the guide says Ocean Beach, so not placed. Thirsty Wolf and Skeeter's only have best-guess pool pins.
+- Suggested category: arcade. Page: /collectibles/all-video-game-locations/
+
 ### 2026-12-26 00:15 · Secrets · "Kirk's 'Have You Seen Skunk Ape?' flyers (Skeeter's Hamlet, The Rusty Anchor Key Lento, a Fleeca bank) and first Bigfoot sighting at Cottonmouth Lake"
 - Source: https://www.gtabase.com/gta-6/articles/gta-6-bigfoot-location-how-to-find-the-skunk-ape , https://www.bisecthosting.com/blog/gta-6-bigfoot-skunk-ape-location-mission-side-quest-guide-walkthrough (7 Dec), https://www.techy.how/tutorials/gta-6-skunk-ape-bigfoot (checked 7 Dec); no coordinates
 - Flyer on a noticeboard at Skeeter's bar, Hamlet (all three guides) and/or The Rusty Anchor, Key Lento (two guides); GTABase adds "the Fleeca bank" (which one not stated). First sighting: Cottonmouth Lake south of Hamlet, deer carcass by the road (GTABase, Techy) vs marsh south of Boone Speedway (BisectHosting); older PC Gamer entry below (west of Gambit Bay) may be a different spot. Kirk's meeting marker near Pelican River; effigies in Pelican Valley. Both bars already have markers (The Rusty Anchor, and a best-guess "Pool: Skeeter's") — a flyer pin needs the noticeboard seen in-game.

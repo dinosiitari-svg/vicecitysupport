@@ -11,7 +11,7 @@ listTitle: "Stat boost missions found so far"
 checklist: true
 items:
   - title: "Alien abduction: Health, Stamina and Focus"
-    detail: "At night, look out for an abandoned car with its lights flashing. Get abducted, then go to sleep; a dream plays out the rest. It's the only one reported to raise all three stats."
+    detail: "At night, look out for an abandoned car with its lights flashing. Get abducted, then go to sleep; the dream gives you a keypad code for a bunker at Southpoint Airfield, south of Hamlet, where you free the alien. It's the only one reported to raise all three stats. Guides disagree on whether both characters get the boost or only the one who was abducted."
   - title: "Final Flush: Stamina"
     detail: "Early in the game, scan the QR code in the bathroom on Corsair Key. It leads to a meeting at a waffle house and ends with a Stamina boost."
   - title: "Crop dusting and the mutant strawberry: Stamina"
