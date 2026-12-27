@@ -91,3 +91,4 @@ order: 53
 - [How to set a waypoint](/gameplay/how-to-set-a-waypoint-in-gta-6/)
 - [How safehouses work](/gameplay/how-do-safehouses-work-in-gta-6/)
 - [How to skip time and sleep](/gameplay/how-to-skip-time-and-sleep-in-gta-6/)
+- [How long does it take to beat GTA 6?](/gameplay/how-long-does-it-take-to-beat-gta-6/) (fast travel saves hours over the story)

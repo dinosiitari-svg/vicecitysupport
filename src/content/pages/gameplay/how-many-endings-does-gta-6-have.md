@@ -112,4 +112,5 @@ Guides that count eight endings add a break-up route (The Loadout) and split the
 - [Should you kill or spare Arnold?](/gameplay/should-you-kill-or-spare-arnold-in-gta-6/)
 - [How to get the Tenebrae Lux secret ending](/gameplay/how-to-get-the-tenebrae-lux-secret-ending-in-gta-6/)
 - [Are there cheats in GTA 6?](/gameplay/are-there-cheats-in-gta-6/)
+- [How long does it take to beat GTA 6?](/gameplay/how-long-does-it-take-to-beat-gta-6/)
 - [All GTA 6 gameplay mechanics](/gameplay/gta-6-gameplay-mechanics-explained/)
