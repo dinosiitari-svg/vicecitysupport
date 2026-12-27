@@ -5,7 +5,7 @@ answer: "Strangers and Freaks are GTA 6's optional side questlines, each run by 
 description: "How GTA 6 Strangers and Freaks side missions work: when each questline unlocks, Jason vs Lucia, which count toward the trophy, rewards and missable ones."
 status: verifying
 statusNote: "Based on launch-week guides (PowerPyx, KeenGamer). They disagree on which questlines count toward the trophy, and we haven't played every strand ourselves yet."
-updated: 2026-12-09
+updated: 2026-12-27
 listType: steps
 listTitle: "How to find and finish Strangers and Freaks missions"
 items:
@@ -22,6 +22,8 @@ items:
   - title: "Check the trophy counter after each finale"
     detail: "Look at the Strangers & Freaks trophy progress before and after a questline's last mission. If it went up, that strand counted. You need eight."
 faq:
+  - q: "Can you replay Strangers & Freaks missions?"
+    a: "No. Like story missions they can't be picked again once finished, and PowerPyx says some optional missions stop being available as the story moves on. Keep a manual save before each one you might want again; see [can you replay missions](/gameplay/can-you-replay-missions-in-gta-6/)."
   - q: "Which questlines count toward the Strangers & Freaks trophy?"
     a: "PowerPyx lists eight: Dr. Merle, Freddie, Kirk, Kyle, Alvan, Yago, Papa Audacity and Pilot Pete. KeenGamer only confirms six of those and leaves out Alvan and Papa Audacity. Until that's settled, finish extra strands to be safe."
   - q: "Are any Strangers and Freaks missions missable?"
@@ -69,6 +71,7 @@ Besides Strangers & Freaks itself, both guides name Fair Game (Bret Vogel), The 
 
 ## Related guides
 
+- [Can you replay missions in GTA 6?](/gameplay/can-you-replay-missions-in-gta-6/)
 - [How to unlock hurricane weather (Freddie)](/gameplay/how-to-unlock-hurricane-weather-in-gta-6/)
 - [How hunting works (Bret Vogel)](/gameplay/how-does-hunting-work-in-gta-6/)
 - [How to find rare cars (Randy's Wish List)](/gameplay/how-to-find-rare-cars-in-gta-6/)

@@ -45,6 +45,7 @@ The index only shows what you've discovered, so exploring fills it in. If you ca
 
 ## Related guides
 
+- [Can you replay missions in GTA 6?](/gameplay/can-you-replay-missions-in-gta-6/)
 - [Beginner tips for your first hours](/gameplay/gta-6-tips-for-beginners/)
 - [How robberies work](/gameplay/how-do-robberies-work-in-gta-6/)
 - [How to make money](/gameplay/how-to-make-money-in-gta-6/)
