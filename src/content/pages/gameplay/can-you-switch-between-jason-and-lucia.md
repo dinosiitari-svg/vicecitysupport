@@ -70,6 +70,7 @@ Luxury watches go into the finder's wardrobe, and a few missions and side jobs a
 
 ## Related guides
 
+- [How many missions are in GTA 6? (Jason-only and Lucia-only missions)](/gameplay/how-many-missions-are-in-gta-6/)
 - [How does Jason and Lucia's relationship work?](/gameplay/how-does-the-relationship-work-in-gta-6/)
 - [How does the Criminal Profile work?](/gameplay/how-does-the-criminal-profile-work-in-gta-6/)
 - [How to increase stats](/gameplay/how-to-increase-stats-in-gta-6/)

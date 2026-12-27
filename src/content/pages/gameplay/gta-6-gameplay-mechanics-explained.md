@@ -123,7 +123,7 @@ items:
   - title: "Fishing open from the start"
     detail: "Equip the rod from the weapon wheel's Equipment tab as soon as Jason can roam; lures sold at tackle shops and some Ammu-Nations."
   - title: "Five-chapter story"
-    detail: "A prologue plus five chapters with roughly 91–97 main missions; no mission replay reported."
+    detail: "A prologue plus five chapters: most guides count 91–93 main missions, GTABase 107–109 plus about 27 optional; no mission replay."
   - title: "397 stunts to hunt"
     detail: "130 stunt jumps plus Under the Bridge, Knife Flight and Base Jump stunts; any 250 for the trophy, any 300 for 100%."
   - title: "11 tattoo studios"
