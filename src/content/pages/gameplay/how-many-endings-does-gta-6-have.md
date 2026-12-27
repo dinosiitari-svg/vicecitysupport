@@ -43,7 +43,7 @@ faq:
   - q: "Which story missions affect the ending?"
     a: "GTABase names Hey Arnold!, Island Dreams, Swamped, Day Release and Safe Word as changing relationship or profile. GTABase says Pipework doesn't matter; Of Zen and Computing lists it as one that does."
   - q: "Are there trophies for the endings?"
-    a: "GTABase lists You Gotta Know When to Get Off (hidden, Gold / 50G) for finishing the last mission with any ending, and Actions Speak Louder (hidden, Bronze / 5G) for making the story's choices. No guide names a trophy for each ending, so you don't need to see them all."
+    a: "GTABase lists You Gotta Know When to Get Off (hidden, Gold / 50G) for finishing the last mission with any ending, and Actions Speak Louder (hidden, Bronze / 5G) for making the story's choices. No guide names a trophy for each ending, so you don't need to see them all. See [all 55 GTA 6 trophies](/gameplay/how-many-trophies-are-in-gta-6/)."
   - q: "What unlocks after the ending?"
     a: "The 100% checklist and the Cheats tab. Using a cheat turns saving off for that session."
   - q: "How long until the point of no return?"

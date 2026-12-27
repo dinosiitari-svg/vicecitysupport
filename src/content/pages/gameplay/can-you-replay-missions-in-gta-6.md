@@ -59,3 +59,4 @@ order: 50
 - [Are any collectibles missable?](/collectibles/are-any-gta-6-collectibles-missable/)
 - [What happens when you die?](/gameplay/what-happens-when-you-die-in-gta-6/)
 - [Which unique weapons are missable?](/gameplay/which-unique-weapons-are-missable-in-gta-6/)
+- [How many trophies are in GTA 6?](/gameplay/how-many-trophies-are-in-gta-6/)
