@@ -73,7 +73,7 @@ items:
   - title: "Cheats after the story"
     detail: "Cheats work only once the main story is done, each needs a challenge to unlock, and using one turns saving off."
   - title: "The D-pad index"
-    detail: "Right on the D-pad opens an index of missions, robberies, activities and shops; pick one to set your destination."
+    detail: "On the map, right on the D-pad opens an index of missions, robberies, activities and shops; the pink Story entry lists every mission you can start, by character."
   - title: "Bank account through the story"
     detail: "A Chapter 1 mission gives you the BuckMe banking app; deposit cash at ATMs so you don't lose it."
   - title: "Random safe codes"

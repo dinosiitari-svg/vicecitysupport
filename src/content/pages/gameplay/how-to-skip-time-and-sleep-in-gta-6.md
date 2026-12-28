@@ -54,3 +54,4 @@ order: 68
 - [Are there cheats in GTA 6?](/gameplay/are-there-cheats-in-gta-6/)
 - [How to fast travel](/gameplay/how-to-fast-travel-in-gta-6/)
 - [How to save in GTA 6](/gameplay/how-to-save-in-gta-6/)
+- [How to find missions (and why your next one isn't showing)](/gameplay/how-to-find-missions-in-gta-6/)
