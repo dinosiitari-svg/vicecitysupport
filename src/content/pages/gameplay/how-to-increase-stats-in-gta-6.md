@@ -69,6 +69,7 @@ order: 17
 - [Character customization: clothes, hair and tattoos](/gameplay/how-to-change-your-look-in-gta-6/)
 - [Fishing, hunting and side activities](/gameplay/can-you-fish-and-hunt-in-gta-6/)
 - [Beginner tips for your first hours](/gameplay/gta-6-tips-for-beginners/)
+- [Switching between Jason and Lucia (stats are per character)](/gameplay/can-you-switch-between-jason-and-lucia/)
 
 ## What isn't confirmed yet
 

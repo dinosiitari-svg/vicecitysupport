@@ -19,7 +19,7 @@ items:
   - title: "Wanted system needs witnesses"
     detail: "Six stars, but police only respond to reported crimes and track you by description."
   - title: "Switch between Jason and Lucia"
-    detail: "Free switching opens after the Chapter 2 mission Coffee Break: hold D-pad Right, then R1/RB. Blocked indoors and in single-character missions; cash and stats are separate, BuckMe savings shared."
+    detail: "Free switching opens partway through Chapter 2 (after Coffee Break; one guide says Breakfast Run): hold D-pad Right, then R1/RB (a tap detonates explosives). Blocked at home, indoors and in single-character missions; cash and stats are separate, BuckMe savings shared."
   - title: "Driving rebuilt from scratch"
     detail: "Rockstar says it's aiming for GTA IV's sense of weight with GTA V's ease of control."
   - title: "Tiered carjacking"
