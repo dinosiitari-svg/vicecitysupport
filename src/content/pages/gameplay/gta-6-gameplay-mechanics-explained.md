@@ -273,7 +273,7 @@ items:
   - title: "Pegassi Vitello"
     detail: "Randy texts its location with the Infernus; one guide puts it in a Waning Sands villa garage, another at Ocean Beach car meets. Any Vitello counts (player guides)."
   - title: "Switching weapons"
-    detail: "Hold L1/LB for the weapon wheel, R1/RB to change tabs; the rest of your guns wait in the trunk or an Ammu-Nation locker (player guides)."
+    detail: "Hold L1/LB for the weapon wheel, tap to holster, R1/RB for the Items tab; Square/Triangle use pills and energy items from the wheel. Carry two sidearms and two long guns; the rest wait in your trunk or an Ammu-Nation locker (player guides)."
   - title: "Waypoints and GPS"
     detail: "Open the map (touchpad / Menu), pick Set Destination and follow the pink minimap line; hold D-pad Down then R3 for a quick nearby route (player guides)."
   - title: "Enterable buildings"

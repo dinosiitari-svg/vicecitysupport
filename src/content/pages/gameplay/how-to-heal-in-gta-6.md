@@ -56,6 +56,7 @@ order: 71
 
 ## Related guides
 
+- [How to switch weapons and use the weapon wheel](/gameplay/how-to-switch-weapons-in-gta-6/)
 - [How to get body armor](/gameplay/how-to-get-body-armor-in-gta-6/)
 - [How to increase your stats](/gameplay/how-to-increase-stats-in-gta-6/)
 - [How to skip time and sleep](/gameplay/how-to-skip-time-and-sleep-in-gta-6/)

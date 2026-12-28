@@ -65,6 +65,7 @@ order: 40
 
 ## Related guides
 
+- [How to switch weapons and use the weapon wheel](/gameplay/how-to-switch-weapons-in-gta-6/)
 - [How many weapons you can carry](/gameplay/how-do-weapons-work-in-gta-6/)
 - [How to get a parachute](/gameplay/how-to-get-a-parachute-in-gta-6/)
 - [How to open a bank account](/gameplay/how-to-open-a-bank-account-in-gta-6/)
