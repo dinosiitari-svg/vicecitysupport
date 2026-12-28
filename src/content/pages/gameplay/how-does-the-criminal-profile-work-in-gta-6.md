@@ -105,5 +105,6 @@ Every rank except Irredeemable can be improved again by changing how you play.
 - [How the wanted system works](/gameplay/how-does-the-wanted-system-work-in-gta-6/)
 - [How robberies work](/gameplay/how-do-robberies-work-in-gta-6/)
 - [How many endings GTA 6 has](/gameplay/how-many-endings-does-gta-6-have/)
+- [How Jason and Lucia's relationship works](/gameplay/how-does-the-relationship-work-in-gta-6/)
 - [Can you switch between Jason and Lucia?](/gameplay/can-you-switch-between-jason-and-lucia/)
 - [Beginner tips for your first hours](/gameplay/gta-6-tips-for-beginners/)
