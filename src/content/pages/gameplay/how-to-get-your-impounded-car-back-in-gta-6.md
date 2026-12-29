@@ -5,7 +5,7 @@ answer: "From Chapter 2 (after the mission Moses) you can pay to have Scooter Br
 description: "Get an impounded car back in GTA 6: Scooter Bros fees, Premium, breaking into the lot, lost trunk bags, the Chapter 1 and 2 impound tasks and what's lost forever."
 status: verifying
 statusNote: "Collected from post-launch guides (KeenGamer, games.gg, AllThingsHow, Dot Esports, Nov–Dec). They disagree on Premium's daily pickups and on how many stars a break-in gives. We haven't tested every lot in-game."
-updated: 2026-12-17
+updated: 2026-12-29
 listType: steps
 listTitle: "How to get an impounded car back"
 items:
@@ -90,3 +90,4 @@ The full list and number of impound lots, whether the fee depends on the car's v
 - [How the wanted system works](/gameplay/how-does-the-wanted-system-work-in-gta-6/)
 - [Every app on the GTA 6 phone](/gameplay/what-apps-are-on-the-gta-6-phone/)
 - [How to buy garages](/gameplay/how-to-buy-garages-in-gta-6/)
+- [What happens when you die or get busted](/gameplay/what-happens-when-you-die-in-gta-6/)

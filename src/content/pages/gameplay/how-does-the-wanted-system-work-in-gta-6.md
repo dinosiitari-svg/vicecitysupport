@@ -4,7 +4,7 @@ answer: "GTA 6 keeps a six-star wanted level, but police only come after you onc
 description: "GTA 6's wanted system explained: what each of the six stars brings, which crimes give which level, star colours, hot areas, the cost of being busted and how to lose the cops."
 status: verifying
 statusNote: "Based on Rockstar's pre-launch interviews, press previews and launch-week guides. We're checking every detail in-game now that GTA 6 is out."
-updated: 2026-12-23
+updated: 2026-12-29
 listType: steps
 listTitle: "How to lose a wanted level"
 items:
@@ -62,7 +62,7 @@ faq:
   - q: "Do some crimes give stars with no witness?"
     a: "Reportedly yes. Overgear says explosions, trespassing in high-security areas and stealing a plane are reported even if nobody sees you. Other guides only mention witnesses, alarms and car trackers, so this is unconfirmed."
   - q: "What happens when you get busted in GTA 6?"
-    a: "Guides say being busted costs the same as dying: you lose the cash you're carrying and any guns you picked up, and one guide adds a small fee taken from your BuckMe account. Guns you own can be collected again from your car's trunk or an Ammu-Nation locker. Surrendering reportedly doesn't make it cheaper. See [what happens when you die](/gameplay/what-happens-when-you-die-in-gta-6/)."
+    a: "Guides say being busted costs the same as dying: all the cash you're carrying, guns you picked up, carried stash bags and a small BuckMe fee (one guide's logged busts put it at roughly 0.5–0.75% of your balance). You're usually released on a street near the arrest, not in a cell, and your car may be impounded. Guns you own come back from your car's trunk or an Ammu-Nation locker. Surrendering (hold R1/RB) doesn't make it cheaper. See [what happens when you die or get busted](/gameplay/what-happens-when-you-die-in-gta-6/)."
   - q: "Can you bribe the police or use a cheat to lose stars?"
     a: "No guide reports a bribe or a phone call that clears stars, and Overgear says no cheat lowers your wanted level. The phone's police scanner can help you escape instead: it relays dispatch chatter and warns when the helicopter leaves to refuel."
   - q: "Does splitting Jason and Lucia drop a star?"

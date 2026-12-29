@@ -4,7 +4,7 @@ answer: "GTA 6's biggest changes are a reworked wanted system that depends on wi
 description: "Every new GTA 6 gameplay mechanic in one list: wanted system, character switching, driving, carjacking, respawns, money, robberies and more."
 status: verifying
 statusNote: "Collected from Rockstar's interviews and press previews. We're testing each one in-game and will update as we go."
-updated: 2026-12-27
+updated: 2026-12-29
 listType: steps
 listTitle: "New and changed mechanics"
 items:
@@ -25,7 +25,7 @@ items:
   - title: "Tiered carjacking"
     detail: "Stealing a car is more realistic and works in stages rather than a single button press."
   - title: "Respawn near where you fell"
-    detail: "Reports describe respawning close to where you died or got arrested, similar to Red Dead Redemption 2."
+    detail: "No hospital: you respawn near where you died or were arrested, losing pocket cash, picked-up guns, carried loot and a small BuckMe fee (guides)."
   - title: "Eat, work out and sleep"
     detail: "Rockstar has confirmed these activities and says they affect the two leads."
   - title: "Money gates the story"

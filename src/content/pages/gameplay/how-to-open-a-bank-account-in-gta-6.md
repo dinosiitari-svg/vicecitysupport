@@ -4,7 +4,7 @@ answer: "You can't open a bank account whenever you like in GTA 6. It comes thro
 description: "How to get a bank account in GTA 6: the Buck Me story mission, the BuckMe app, using ATMs, Family Savings and why carried cash is at risk."
 status: verifying
 statusNote: "Based on launch-day guides that don't fully agree on the mission details. We're checking the unlock and the account limit in-game."
-updated: 2026-12-27
+updated: 2026-12-29
 listType: steps
 listTitle: "How to get and use your bank account"
 items:
@@ -19,6 +19,8 @@ items:
   - title: "Keep your cash in the bank"
     detail: "You can carry up to $20,000 in cash, and it's lost if you're wasted or busted (aggressive people can also take it). Money in the account is safe."
 faq:
+  - q: "Do you lose bank money when you die or get busted?"
+    a: "Only a small BuckMe maintenance fee. One guide logged it at roughly 0.5–0.75% of your balance: about $650 on $130,000 and about $3,500 on $500,000. Pocket cash is lost in full, while Family Savings and your safehouse stash aren't touched. See [what happens when you die or get busted](/gameplay/what-happens-when-you-die-in-gta-6/)."
   - q: "Where is your money kept before you have a bank account?"
     a: "One guide says Jason keeps his cash hidden under the floorboards until the account is set up. We haven't confirmed this ourselves yet."
   - q: "Is there a limit on how much money you can have in the bank?"
