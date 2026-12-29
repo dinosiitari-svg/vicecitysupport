@@ -5,7 +5,7 @@ answer: "GTA 6 has 480 collectible cards in 18 themed sets of 12 to 36 cards. Th
 description: "GTA 6 collectible cards explained: all 18 sets and their sizes, colour variants, pawn shop prices, which sets to skip for 100%, and which cards are missable."
 status: verifying
 statusNote: "From post-launch card guides (KeenGamer, Gfinity, NoobFeed, Push Square) and earlier PowerPyx guides. Community reports, not Rockstar statements. We're checking them in-game."
-updated: 2026-12-20
+updated: 2026-12-29
 listType: steps
 listTitle: "Card sets in short"
 checklist: false
@@ -20,7 +20,7 @@ items:
   - title: "Open safes with the code, don't blow them"
     detail: "One guide warns that blasting a safe open may damage a card inside. Look for the code nearby instead."
   - title: "Sell spares at pawn shops"
-    detail: "Payouts depend on the variant and set, from about $20 for a standard card to well over $1,000 for some rare ones. Selling removes the card from your display box but not from your collection progress."
+    detail: "Payouts depend on the tier and colour, from about $20 for a standard card to thousands for rare Silver and Gold ones (a Gold Leroy Rook is reported at $8,500). Selling removes the card from your display box but not from your collection progress. See our selling guide for prices."
   - title: "3 sets: 'Don't Touch My Deck' trophy"
   - title: "15 sets: needed for 100% and 'A Long Road'"
     detail: "The minimum of 372 cards works out as 480 minus three 36-card sets, so skipping three of the big sets is the shortest route."

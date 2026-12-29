@@ -75,6 +75,7 @@ Kenton Rees in Key Lento buys meteorites alongside sunken treasure, once you've 
 
 ## Related guides
 
+- [Should you sell collectibles? (pawn shops, prices)](/collectibles/should-you-sell-collectibles-in-gta-6/)
 - [Which collectibles give the best rewards?](/collectibles/which-collectibles-give-the-best-rewards/)
 - [Where are the Burg Industries underwater labs?](/gameplay/where-are-the-burg-industries-underwater-labs-in-gta-6/)
 
