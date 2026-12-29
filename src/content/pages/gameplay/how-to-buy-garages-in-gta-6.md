@@ -4,7 +4,7 @@ answer: "Garages go on sale once a Chapter 2 story mission gives you the Vice Ci
 description: "How GTA 6 garages work: when you can buy them, every reported garage with its area and price, free story garages and the pre-order garages."
 status: verifying
 statusNote: "Based on post-launch guides (updated up to 2 Dec) that now mostly agree on prices. Prices, names and unlock missions may change as we test them in-game."
-updated: 2026-12-18
+updated: 2026-12-29
 listType: steps
 listTitle: "How to get more garage space"
 items:
@@ -47,9 +47,17 @@ faq:
     a: "One is reported. Guides passing on a PowerPyx report say finding all five 1010 murals opens Southside Storage, a garage with a 1010 Cheetah inside. Only one original source has it so far, so treat it as unconfirmed."
   - q: "Does parking a car in a garage save it?"
     a: "Not on its own. The car has to be registered first, at Moses' Port Gellhorn garage in Chapter 2 (it needs to have no tracker) or at a Pay 'n' Spray from Chapter 3. See our guide to saving cars."
+  - q: "Is there a discount on garages?"
+    a: "One guide (iGeeksBlog, 27 Nov) says BuckMe Gold status gives 20% off, putting the full set at $160,000 instead of $200,000. That doesn't fit the prices most guides give, which already add up to $160,000 at list price, so the discount is unconfirmed. Check the app price before and after reaching Gold."
+  - q: "Do safehouses come with parking?"
+    a: "Mostly not. Guides say safehouses add no garage spaces, apart from the Chapter 5 Pegassi residence, whose three-car garage is the Pegassi Residences story garage listed above. One guide also mentions a covered spot at the Bayside safehouse. See [how safehouses work](/gameplay/how-do-safehouses-work-in-gta-6/)."
   - q: "Can you buy a garage without the app?"
     a: "One report says you can also buy a garage by going to it in person. The app is the usual way."
 sources:
+  - label: "GameLeap: GTA 6 safehouses and garages, full list, prices and unlocks (27 Nov 2026)"
+    url: "https://www.gameleap.com/articles/gta-6-safehouses-properties"
+  - label: "iGeeksBlog: every safehouse location in GTA 6 (27 Nov 2026)"
+    url: "https://www.igeeksblog.com/gta-6-safehouse-locations/"
   - label: "Beebom: all GTA 6 garage locations and their prices"
     url: "https://beebom.com/gta-6-garage-locations/"
   - label: "GamesRadar+: GTA 6 Ultimate Edition and pre-order bonuses"
