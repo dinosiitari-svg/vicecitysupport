@@ -90,6 +90,7 @@ The cash targets are spread over the whole game. Selling stolen cars and fencing
 
 ## Related guides
 
+- [Best order to collect everything](/collectibles/best-order-to-collect-everything/)
 - [Are any GTA 6 collectibles missable?](/collectibles/are-any-gta-6-collectibles-missable/)
 - [Is there an in-game collectibles tracker?](/collectibles/is-there-an-in-game-collectibles-tracker/)
 - [What do you get for finding all collectibles?](/collectibles/what-do-you-get-for-finding-all-collectibles/)

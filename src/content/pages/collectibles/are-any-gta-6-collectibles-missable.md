@@ -101,6 +101,7 @@ Whether skipping the balcony meditation really blocks Positive Mental Attitude; 
 
 ## Related guides
 
+- [Best order to collect everything](/collectibles/best-order-to-collect-everything/)
 - [What do you lose at the end of Chapter 1?](/gameplay/what-do-you-lose-at-the-end-of-chapter-1-in-gta-6/)
 - [Can you go back to Jason's house after Chapter 1?](/gameplay/can-you-go-back-to-jasons-house-after-chapter-1-in-gta-6/)
 - [Which unique weapons are missable?](/gameplay/which-unique-weapons-are-missable-in-gta-6/)

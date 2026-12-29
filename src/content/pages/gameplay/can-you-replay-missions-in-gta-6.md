@@ -76,6 +76,7 @@ order: 50
 
 ## Related guides
 
+- [Best order to collect everything](/collectibles/best-order-to-collect-everything/)
 - [How to save in GTA 6](/gameplay/how-to-save-in-gta-6/)
 - [How do Strangers & Freaks missions work?](/gameplay/how-do-strangers-and-freaks-missions-work-in-gta-6/)
 - [How to find missions in GTA 6](/gameplay/how-to-find-missions-in-gta-6/)
