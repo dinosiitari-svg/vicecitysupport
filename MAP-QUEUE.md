@@ -19,6 +19,11 @@ Set `"status": "confirmed"` only once you've seen it in-game yourself.
 
 ## Pending
 
+### 2026-12-30 18:15 · Vehicles · "Pay 'n' Spray network (19 shops, orange spray-can icon), incl. Hamlet shop by Boone Speedway and a Downtown shop"
+- Source: https://allthings.how/gta-6-pay-n-spray-how-to/ (upd. 25 Dec), https://games.gg/grand-theft-auto-vi/guides/how-to-repair-your-car-for-free-in-gta-6-call-joey/ (upd. 26 Dec); no coordinates
+- 19 entries under Pause Map > Vehicles > Pay 'n' Sprays (All Things How). Only the Hamlet one is described ("by Boone Speedway"). Mod shops: 14, two Ultimate Edition only (GAMES.GG). No category exists yet; suggest a `pay-n-spray` category or reuse `garages` only if Dino prefers.
+- Suggested category: pay-n-spray (new). Page: /gameplay/how-to-fix-your-car-for-free-in-gta-6/
+
 ### 2026-12-26 06:15 · Secrets · "Alien bunker, Southpoint Airfield (Alien Dreams quest) and UFO encounter roads near the Starlet Motel"
 - Source: https://www.keengamer.com/articles/guides/gta-6-alien-dreams-walkthrough-ufo-abduction/ (upd. 1 Dec), https://games.gg/grand-theft-auto-vi/guides/alien-building-location-in-gta-6/ (upd. 24 Dec), https://allthings.how/gta-6-ufo-alien-easter-egg/ (upd. 24 Dec); no coordinates
 - Bunker: fenced compound with a tall radio tower at Southpoint Airfield, swamps south of Hamlet, Pelican Valley, west of the road north from Key Lento over the Shoeless Keys (All Things How: north-east of Cottonmouth Lake; Insider Gaming: "Grassrivers"). No Southpoint Airfield marker exists yet. UFO car: dirt roads north-west of the Starlet Motel (marker L304), after 2 AM; All Things How adds Butternut Rd, SR-32, US-183 Gellhorn, US-70 Belville, Swamp Cabbage Rd Emerald Springs, Moonstone Hwy and SR-73 Manifest Canyon.

@@ -74,6 +74,7 @@ order: 84
 
 ## Related guides
 
+- [How to fix your car for free](/gameplay/how-to-fix-your-car-for-free-in-gta-6/)
 - [How the wanted system works](/gameplay/how-does-the-wanted-system-work-in-gta-6/)
 - [How to get a mask](/gameplay/how-to-get-a-mask-in-gta-6/)
 - [How to lower your criminal profile](/gameplay/how-to-lower-your-criminal-profile-in-gta-6/)

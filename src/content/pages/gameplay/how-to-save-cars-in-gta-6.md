@@ -44,6 +44,7 @@ order: 34
 
 ## Related guides
 
+- [How to fix your car for free](/gameplay/how-to-fix-your-car-for-free-in-gta-6/)
 - [How to get your impounded car back](/gameplay/how-to-get-your-impounded-car-back-in-gta-6/)
 - [How to get the key cloner](/gameplay/how-to-get-the-key-cloner-in-gta-6/)
 - [How to remove an advanced tracker](/gameplay/how-to-remove-advanced-trackers-in-gta-6/)

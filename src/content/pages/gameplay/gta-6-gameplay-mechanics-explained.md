@@ -155,7 +155,7 @@ items:
   - title: "Rare cars for Randy"
     detail: "From Chapter 3, Randy's Wish List asks for high-end cars, some parked only at set hours, with a bonus for undamaged deliveries."
   - title: "Free car repairs early on"
-    detail: "In Chapter 1 you can phone Joey for a free repair; later, Scooter Bros Premium gives three free fixes a day, and gas pumps or a Pay 'n' Spray charge."
+    detail: "In Chapter 1 phone Joey for a free repair; later, Scooter Bros Premium ($12,500) gives daily free credits (3 or 5, disputed), save-reload and quit-race tricks are free, and Pay 'n' Sprays charge about $40–$665."
   - title: "Mod shops for every style of car"
     detail: "Launch guides count 14 specialist mod shops (two are Ultimate Edition only); the first opens in Chapter 1's Just a Scratch, and each sells performance and cosmetic parts for its type of vehicle. Guides price Stage 1 engine at about $900, gloss respray about $400 and chrome paint about $10,000."
   - title: "Strangers and Freaks questlines"
