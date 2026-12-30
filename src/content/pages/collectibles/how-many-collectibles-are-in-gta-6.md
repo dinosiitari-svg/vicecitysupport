@@ -1,10 +1,10 @@
 ---
 question: "How many collectibles are in GTA 6?"
-answer: "Counting only things you find in the world, GTA 6 has about 900 collectibles: 480 trading cards in 18 sets, 125 Cocaine Flamingos, 112 Ahol street-art pieces, roughly 108-112 WAiNK scans, 34 luxury watches, 45 style magazines, 33 underwater discoveries, 27 magazines, books and comics (plus 7 book swaps), 18 meditations, 7 Kenton dive sites, 5 1010 murals and 2 unique playlists. You don't need all of them: the 100% checklist asks for set amounts, such as 15 of 18 card sets, 100 flamingos and 100 WAiNK scans. The '3,000 collectibles' figure counts every entry in the Progress database, including vehicles, weapons and animals."
+answer: "Counting only things you find in the world, GTA 6 has about 900 collectibles: 480 trading cards in 18 sets, 125 Cocaine Flamingos, 112 Ahol street-art pieces, 108 WAiNK scans, 34 luxury watches, 45 style magazines, 33 underwater discoveries, 27 magazines, books and comics (plus 7 book swaps), 18 meditations, 7 Kenton dive sites, 5 1010 murals and 2 unique playlists. You don't need all of them: the 100% checklist asks for set amounts, such as 15 of 18 card sets, 100 flamingos and 100 WAiNK scans. The '3,000 collectibles' figure counts every entry in the Progress database, including vehicles, weapons and animals."
 description: "How many collectibles are in GTA 6? About 900 world collectibles, 480 cards in 18 sets, and how many of each you actually need for 100%."
 status: verifying
 statusNote: "Counts from five post-launch guides (games.gg updated 13 December, TechWiser 5 December, ConquestCapped 3 December, NiaMeowDB 30 November, OSLink 27 November 2026). They agree on most numbers; where they don't, we say so below. We're checking the totals against the in-game Progress menu."
-updated: 2026-12-20
+updated: 2026-12-30
 listType: locations
 listTitle: "Collectible types, totals and what 100% needs"
 checklist: false
@@ -14,8 +14,8 @@ items:
   - title: "Cocaine Flamingos: 125"
     detail: "100 count for 100%. Collecting 50 unlocks the Inflatable Flamingo cheat."
     mapCat: "cocaine-flamingos"
-  - title: "WAiNK scans: 108 or 112"
-    detail: "Groups agreed by all guides: 31 landmarks, 35 curiosities, 23 sculptures. No Flusher tags are counted as 23 by two guides and as 15 tags plus 4 Peewees billboards by two others. Any 100 scans cover both 100% and the trophy You WAiNKer!. All No Flusher tags give a garage code; the 4 Peewees billboards give an outfit."
+  - title: "WAiNK scans: 108"
+    detail: "Groups agreed by all guides: 31 landmarks, 35 curiosities, 23 sculptures. The fifth batch is 15 No Flusher tags plus 4 Peewees billboards (108 total), now agreed by six post-launch guides; two launch-week guides counted 23 No Flusher tags (112). Any 100 scans cover both 100% and the trophy You WAiNKer!. Ten No Flusher tags lead to a garage code; the 4 Peewees billboards give an outfit."
     mapCat: "waink"
   - title: "Ahol street art: 112"
     detail: "Eleven kinds of painted junk (mattresses, tyres, fridges, cones and so on). Guides say these are not needed for 100%."
@@ -85,13 +85,13 @@ GTA 6's Progress database tracks far more than hidden items: vehicles, weapons, 
 
 ## Where the guides disagree
 
-- **WAiNK total.** games.gg and TechWiser list 23 No Flusher tags (112 scans). ConquestCapped and NiaMeowDB split that into 15 No Flusher tags and 4 Peewees billboards (108). The 100% target is 100 either way.
+- **WAiNK total.** games.gg and TechWiser listed 23 No Flusher tags (112 scans). ConquestCapped, NiaMeowDB and later guides (GTABoom, Gfinity, Final Boss, PowerPyx, Neon Lights Media) split that into 15 No Flusher tags and 4 Peewees billboards (108), so we now use 108. The 100% target is 100 either way.
 - **Missables.** games.gg names several Chapter 1 items you lose at the end of Chapter 1; ConquestCapped says nothing needed for 100% can be missed.
 - **Shooting ranges and golf.** TechWiser lists 14 ranges and 5 golf courses; NiaMeowDB says the 42 golds come from two ranges and that 100% needs 2 mini golf courses.
 
 ## What isn't confirmed yet
 
-How many meteorite chunks and gold doubloons there are, which three card sets are best to skip, and whether the No Flusher count is 15 or 23. We'll update this once we've checked the Progress menu.
+How many meteorite chunks and gold doubloons there are, which three card sets are best to skip, and whether any guide still backs the 23 No Flusher count. We'll update this once we've checked the Progress menu.
 
 ## Location guides
 
