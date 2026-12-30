@@ -4,7 +4,7 @@ answer: "GTA 6's biggest changes are a reworked wanted system that depends on wi
 description: "Every new GTA 6 gameplay mechanic in one list: wanted system, character switching, driving, carjacking, respawns, money, robberies and more."
 status: verifying
 statusNote: "Collected from Rockstar's interviews and press previews. We're testing each one in-game and will update as we go."
-updated: 2026-12-29
+updated: 2026-12-31
 listType: steps
 listTitle: "New and changed mechanics"
 items:
@@ -167,7 +167,7 @@ items:
   - title: "Felipe: cash or a gift"
     detail: "In the missable Chapter 4 mission Bad Driver!, killing Felipe pays $20,000 and sparing him unlocks a vehicle gift mission."
   - title: "Sleep to skip time"
-    detail: "Rest in a safehouse bed and pick morning, evening or night to wake; sleeping refills Health and Stamina, and a full day reportedly lasts about 2 hours 24 minutes."
+    detail: "Rest in your current safehouse bed and pick one of four fixed wake-up times (7:00 AM, 12:30 PM, 6:00 PM or about midnight); sleep refills Health but doesn't save, taxi Skip Journey also moves the clock, and a full day lasts roughly 2 to 2.4 hours (guides disagree)."
   - title: "The biggest radio line-up in the series"
     detail: "Launch guides count 21 music stations and 2 talk stations, about 810 songs, playable in cars or on foot through your phone headphones."
   - title: "A dog that rescues you at sea"

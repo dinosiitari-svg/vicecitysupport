@@ -4,7 +4,7 @@ answer: "Open the pause menu, go to the Game tab and pick Save Game, then choose
 description: "How to save in GTA 6: manual save slots, how autosave works, when saving is blocked, cheats, cloud saves and why you should keep a save per chapter."
 status: verifying
 statusNote: "Based on launch-day guides from players' first hours. We're double-checking the mission and prologue limits in-game."
-updated: 2026-12-08
+updated: 2026-12-31
 listType: steps
 listTitle: "How to save your game"
 items:
@@ -26,7 +26,7 @@ faq:
   - q: "Why can't I save in GTA 6?"
     a: "Guides point to three reasons: you're still in the prologue (manual saving opens once it ends), you're in an active mission, or you've used a cheat. Sources disagree on the mission limit, so if the option is greyed out, finish or leave the mission first."
   - q: "Do you need a safehouse or bed to save?"
-    a: "No. Manual saves work from the menu anywhere in free roam. Sleeping at a safehouse skips time and restores health and stamina, but it isn't required to save."
+    a: "No. Manual saves work from the menu anywhere in free roam. Sleeping at a safehouse skips time and restores health, but it isn't required to save, and it doesn't save for you either (unlike GTA 5). Save from the pause menu after you wake. See [how to skip time and sleep](/gameplay/how-to-skip-time-and-sleep-in-gta-6/)."
   - q: "Do cheats stop you saving in GTA 6?"
     a: "Yes. Turning on any cheat disables saving until you quit without saving. Cheats only work after the main story is finished. See our [cheats guide](/gameplay/are-there-cheats-in-gta-6/)."
   - q: "Can you replay missions in GTA 6?"
@@ -54,6 +54,7 @@ Because GTA 6 has close to 100 missions and no replay option, treat your manual 
 - [Beginner tips for your first hours](/gameplay/gta-6-tips-for-beginners/)
 - [Can you replay missions?](/gameplay/can-you-replay-missions-in-gta-6/)
 - [How safehouses work](/gameplay/how-do-safehouses-work-in-gta-6/)
+- [How to skip time and sleep](/gameplay/how-to-skip-time-and-sleep-in-gta-6/)
 - [What happens when you die or get busted](/gameplay/what-happens-when-you-die-in-gta-6/)
 
 ## What isn't confirmed yet
