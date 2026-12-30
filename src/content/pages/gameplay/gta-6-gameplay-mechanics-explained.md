@@ -177,7 +177,7 @@ items:
   - title: "Studying wildlife"
     detail: "Look at animals through binoculars and hold R1 to log them; guides count 255 entries and say 100 studies count toward 100% (launch guides)."
   - title: "Healing takes items, not just waiting"
-    detail: "Health only partly refills on its own, so you heal with Zombix, heart-icon food and drink, first aid kits or a night's sleep (launch guides)."
+    detail: "Health only regenerates up to a white line on the bar, so you heal with Zombix (hold L1/LB + Square/X), loot-only Adrenaline, pink-heart food and drink, first aid cabinets or a night's sleep."
   - title: "Shoot or spare Halifax"
     detail: "The Chapter 3 Dubious Provenance choice reportedly only shifts your criminal profile; handing him the statue earlier is what unlocks the watch and the cash."
   - title: "Body armor"
