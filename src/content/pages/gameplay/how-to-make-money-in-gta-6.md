@@ -4,7 +4,7 @@ answer: "In GTA 6 story mode you make money mainly by robbing places, from corne
 description: "How to make money in GTA 6: robberies, fencing loot, banking cash at ATMs, selling cards, and why you need money to progress the story."
 status: verifying
 statusNote: "Based on Rockstar interviews, press previews and early guides. Exact payouts aren't confirmed yet; we're testing in-game and will add real numbers."
-updated: 2026-12-18
+updated: 2027-01-01
 listType: steps
 listTitle: "The money loop, step by step"
 items:
@@ -32,7 +32,7 @@ faq:
   - q: "What is the fastest way to make money in GTA 6?"
     a: "Early on, small store robberies are the quickest option. Jewelry stores and banks pay far more once the story unlocks them. We'll add real payouts per hour once we've tested them."
   - q: "Can you rob ATMs in GTA 6?"
-    a: "Yes, reportedly, by fitting a winch to your vehicle at a mod shop and pulling the machine out."
+    a: "Yes. Tear a towable ATM out of the wall with a winch vehicle and break the cash cassettes open. Players log about $6,000–$9,000 per ordinary ATM and $9,000–$13,000 for each of the three ATMs Yasmani tips you off to daily from Chapter 3. See [how to rob an ATM](/gameplay/how-to-rob-an-atm-in-gta-6/)."
   - q: "How do you see what a robbery pays before you start?"
     a: "Open the index (right on the D-pad) and go to Robberies. Hovering a bank, gang hideout, smash-and-grab or payday loan store shows the potential score. See our guide to [finding missions and activities](/gameplay/how-to-find-missions-in-gta-6/)."
   - q: "Is there a cash limit in GTA 6?"

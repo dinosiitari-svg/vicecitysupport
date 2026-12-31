@@ -3,7 +3,7 @@ question: "Where are the ATMs in GTA 6?"
 seoTitle: "All GTA 6 ATM Locations (Map)"
 answer: "There are about 297 ATMs across Leonida, and 104 of them are towable, meaning you can rip them out of the wall with a winch. Most are in Vice City and Vice Beach, with smaller clusters in Key Lento, Port Gellhorn, Hamlet and Belville. Every one is pinned on our interactive map."
 description: "All 297 GTA 6 ATM locations on an interactive map, including the 104 towable ATMs, plus how to find the nearest ATM and why you should bank your cash."
-updated: 2026-11-30
+updated: 2027-01-01
 listType: locations
 listTitle: "ATMs by area"
 items:
@@ -66,7 +66,7 @@ faq:
   - q: "Why should you put money in an ATM?"
     a: "Cash you carry is reportedly lost if you die. Money in the bank is safe, so deposit after every robbery or big payout."
   - q: "What is a towable ATM?"
-    a: "An ATM you can tear out of the wall by attaching a winch from your vehicle and dragging it away. Inside are marked bills, which you sell to a fence. 104 of the ATMs on our map are towable. See [how to rob an ATM](/gameplay/how-to-rob-an-atm-in-gta-6/) for the full method."
+    a: "An ATM you can tear out of the wall by attaching a winch from your vehicle and dragging it away. Inside are marked bills, which you sell to a fence. 104 of the ATMs on our map are towable, but that's a floor: post-launch guides count 127, and one says the game's own list shows about 167. Players log roughly $6,000–$9,000 per ordinary towable ATM. See [how to rob an ATM](/gameplay/how-to-rob-an-atm-in-gta-6/) for the full method."
   - q: "Do banks have ATMs?"
     a: "Yes, bank branches like Fleeca, Lombank and Shorefront have ATMs, and so do many shops, motels and payday loan stores."
 sources:
