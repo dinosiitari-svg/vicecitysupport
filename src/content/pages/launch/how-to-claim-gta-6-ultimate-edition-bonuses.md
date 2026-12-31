@@ -4,7 +4,7 @@ answer: "Ultimate Edition items unlock chapter by chapter and are claimed in the
 description: "Every GTA 6 Ultimate Edition bonus and how to claim it: Chapter 1 bike and kayak, mod shops, tattoos, weapons, Wyman's cars, the boat and the '95 Cheetah."
 status: verifying
 statusNote: "From two launch-day press guides that mostly agree. We're checking each unlock in-game."
-updated: 2026-11-30
+updated: 2026-12-31
 listType: steps
 listTitle: "Ultimate Edition items by chapter"
 checklist: true
@@ -43,7 +43,7 @@ faq:
   - q: "Where can I see what I've unlocked?"
     a: "One guide says all bonus content is listed in the main-menu store once you've finished the Chapter 1 mission Coming Home."
   - q: "Do Ultimate Edition owners also get the pre-order bonus?"
-    a: "Only if they pre-ordered. The Vintage Vice City Pack ('55 Stanier, outfits, hair and a weapon pattern) went to every pre-order, standard or Ultimate, and unlocks in Chapter 3."
+    a: "Only if they pre-ordered. The Vintage Vice City Pack ('55 Stanier, outfits, hair and a weapon pattern) went to every pre-order made before November 20, standard or Ultimate, and unlocks in Chapter 3. Buying the Ultimate Edition upgrade after launch doesn't appear to include it; the pack is now sold separately for $4.99 / £4.49. See [the pre-order bonus guide](/launch/how-to-claim-the-gta-6-pre-order-bonus/)."
   - q: "Where is the Ultimate Edition garage?"
     a: "The Dominator buggy comes with a garage that one guide puts in Watson Bay (Paradise Garage). The second guide doesn't name it."
 sources:
