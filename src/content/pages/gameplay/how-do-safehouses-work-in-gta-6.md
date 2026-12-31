@@ -115,6 +115,7 @@ In GTA V each lead had a fixed house you saved at by sleeping, and Franklin coul
 - [How to skip time and sleep](/gameplay/how-to-skip-time-and-sleep-in-gta-6/)
 - [Can you buy property in GTA 6?](/gameplay/can-you-buy-property-in-gta-6/)
 - [How character customization works (makeup, hygiene and wear)](/gameplay/how-to-change-your-look-in-gta-6/)
+- [How to get a mask (swap masks at the wardrobe)](/gameplay/how-to-get-a-mask-in-gta-6/)
 - [Switching between Jason and Lucia](/gameplay/can-you-switch-between-jason-and-lucia/)
 - [How to make money in GTA 6](/gameplay/how-to-make-money-in-gta-6/)
 

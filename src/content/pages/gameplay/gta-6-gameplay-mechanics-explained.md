@@ -185,7 +185,7 @@ items:
   - title: "Nitrous"
     detail: "Buy Nitrous Boost at a mod shop under Performance > Boost (about $5,000 across several guides), fire it with the left stick, and it refills on its own as you drive (launch guide)."
   - title: "Masks"
-    detail: "Bandanas and a ski mask are sold in shops, and Chapter 3's Credit Check gives you robbery masks; a mask hides your face but doesn't clear stars (launch guides)."
+    detail: "Neck gaiters ($35, Chuck's Tackle & Shot after Gear Up), bandanas (~$23, gun shops), ski masks ($110–$140, Suburban and Aline's) and hockey masks ($13–$19, Bargain World); Credit Check gives robbery masks. A mask hides your face but doesn't clear stars (post-launch guides)."
   - title: "Hurricanes are unlocked, not random from the start"
     detail: "Finishing Freddie's Strangers and Freaks questline unlocks hurricane weather, which then turns up at random in free roam (one walkthrough)."
   - title: "No Christmas event or snow (yet)"

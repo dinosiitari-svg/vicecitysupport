@@ -19,6 +19,11 @@ Set `"status": "confirmed"` only once you've seen it in-game yourself.
 
 ## Pending
 
+### 2026-12-31 06:15 · Shops · "Mask shops: Suburban (Downtown Vice City), Aline's Thrift Store (La Perle, by Drip Drops), Bargain World (Port Gellhorn), Quickscope (Downtown), Big Shots (Hamlet), Iron & Oak (Stockyard), Phil's Ammu-Nation (Southside); luchador mask in the Gentrifier's trailer, backyard wrestling ring off Grisette Ave, Hamlet"
+- Source: https://gtaplaybook.com/gta6/gameplay/masks-and-disguises/ (upd. 25 Dec), https://openleonida.com/guides/gta-vi-masks-gloves/ (upd. 28 Dec), https://allthings.how/gta-6-ski-mask-location/ (upd. 11 Dec); no coordinates
+- Stock 305 already has a clothing marker (it's Ultimate Edition only — note could say so). Aline's position disputed: south of Drip Drops in west La Perle (GamesFuze) vs north of Crosstown next to Drip Drops (GTA Playbook). Bargain World already has an arcade pin outside it; a clothing pin could share that spot once checked.
+- Suggested category: clothing (existing). Page: /gameplay/how-to-get-a-mask-in-gta-6/
+
 ### 2026-12-30 18:15 · Vehicles · "Pay 'n' Spray network (19 shops, orange spray-can icon), incl. Hamlet shop by Boone Speedway and a Downtown shop"
 - Source: https://allthings.how/gta-6-pay-n-spray-how-to/ (upd. 25 Dec), https://games.gg/grand-theft-auto-vi/guides/how-to-repair-your-car-for-free-in-gta-6-call-joey/ (upd. 26 Dec); no coordinates
 - 19 entries under Pause Map > Vehicles > Pay 'n' Sprays (All Things How). Only the Hamlet one is described ("by Boone Speedway"). Mod shops: 14, two Ultimate Edition only (GAMES.GG). No category exists yet; suggest a `pay-n-spray` category or reuse `garages` only if Dino prefers.

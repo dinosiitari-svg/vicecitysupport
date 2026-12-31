@@ -88,8 +88,8 @@ Players also report that both leads show their lifestyle: dark circles after mis
 - [Where are the tattoo shops?](/gameplay/where-are-the-tattoo-shops-in-gta-6/)
 - [How to increase your stats](/gameplay/how-to-increase-stats-in-gta-6/)
 - [How to eat and drink](/gameplay/how-to-eat-and-drink-in-gta-6/)
-- [How to get a mask](/gameplay/how-to-get-a-mask-in-gta-6/)
+- [How to get a mask](/gameplay/how-to-get-a-mask-in-gta-6/) (clothing shops such as Suburban and Aline's Thrift Store do sell ski masks)
 
 ## What isn't confirmed yet
 
-In-game prices (including what a salon makeup touch-up costs), how many outfits and hairstyles there are, how fast weight comes off, whether masks can be bought at clothing shops, and whether the Freshen Up Focus boost is real.
+In-game prices (including what a salon makeup touch-up costs), how many outfits and hairstyles there are, how fast weight comes off, and whether the Freshen Up Focus boost is real.
