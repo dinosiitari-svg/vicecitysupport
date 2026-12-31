@@ -56,6 +56,7 @@ Because GTA 6 has close to 100 missions and no replay option, treat your manual 
 - [How safehouses work](/gameplay/how-do-safehouses-work-in-gta-6/)
 - [How to skip time and sleep](/gameplay/how-to-skip-time-and-sleep-in-gta-6/)
 - [What happens when you die or get busted](/gameplay/what-happens-when-you-die-in-gta-6/)
+- [GTA 6 crashing or won't start? Fixes and error codes](/launch/why-wont-gta-6-start/)
 
 ## What isn't confirmed yet
 

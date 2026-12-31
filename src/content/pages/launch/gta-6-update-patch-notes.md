@@ -104,7 +104,7 @@ Rockstar's notes run to more than 100 lines. Besides the main fixes above, they 
 ## Related
 
 - [Did GTA 6 get a graphics downgrade after the update?](/launch/did-gta-6-get-a-graphics-downgrade/)
-- [Why won't GTA 6 start?](/launch/why-wont-gta-6-start/)
+- [Why won't GTA 6 start or keeps crashing? Error codes and fixes](/launch/why-wont-gta-6-start/)
 - [How do Stunt Jumps work?](/gameplay/how-do-stunt-jumps-work-in-gta-6/)
 - [How does the wanted system work?](/gameplay/how-does-the-wanted-system-work-in-gta-6/)
 - [How does weather work in GTA 6?](/gameplay/how-does-weather-work-in-gta-6/)
