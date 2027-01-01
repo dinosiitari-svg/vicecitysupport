@@ -4,7 +4,7 @@ answer: "GTA 6's biggest changes are a reworked wanted system that depends on wi
 description: "Every new GTA 6 gameplay mechanic in one list: wanted system, character switching, driving, carjacking, respawns, money, robberies and more."
 status: verifying
 statusNote: "Collected from Rockstar's interviews and press previews. We're testing each one in-game and will update as we go."
-updated: 2026-12-31
+updated: 2027-01-01
 listType: steps
 listTitle: "New and changed mechanics"
 items:
@@ -39,7 +39,7 @@ items:
   - title: "Robberies are a whole activity type"
     detail: "Guides report 11 kinds of robbery, from convenience and liquor stores to jewelry stores, pawn shops and bank jobs."
   - title: "Bigger robberies unlock with the story"
-    detail: "Jewelry stores are reported to open after Chapter 3, bank vaults and armored trucks after an optional Chapter 4 mission."
+    detail: "Jewelry stores are reported to open after Chapter 3, free-roam armored trucks from Chapter 3, and bank vaults (reached by tailing an armored van) after an optional Chapter 4 mission."
   - title: "Loot has to be fenced"
     detail: "Duffel-bag loot isn't cash until you sell it to a fence, and carried cash should be banked at an ATM."
   - title: "Three kinds of money"

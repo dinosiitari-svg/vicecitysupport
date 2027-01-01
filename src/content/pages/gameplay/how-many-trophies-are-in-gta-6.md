@@ -118,6 +118,7 @@ In mid-December some Xbox players were hit with two-day communication suspension
 - [Every 100% checklist requirement for A Long Road](/collectibles/do-collectibles-count-toward-100-percent-completion/)
 - [Are any collectibles missable?](/collectibles/are-any-gta-6-collectibles-missable/)
 - [Best order to collect everything](/collectibles/best-order-to-collect-everything/)
+- [How to rob an armored truck (A Classic Blitz Play)](/gameplay/how-to-rob-an-armored-truck-in-gta-6/)
 - [Are there cheats in GTA 6?](/gameplay/are-there-cheats-in-gta-6/)
 - [How many endings does GTA 6 have?](/gameplay/how-many-endings-does-gta-6-have/)
 - [Can you replay missions in GTA 6?](/gameplay/can-you-replay-missions-in-gta-6/)

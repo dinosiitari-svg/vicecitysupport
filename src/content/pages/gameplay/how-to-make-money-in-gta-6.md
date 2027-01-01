@@ -11,7 +11,7 @@ items:
   - title: "Rob a small store to get started"
     detail: "Convenience stores, gas stations and similar shops can be robbed from the start just by walking in. Expect small amounts, reportedly a couple of thousand dollars at most."
   - title: "Move up to bigger targets as the story opens them"
-    detail: "Jewelry stores are reported to open after Chapter 3, and banks and armored trucks after an optional Chapter 4 mission. Some targets show an estimated take on the map."
+    detail: "Jewelry stores are reported to open after Chapter 3, free-roam armored trucks (about $9,700–$21,600 each, logged) from Chapter 3, and bank vaults after an optional Chapter 4 mission. Some targets show an estimated take on the map."
   - title: "Mug people and rob registers"
     detail: "Aim a drawn weapon at a pedestrian and press Triangle (Y on Xbox) to demand their valuables. In a shop, aim at the worker and press Square (X on Xbox) to make them empty the till."
   - title: "Steal and sell cars"

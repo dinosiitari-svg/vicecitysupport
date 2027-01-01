@@ -98,5 +98,6 @@ These are the ratings guides report from the fence screen. Moses and Randy only 
 - [How to open a bank account](/gameplay/how-to-open-a-bank-account-in-gta-6/)
 - [How gang Illegal Operations work](/gameplay/how-do-gang-illegal-operations-work-in-gta-6/)
 - [How Smash 'n' Grab robberies work](/gameplay/how-do-smash-and-grab-robberies-work-in-gta-6/)
+- [How to rob an armored truck](/gameplay/how-to-rob-an-armored-truck-in-gta-6/)
 - [Is there a money glitch?](/gameplay/is-there-a-money-glitch-in-gta-6/)
 - [How to make money](/gameplay/how-to-make-money-in-gta-6/)
