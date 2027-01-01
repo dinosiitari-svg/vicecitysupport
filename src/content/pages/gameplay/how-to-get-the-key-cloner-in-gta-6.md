@@ -75,5 +75,6 @@ order: 78
 - [Why can't I steal a car?](/gameplay/why-cant-i-steal-a-car-in-gta-6/)
 - [How to hotwire a car](/gameplay/how-to-hotwire-a-car-in-gta-6/)
 - [How to steal and keep cars](/gameplay/how-to-steal-and-keep-cars-in-gta-6/)
+- [Can you own a police car? (the police Tempesta needs the cloner)](/gameplay/can-you-own-a-police-car-in-gta-6/)
 - [How to save cars](/gameplay/how-to-save-cars-in-gta-6/)
 - [How to sell cars](/gameplay/how-to-sell-cars-in-gta-6/)

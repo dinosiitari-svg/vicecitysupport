@@ -229,7 +229,7 @@ items:
   - title: "Photo Studio and a phone camera"
     detail: "A full photo mode in the pause menu with lighting, depth of field and filters, plus a phone camera for selfies with poses."
   - title: "Keeping a Sheriff pickup"
-    detail: "A rare Sheriff version of the Construction Bison in Mariana County can be registered as a personal vehicle, with working sirens (player-found bug, may be patched)."
+    detail: "The only keepable cop car: a random Sheriff or unmarked Bison 1800 at a North Mariana County construction pull-off registers at a Pay 'n' Spray for about $8,250, sirens included; all other police vehicles are refused (player-found bug, may be patched)."
   - title: "Hidden car controls"
     detail: "Turn signals on the D-pad, a light trigger pull to hold the speed limit, headlights, windows and hazards, back-seat entry and leaving the engine running."
   - title: "The Leonidan Supremacy puzzle"

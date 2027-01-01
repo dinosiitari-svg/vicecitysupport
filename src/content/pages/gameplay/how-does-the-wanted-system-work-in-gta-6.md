@@ -139,4 +139,5 @@ We'll fill these in as we test them.
 - [How to get a mask](/gameplay/how-to-get-a-mask-in-gta-6/)
 - [How to lower your criminal profile](/gameplay/how-to-lower-your-criminal-profile-in-gta-6/)
 - [How stealth works](/gameplay/how-does-stealth-work-in-gta-6/)
+- [Can you own a police car? (the Sheriff Bison)](/gameplay/can-you-own-a-police-car-in-gta-6/)
 - [All GTA 6 gameplay mechanics](/gameplay/gta-6-gameplay-mechanics-explained/)

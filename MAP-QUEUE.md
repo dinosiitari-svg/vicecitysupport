@@ -19,6 +19,11 @@ Set `"status": "confirmed"` only once you've seen it in-game yourself.
 
 ## Pending
 
+### 2027-01-01 18:15 · Vehicle spawns · "Sheriff / unmarked Bison 1800 (keepable police truck): construction pull-off, North Mariana County; plus police showpiece vehicles"
+- Source: https://alcasthq.com/gta-6-police-cars/ (9 Dec), https://rankedboost.com/gta/police-cars/ (upd. 31 Dec), https://gta6info.com/wiki/Police_Vehicles (ed. 25 Dec); no coordinates
+- Bison: construction pull-off beside the highway (US-82 per RankedBoost) across from Richardson Hunting Supplies; one video says by a gas station and gun store in the south of North Mariana County; a Japanese guide says near the Tola Bay map label. Random spawn (construction / Sheriff / unmarked). Showpieces (not keepable): Enforcer Coquette on pedestal outside Capri police station; Alpha Bison in Highway Patrol station garage, US-628, Moreau; Police Maverick on Crosstown police station roof; L35P police boat in swamp south of Watson Bay; police Tempesta at VCPD recruitment display (Vice Museum of Art vs Atlantic Ave, Ocean Beach — disputed).
+- Several police stations already have markers (police category) but rooftop/pedestal offsets aren't described. Suggested category: vehicle-spawns. Page: /gameplay/can-you-own-a-police-car-in-gta-6/
+
 ### 2026-12-31 06:15 · Shops · "Mask shops: Suburban (Downtown Vice City), Aline's Thrift Store (La Perle, by Drip Drops), Bargain World (Port Gellhorn), Quickscope (Downtown), Big Shots (Hamlet), Iron & Oak (Stockyard), Phil's Ammu-Nation (Southside); luchador mask in the Gentrifier's trailer, backyard wrestling ring off Grisette Ave, Hamlet"
 - Source: https://gtaplaybook.com/gta6/gameplay/masks-and-disguises/ (upd. 25 Dec), https://openleonida.com/guides/gta-vi-masks-gloves/ (upd. 28 Dec), https://allthings.how/gta-6-ski-mask-location/ (upd. 11 Dec); no coordinates
 - Stock 305 already has a clothing marker (it's Ultimate Edition only — note could say so). Aline's position disputed: south of Drip Drops in west La Perle (GamesFuze) vs north of Crosstown next to Drip Drops (GTA Playbook). Bargain World already has an arcade pin outside it; a clothing pin could share that spot once checked.
