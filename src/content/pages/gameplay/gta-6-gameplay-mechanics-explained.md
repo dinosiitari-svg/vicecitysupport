@@ -97,7 +97,7 @@ items:
   - title: "Steal a tank"
     detail: "The Hauners Rhino tank is reported at Mile Zero Air Station; the south-east stunt jump is the usual way into the base."
   - title: "Stealth and takedowns"
-    detail: "Reported: crouch to cut noise (white rings round the minimap arrow), whistle or throw a bottle to lure a guard, then grab from behind for a takedown and hide the body."
+    detail: "Reported: crouch to cut noise, back off when the yellow awareness meter fills, hold L2 and press Triangle to whistle or throw a bottle to lure a guard, grab from behind (R2) and tap Square, then hold Triangle to carry the body away. Alarms and CCTV are separate prompts."
   - title: "Vanessa's pink Growler"
     detail: "Reported: a free pink Pfister Growler sits in a La Perle lock-up, unlocked through Vanessa's laptop in the Chapter 3 apartment."
   - title: "License plates and tolls"

@@ -91,6 +91,7 @@ All inputs are on the Default scheme (PS5 / Xbox). On Classic, the attack button
 
 ## Related guides
 
+- [How stealth works: takedowns, whistle, carrying bodies](/gameplay/how-does-stealth-work-in-gta-6/)
 - [How to change the controls](/gameplay/how-to-change-controls-in-gta-6/)
 - [How weapons work](/gameplay/how-do-weapons-work-in-gta-6/)
 - [How to increase stats](/gameplay/how-to-increase-stats-in-gta-6/)

@@ -68,6 +68,7 @@ order: 85
 
 ## Related guides
 
+- [How stealth works: takedowns, whistle, carrying bodies](/gameplay/how-does-stealth-work-in-gta-6/)
 - [How Smash 'n' Grab robberies work](/gameplay/how-do-smash-and-grab-robberies-work-in-gta-6/)
 - [How robberies work](/gameplay/how-do-robberies-work-in-gta-6/)
 - [How safe codes work](/gameplay/how-do-safe-codes-work-in-gta-6/)
