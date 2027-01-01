@@ -30,7 +30,7 @@ faq:
   - q: "Do you need money to progress in GTA 6?"
     a: "Yes. Rockstar North's Rob Nelson has said story progress slows or stops until you meet certain cash goals. You choose how to earn it."
   - q: "What is the fastest way to make money in GTA 6?"
-    a: "Early on, small store robberies are the quickest option. Jewelry stores and banks pay far more once the story unlocks them. We'll add real payouts per hour once we've tested them."
+    a: "Early on, small store robberies are the quickest option. Jewelry stores and banks pay far more once the story unlocks them: guides list about $5,000–$45,000 per small bank and $65,000–$205,000 per vault, with the two Lombank vaults at the top. See [how to rob a bank](/gameplay/how-to-rob-a-bank-in-gta-6/). We'll add real payouts per hour once we've tested them."
   - q: "Can you rob ATMs in GTA 6?"
     a: "Yes. Tear a towable ATM out of the wall with a winch vehicle and break the cash cassettes open. Players log about $6,000–$9,000 per ordinary ATM and $9,000–$13,000 for each of the three ATMs Yasmani tips you off to daily from Chapter 3. See [how to rob an ATM](/gameplay/how-to-rob-an-atm-in-gta-6/)."
   - q: "How do you see what a robbery pays before you start?"

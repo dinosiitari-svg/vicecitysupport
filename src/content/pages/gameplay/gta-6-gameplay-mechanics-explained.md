@@ -215,7 +215,7 @@ items:
   - title: "Armored truck robberies"
     detail: "Stop a security van on its Vice City route, blow the back doors with a sticky bomb and take the cash trays as marked bills; guides report about $10,000–$22,000 a truck."
   - title: "Bank robberies: 14 branches and 8 vaults"
-    detail: "Small banks open after Chapter 3's Credit Check, vaults after an optional Chapter 4 mission; a vault is only open while a security van is delivering (guides: about $65,000–$205,000 a vault)."
+    detail: "Small banks open after Chapter 3's Credit Check, vaults after an optional Chapter 4 mission; a vault is only open while a Gruppe Sechs van is delivering, or after a $10,000 Yasmani tip (guides: about $65,000–$205,000 a vault, Lombank Downtown and Ocean Beach highest)."
   - title: "Stash bag money glitch"
     detail: "The crouch-drop stash bag glitch stopped working in update 1.003.001 (8 Dec), but a solo ladder glitch (Dec 18) and the Hand Over Bag trick between Jason and Lucia reportedly still double a bag's value (press reports)."
   - title: "Trains and the metro"
