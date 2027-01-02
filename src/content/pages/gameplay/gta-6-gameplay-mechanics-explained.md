@@ -4,7 +4,7 @@ answer: "GTA 6's biggest changes are a reworked wanted system that depends on wi
 description: "Every new GTA 6 gameplay mechanic in one list: wanted system, character switching, driving, carjacking, respawns, money, robberies and more."
 status: verifying
 statusNote: "Collected from Rockstar's interviews and press previews. We're testing each one in-game and will update as we go."
-updated: 2027-01-01
+updated: 2027-01-02
 listType: steps
 listTitle: "New and changed mechanics"
 items:
@@ -55,7 +55,7 @@ items:
   - title: "Limited weapon loadout"
     detail: "You carry only a few weapons; the rest live in your car's trunk or at a safehouse."
   - title: "Phone apps tied to gameplay"
-    detail: "Apps like WAINK (scan cars before stealing them), Ryde Me (rides) and BuckMe (banking) plug into core systems."
+    detail: "14–15 apps (guides differ on On Demand): WAiNK scans cars, BuckMe banks (Ch1), RydeMe rides with a $100 skip, Scooter Bros delivers cars and Vice City Real Estate sells garages (Ch2); no browser and no posting to Snapmatic."
   - title: "Cars must be registered to keep"
     detail: "Stolen cars need their tracker removed and registering at a Pay 'n' Spray, and garage space is limited."
   - title: "Focus mode"
