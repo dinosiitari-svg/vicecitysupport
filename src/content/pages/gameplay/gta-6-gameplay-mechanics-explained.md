@@ -235,7 +235,7 @@ items:
   - title: "The Leonidan Supremacy puzzle"
     detail: "Symbols on a four-horse statue and three other landmarks give a code for a hidden ritual room with a unique knife and jewellery (player-solved)."
   - title: "No difficulty slider, but an easy mode"
-    detail: "Accessible Combat and Reduced Vehicle Damage in the Gameplay settings make fights and driving easier without blocking trophies."
+    detail: "No Easy/Hard slider or hard mode; Accessible Combat, Reduced Vehicle Damage and Simplified Mini Games (Gameplay › Accessibility) act as an easy mode and can be toggled any time (most guides: trophies unaffected)."
   - title: "Petting animals, but no pets to adopt"
     detail: "You can pet, scold, feed and study dogs and cats with the left trigger, but you can't adopt one or take it home (reported by launch guides)."
   - title: "Closed casinos, no gambling"

@@ -53,3 +53,4 @@ order: 100
 - [How to change controls](/gameplay/how-to-change-controls-in-gta-6/)
 - [What hidden car controls are there?](/gameplay/what-hidden-car-controls-are-in-gta-6/)
 - [How to ride a motorcycle](/gameplay/how-to-ride-a-motorcycle-in-gta-6/)
+- [Targeting modes, Drive-By Assist and easy-mode settings](/gameplay/can-you-change-the-difficulty-in-gta-6/)

@@ -98,5 +98,6 @@ order: 33
 - [How to remove advanced trackers](/gameplay/how-to-remove-advanced-trackers-in-gta-6/)
 - [How WAiNK scans work](/collectibles/how-do-waink-scans-work-in-gta-6/)
 - [How to sell cars](/gameplay/how-to-sell-cars-in-gta-6/)
+- [Can you change the difficulty? (Simplified Mini Games and other assists)](/gameplay/can-you-change-the-difficulty-in-gta-6/)
 - [How to save cars](/gameplay/how-to-save-cars-in-gta-6/)
 - [How to lose the cops](/gameplay/how-to-lose-the-cops-in-gta-6/)
