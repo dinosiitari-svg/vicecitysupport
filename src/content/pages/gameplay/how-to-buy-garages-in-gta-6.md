@@ -99,3 +99,4 @@ order: 26
 - [How safehouses work](/gameplay/how-do-safehouses-work-in-gta-6/)
 - [Can you buy property or businesses?](/gameplay/can-you-buy-property-in-gta-6/)
 - [How to claim the pre-order bonus](/launch/how-to-claim-the-gta-6-pre-order-bonus/)
+- [The garage first-person glitch](/gameplay/is-there-first-person-in-gta-6/)

@@ -117,7 +117,7 @@ items:
   - title: "Tiered gun stores"
     detail: "24 gun stores reported; only Expanded stores sell snipers and launchers, and big buys need BuckMe money."
   - title: "No official first-person mode"
-    detail: "GTA 6 is third-person only; Update 1.003 broke the first camera glitch, but a new garage glitch still forces first person (unconfirmed)."
+    detail: "GTA 6 is third-person only; a garage glitch still forces first person on 1.003.001 with new close-the-phone timing, though sources disagree whether it survived the 8 Dec update (unconfirmed)."
   - title: "Two shooting ranges"
     detail: "Griffin (Vice City) and Rodgers Ranch (Port Gellhorn): $5 waiver, 12 challenges, 42 golds, and every attempt raises Focus."
   - title: "Fishing open from the start"
